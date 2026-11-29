@@ -325,7 +325,7 @@
             "steps": true
           }
         ],
-        "examples": "Exemples : le logiciel hôtelier HMS, un site d'apprentissage en trois langues, des jeux Android en 3D.",
+        "examples": "Exemples : le logiciel hôtelier HMS, un site d'apprentissage en sept langues, des jeux Android en 3D.",
         "trademarks": "Android, Astro et Odoo sont des marques de leurs propriétaires respectifs. Leur mention n'implique aucun partenariat avec leurs éditeurs."
       },
       {
@@ -2642,8 +2642,9 @@
       "learnkh": {
         "title": "Learn-kh",
         "kind": "Site d'apprentissage des langues",
-        "status": "Version utilisable, pas encore en ligne",
-        "text": "Apprendre le khmer, le français et l'anglais, en partant du français, de l'anglais ou du khmer. 60 leçons, l'alphabet avec le son, un lexique d'environ 600 mots et des cartes de révision."
+        "status": "En ligne",
+        "text": "Une leçon de moins de dix minutes par jour, avec chaque mot et chaque expression en sept langues : français, anglais, khmer, espagnol, italien, russe et chinois. Les alphabets avec le son, un lexique où l'on cherche dans toutes les langues, et des cartes de révision.",
+        "link": "Ouvrir le site"
       },
       "acpc": {
         "title": "Acpc",

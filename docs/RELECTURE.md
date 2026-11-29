@@ -8,7 +8,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Khmer (km) : relecture obligatoire
 
-0 / 1496 textes relus.
+0 / 1497 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -186,7 +186,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.0.sections.7.list.0` | កំណែមួយសម្រាប់សាកល្បង មុនពេលដាក់ឱ្យដំណើរការលើអ៊ីនធឺណិត។ | Une version à essayer avant la mise en ligne. |
 | ⏳ à relire | `services.items.0.sections.7.list.1` | ការពន្យល់អំពីរបៀបប្រើប្រាស់។ | Des explications pour vous en servir. |
 | ⏳ à relire | `services.items.0.sections.7.list.2` | ការតាមដានពីដើមដល់ចប់។ | Un suivi du début à la fin. |
-| ⏳ à relire | `services.items.0.examples` | ឧទាហរណ៍៖ កម្មវិធីសណ្ឋាគារ HMS គេហទំព័ររៀនភាសាជាបីភាសា ហ្គេម Android 3D។ | Exemples : le logiciel hôtelier HMS, un site d'apprentissage en trois langues, des jeux Android en 3D. |
+| ⏳ à relire | `services.items.0.examples` | ឧទាហរណ៍៖ កម្មវិធីសណ្ឋាគារ HMS គេហទំព័ររៀនភាសាជាប្រាំពីរភាសា ហ្គេម Android 3D។ | Exemples : le logiciel hôtelier HMS, un site d'apprentissage en sept langues, des jeux Android en 3D. |
 | ⏳ à relire | `services.items.0.trademarks` | Android, Astro និង Odoo គឺជាពាណិជ្ជសញ្ញារបស់ម្ចាស់រៀងៗខ្លួន។ ការលើកឡើងឈ្មោះទាំងនេះ មិនមានន័យថាមានភាពជាដៃគូជាមួយក្រុមហ៊ុនដែលបង្កើតវាឡើយ។ | Android, Astro et Odoo sont des marques de leurs propriétaires respectifs. Leur mention n'implique aucun partenariat avec leurs éditeurs. |
 | ⏳ à relire | `services.items.1.id` | ai | ai |
 | ⏳ à relire | `services.items.1.title` | បញ្ញាសិប្បនិម្មិត (AI) និងស្វ័យប្រវត្តិកម្ម | IA et automatisation |
@@ -1381,8 +1381,9 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `work.items.hms.link` | ស្វែងយល់ពី HMS | Découvrir HMS |
 | ⏳ à relire | `work.items.learnkh.title` | Learn-kh | Learn-kh |
 | ⏳ à relire | `work.items.learnkh.kind` | គេហទំព័ររៀនភាសា | Site d'apprentissage des langues |
-| ⏳ à relire | `work.items.learnkh.status` | កំណែអាចប្រើបាន ប៉ុន្តែមិនទាន់ដាក់លើអ៊ីនធឺណិត | Version utilisable, pas encore en ligne |
-| ⏳ à relire | `work.items.learnkh.text` | រៀនភាសាខ្មែរ បារាំង និងអង់គ្លេស ដោយចាប់ផ្ដើមពីភាសាបារាំង អង់គ្លេស ឬខ្មែរ។ 60 មេរៀន អក្សរក្រមជាមួយសំឡេង វាក្យសព្ទប្រហែល 600 ពាក្យ និងកាតសម្រាប់រំលឹកមេរៀន។ | Apprendre le khmer, le français et l'anglais, en partant du français, de l'anglais ou du khmer. 60 leçons, l'alphabet avec le son, un lexique d'environ 600 mots et des cartes de révision. |
+| ⏳ à relire | `work.items.learnkh.status` | មាននៅលើអ៊ីនធឺណិតហើយ | En ligne |
+| ⏳ à relire | `work.items.learnkh.text` | មេរៀនមួយក្នុងមួយថ្ងៃ តិចជាងដប់នាទី ដោយពាក្យ និងឃ្លានីមួយៗមានជាប្រាំពីរភាសា៖ បារាំង អង់គ្លេស ខ្មែរ អេស្ប៉ាញ អ៊ីតាលី រុស្ស៊ី និងចិន។ អក្សរក្រមជាមួយសំឡេង វាក្យសព្ទដែលអាចស្វែងរកជាគ្រប់ភាសា និងកាតសម្រាប់រំលឹកមេរៀន។ | Une leçon de moins de dix minutes par jour, avec chaque mot et chaque expression en sept langues : français, anglais, khmer, espagnol, italien, russe et chinois. Les alphabets avec le son, un lexique où l'on cherche dans toutes les langues, et des cartes de révision. |
+| ⏳ à relire | `work.items.learnkh.link` | បើកគេហទំព័រ | Ouvrir le site |
 | ⏳ à relire | `work.items.acpc.title` | Acpc | Acpc |
 | ⏳ à relire | `work.items.acpc.kind` | កម្មវិធីត្រាប់តាម (emulator) Amstrad CPC សម្រាប់ Android | Émulateur Amstrad CPC pour Android |
 | ⏳ à relire | `work.items.acpc.status` | កំណែអាចប្រើបាន មិនទាន់ចេញផ្សាយ | Version utilisable, pas publiée |
@@ -1511,7 +1512,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Russe (ru) : relecture conseillée
 
-0 / 1496 textes relus.
+0 / 1497 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -1689,7 +1690,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.0.sections.7.list.0` | Версию, которую можно опробовать до запуска. | Une version à essayer avant la mise en ligne. |
 | ⏳ à relire | `services.items.0.sections.7.list.1` | Объяснения, как ею пользоваться. | Des explications pour vous en servir. |
 | ⏳ à relire | `services.items.0.sections.7.list.2` | Сопровождение от начала до конца. | Un suivi du début à la fin. |
-| ⏳ à relire | `services.items.0.examples` | Примеры: программа для отелей HMS, обучающий сайт на трёх языках, 3D-игры для Android. | Exemples : le logiciel hôtelier HMS, un site d'apprentissage en trois langues, des jeux Android en 3D. |
+| ⏳ à relire | `services.items.0.examples` | Примеры: программа для отелей HMS, обучающий сайт на семи языках, 3D-игры для Android. | Exemples : le logiciel hôtelier HMS, un site d'apprentissage en sept langues, des jeux Android en 3D. |
 | ⏳ à relire | `services.items.0.trademarks` | Android, Astro и Odoo — товарные знаки их соответствующих владельцев. Их упоминание не означает какого-либо партнёрства с их разработчиками. | Android, Astro et Odoo sont des marques de leurs propriétaires respectifs. Leur mention n'implique aucun partenariat avec leurs éditeurs. |
 | ⏳ à relire | `services.items.1.id` | ai | ai |
 | ⏳ à relire | `services.items.1.title` | ИИ и автоматизация | IA et automatisation |
@@ -2884,8 +2885,9 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `work.items.hms.link` | Подробнее об HMS | Découvrir HMS |
 | ⏳ à relire | `work.items.learnkh.title` | Learn-kh | Learn-kh |
 | ⏳ à relire | `work.items.learnkh.kind` | Сайт для изучения языков | Site d'apprentissage des langues |
-| ⏳ à relire | `work.items.learnkh.status` | Рабочая версия, ещё не опубликована | Version utilisable, pas encore en ligne |
-| ⏳ à relire | `work.items.learnkh.text` | Изучение кхмерского, французского и английского с французского, английского или кхмерского. 60 уроков, алфавит с озвучкой, словарь примерно на 600 слов и карточки для повторения. | Apprendre le khmer, le français et l'anglais, en partant du français, de l'anglais ou du khmer. 60 leçons, l'alphabet avec le son, un lexique d'environ 600 mots et des cartes de révision. |
+| ⏳ à relire | `work.items.learnkh.status` | Доступен онлайн | En ligne |
+| ⏳ à relire | `work.items.learnkh.text` | Один урок в день, меньше десяти минут, и каждое слово и выражение на семи языках: французском, английском, кхмерском, испанском, итальянском, русском и китайском. Алфавиты с озвучкой, словарь с поиском на любом языке и карточки для повторения. | Une leçon de moins de dix minutes par jour, avec chaque mot et chaque expression en sept langues : français, anglais, khmer, espagnol, italien, russe et chinois. Les alphabets avec le son, un lexique où l'on cherche dans toutes les langues, et des cartes de révision. |
+| ⏳ à relire | `work.items.learnkh.link` | Открыть сайт | Ouvrir le site |
 | ⏳ à relire | `work.items.acpc.title` | Acpc | Acpc |
 | ⏳ à relire | `work.items.acpc.kind` | Эмулятор Amstrad CPC для Android | Émulateur Amstrad CPC pour Android |
 | ⏳ à relire | `work.items.acpc.status` | Рабочая версия, не опубликована | Version utilisable, pas publiée |
@@ -3014,7 +3016,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Chinois simplifié (zh) : relecture conseillée
 
-0 / 1495 textes relus.
+0 / 1496 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -3192,7 +3194,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.0.sections.7.list.0` | 上线前可以先试用的版本。 | Une version à essayer avant la mise en ligne. |
 | ⏳ à relire | `services.items.0.sections.7.list.1` | 使用说明。 | Des explications pour vous en servir. |
 | ⏳ à relire | `services.items.0.sections.7.list.2` | 从头到尾全程跟进。 | Un suivi du début à la fin. |
-| ⏳ à relire | `services.items.0.examples` | 案例：HMS 酒店管理软件，一个三语学习网站，几款 Android 3D 游戏。 | Exemples : le logiciel hôtelier HMS, un site d'apprentissage en trois langues, des jeux Android en 3D. |
+| ⏳ à relire | `services.items.0.examples` | 案例：HMS 酒店管理软件，一个七语学习网站，几款 Android 3D 游戏。 | Exemples : le logiciel hôtelier HMS, un site d'apprentissage en sept langues, des jeux Android en 3D. |
 | ⏳ à relire | `services.items.0.trademarks` | Android、Astro 和 Odoo 是其各自所有者的商标。提及它们并不表示与其开发商存在任何合作关系。 | Android, Astro et Odoo sont des marques de leurs propriétaires respectifs. Leur mention n'implique aucun partenariat avec leurs éditeurs. |
 | ⏳ à relire | `services.items.1.id` | ai | ai |
 | ⏳ à relire | `services.items.1.title` | AI 与自动化 | IA et automatisation |
@@ -4386,8 +4388,9 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `work.items.hms.link` | 了解 HMS | Découvrir HMS |
 | ⏳ à relire | `work.items.learnkh.title` | Learn-kh | Learn-kh |
 | ⏳ à relire | `work.items.learnkh.kind` | 语言学习网站 | Site d'apprentissage des langues |
-| ⏳ à relire | `work.items.learnkh.status` | 已可使用，尚未上线 | Version utilisable, pas encore en ligne |
-| ⏳ à relire | `work.items.learnkh.text` | 学习高棉语、法语和英语，可以从法语、英语或高棉语入门。60 节课，带发音的字母表，约 600 个词的词汇表，以及复习卡片。 | Apprendre le khmer, le français et l'anglais, en partant du français, de l'anglais ou du khmer. 60 leçons, l'alphabet avec le son, un lexique d'environ 600 mots et des cartes de révision. |
+| ⏳ à relire | `work.items.learnkh.status` | 已上线 | En ligne |
+| ⏳ à relire | `work.items.learnkh.text` | 每天一节课，不到十分钟，每个词和短语都有七种语言：法语、英语、高棉语、西班牙语、意大利语、俄语和中文。带发音的字母表，可用任何语言搜索的词汇表，以及复习卡片。 | Une leçon de moins de dix minutes par jour, avec chaque mot et chaque expression en sept langues : français, anglais, khmer, espagnol, italien, russe et chinois. Les alphabets avec le son, un lexique où l'on cherche dans toutes les langues, et des cartes de révision. |
+| ⏳ à relire | `work.items.learnkh.link` | 打开网站 | Ouvrir le site |
 | ⏳ à relire | `work.items.acpc.title` | Acpc | Acpc |
 | ⏳ à relire | `work.items.acpc.kind` | Android 版 Amstrad CPC 模拟器 | Émulateur Amstrad CPC pour Android |
 | ⏳ à relire | `work.items.acpc.status` | 可以使用，未发布 | Version utilisable, pas publiée |

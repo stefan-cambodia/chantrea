@@ -325,7 +325,7 @@
             "steps": true
           }
         ],
-        "examples": "Examples: the HMS hotel software, a learning site in three languages, 3D Android games.",
+        "examples": "Examples: the HMS hotel software, a learning site in seven languages, 3D Android games.",
         "trademarks": "Android, Astro and Odoo are trademarks of their respective owners. Mentioning them does not imply any partnership with their publishers."
       },
       {
@@ -2642,8 +2642,9 @@
       "learnkh": {
         "title": "Learn-kh",
         "kind": "Language learning site",
-        "status": "Usable version, not online yet",
-        "text": "Learn Khmer, French and English, starting from French, English or Khmer. 60 lessons, the alphabet with audio, a glossary of about 600 words and flashcards."
+        "status": "Online",
+        "text": "One lesson a day, under ten minutes, with every word and expression in seven languages: French, English, Khmer, Spanish, Italian, Russian and Chinese. Alphabets with audio, a glossary you can search in any language, and flashcards.",
+        "link": "Open the site"
       },
       "acpc": {
         "title": "Acpc",

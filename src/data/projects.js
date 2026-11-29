@@ -10,7 +10,7 @@
 
 export default [
   { id: 'hms', group: 'products', page: 'hms' },
-  { id: 'learnkh', group: 'products' },
+  { id: 'learnkh', group: 'products', url: 'https://stefan-cambodia.github.io/Learn-kh/' },
   { id: 'acpc', group: 'products', page: 'acpc' },
   { id: 'asokoban', group: 'products', page: 'asokoban' },
   { id: 'snake3d', group: 'products', page: '3d-snake' },
