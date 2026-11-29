@@ -838,80 +838,6 @@
         "trademarks": "GLPI、Microsoft、Windows、macOS、Red Hat、Ubuntu、Debian 和 Slack 是其各自所有者的商标。提及它们并不表示与其开发商存在任何合作关系。"
       },
       {
-        "id": "business-software",
-        "parent": "infrastructure",
-        "title": "Odoo、Nextcloud 和 Mattermost",
-        "summary": "您的企业管理、共享文件和团队通讯，都用开源软件。可以装在您那里、我们这里，或云端。",
-        "lead": "我负责安装、调整和维护 Odoo、Nextcloud 和 Mattermost。在哪里运行由您来选，数据始终归您所有。",
-        "badges": [
-          "Odoo",
-          "Nextcloud",
-          "Mattermost"
-        ],
-        "metaTitle": "柬埔寨 Odoo、Nextcloud 和 Mattermost — Chantrea Systems",
-        "metaDescription": "Odoo（企业管理）、Nextcloud（私有云）和 Mattermost（团队通讯）的安装、配置、定制模块和维护。可以装在您那里、我们这里，或云端。",
-        "sections": [
-          {
-            "icon": "receipt",
-            "title": "Odoo：管理企业",
-            "text": "客户、报价、销售、发票、采购、库存、项目：一套软件，每项需求对应一个应用。先上您真正用得着的，其余以后再加。"
-          },
-          {
-            "icon": "cloud",
-            "title": "Nextcloud：您的文件和团队",
-            "text": "共享的文件、日历和通讯录，电脑和手机都能用，还有团队聊天和视频通话。和大型在线服务一样，只是放在您自己选的服务器上。"
-          },
-          {
-            "icon": "chat",
-            "title": "Mattermost：团队通讯",
-            "text": "按团队或按项目建频道，私信、讨论串和共享文件，电脑和手机都能用。工作上的交流留在您自己的服务器上，而不是在大众聊天软件里。您的系统发出的警报，比如 Zabbix 的警报，可以直接发到某个频道。"
-          },
-          {
-            "icon": "home",
-            "title": "在哪里运行",
-            "list": [
-              "在您那里：装在您场所内的服务器上。断网时，现场的员工照常工作。",
-              "在我们这里：装在由 Chantrea Systems 租用并维护的服务器上，位于 [À COMPLÉTER PAR STEFAN : pays]。",
-              "在云端：放在大型托管服务商那里，用您自己名下的账户。",
-              "无论哪种方式，您都清楚自己的数据在哪个国家。"
-            ],
-            "tiles": true
-          },
-          {
-            "icon": "layers",
-            "title": "为您定制的 Odoo 模块",
-            "text": "Odoo 满足不了您的需要时，我来开发定制模块：一份报表、一种符合您格式的发票、与另一套软件的对接。我会先查一查有没有现成的模块可用：这样您花的钱更少。",
-            "link": {
-              "page": "services/odoo-development",
-              "label": "Odoo 模块开发"
-            }
-          },
-          {
-            "icon": "shield",
-            "title": "维护",
-            "list": [
-              "每晚备份一次，并在另一个地点再存一份，定期做恢复测试。",
-              "安全更新。",
-              "升级到新版本：事先准备，事先测试。",
-              "为您的用户提供帮助。",
-              "方案和价格：[À COMPLÉTER PAR STEFAN]"
-            ]
-          },
-          {
-            "icon": "info",
-            "title": "需要了解的事",
-            "list": [
-              "Odoo、Nextcloud 和 Mattermost 由各自的开发商开发。我负责安装、配置，并根据您的企业进行调整。",
-              "Odoo 方面，我以开源免费的 Odoo 19 Community 为基础。Mattermost 有免费版和付费版：免费版够不够用，我会坦白告诉您。",
-              "Nextcloud 本身已有聊天功能。如果您的团队沟通频繁、同时跟进多个项目，Mattermost 会更合适：根据您的工作方式来选。",
-              "Odoo 每年发布一个新版本：每两到三年要安排一次升级。",
-              "数据始终归您所有。如果您更换服务商，可以拿到完整的数据副本和各项访问权限。"
-            ]
-          }
-        ],
-        "trademarks": "Odoo、Nextcloud 和 Mattermost 是其各自所有者的商标。提及它们并不表示与其开发商存在任何合作关系。"
-      },
-      {
         "id": "odoo-development",
         "parent": "development",
         "icon": "layers",
@@ -969,7 +895,7 @@
             "title": "您的 Odoo 在哪里运行",
             "text": "定制模块需要把 Odoo 装在服务器上：您那里、我们这里或云端。Odoo Online（由 Odoo 开发商托管的版本）不支持定制模块。",
             "link": {
-              "page": "services/business-software",
+              "page": "services/odoo",
               "label": "Odoo 的安装与维护"
             }
           },
@@ -1067,7 +993,7 @@
       },
       {
         "id": "odoo",
-        "parent": "business-software",
+        "parent": "infrastructure",
         "icon": "receipt",
         "title": "Odoo：管理您的企业",
         "summary": "销售、发票、采购、库存、收银、项目：Odoo 19 Community，即 Odoo 的开源免费版，为您安装好，并针对柬埔寨市场进行调整。",
@@ -1202,7 +1128,7 @@
       },
       {
         "id": "mattermost",
-        "parent": "business-software",
+        "parent": "infrastructure",
         "icon": "chat",
         "title": "Mattermost：您团队的通讯工具",
         "summary": "安装在您服务器上的团队通讯工具：频道、私信、讨论串、文件，以及来自您各种工具的警报。",
@@ -1295,7 +1221,7 @@
       },
       {
         "id": "nextcloud",
-        "parent": "business-software",
+        "parent": "infrastructure",
         "icon": "cloud",
         "title": "Nextcloud：您的文件和团队协作",
         "summary": "您的文件、日历、通讯录、通话和共享文档，放在您选择的服务器上。开源免费，全部功能都可用。",
@@ -1705,8 +1631,8 @@
               },
               {
                 "icon": "cloud",
-                "title": "Odoo、Nextcloud 和 Mattermost",
-                "page": "services/business-software"
+                "title": "Nextcloud",
+                "page": "services/nextcloud"
               },
               {
                 "icon": "shield",
