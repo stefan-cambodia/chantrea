@@ -63,10 +63,12 @@ async function load() {
   // ne donne jamais que les publics.
   if (!PRIVATE_TOKEN) console.warn('[Derniers commits] Pas de CHANGES_TOKEN : dépôts publics seulement.');
   const owner = config.github.toLowerCase();
+  const hidden = new Set((config.hiddenRepos ?? []).map((name) => name.toLowerCase()));
   const repos = (await api(PRIVATE_TOKEN
     ? '/user/repos?per_page=100&sort=pushed&affiliation=owner&visibility=all'
     : `/users/${config.github}/repos?per_page=100&sort=pushed`))
     .filter((r) => r.owner?.login?.toLowerCase() === owner && !r.fork && r.pushed_at)
+    .filter((r) => !(r.private && hidden.has(r.name.toLowerCase())))
     .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
     .slice(0, MAX_REPOS);
 

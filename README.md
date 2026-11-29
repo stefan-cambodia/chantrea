@@ -136,7 +136,9 @@ jour, à l'heure du Cambodge. Les copies (forks) n'y apparaissent jamais.
   En local : `CHANGES_TOKEN=$(gh auth token) npm run build`.
 - Un changement d'un dépôt privé montre le nom du dépôt et la première ligne du message, **sans
   lien** (GitHub refuserait la page aux visiteurs). Tout message de commit d'un dépôt privé devient
-  donc public : ne pas y écrire de nom de client, d'adresse de serveur ni de secret.
+  donc public : ne pas y écrire de nom de client, d'adresse de serveur ni de secret. Les dépôts
+  privés notés dans `site.config.mjs` → `hiddenRepos` ne sont jamais montrés (aujourd'hui :
+  `security`, la Vigie).
 
 - La liste est lue sur GitHub **pendant la construction du site** (`src/lib/changes.js`), puis écrite
   dans la page : elle s'affiche sans JavaScript, et les moteurs de recherche la lisent.
