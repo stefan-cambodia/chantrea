@@ -910,6 +910,22 @@
             ]
           }
         ],
+        "gallery": {
+          "title": "Documents et caisse en images",
+          "note": "Captures de notre Odoo sur une base de démonstration : la caisse le 29 novembre 2026, les documents le 26 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus.",
+          "enlarge": "agrandir l'image",
+          "captions": {
+            "caisseVente": "La caisse (point de vente Odoo) : les articles de la vente et le total en dollars.",
+            "caisseEspeces": "Le client paie avec des dollars et des riels : la caisse calcule la monnaie à rendre, en dollars et en riels.",
+            "ticket": "Le ticket de caisse, en khmer et en anglais : total en riels, somme reçue en dollars et en riels, monnaie rendue.",
+            "caisseTelephone": "La caisse sur téléphone : la monnaie se rend en dollars et en riels, tout en riels ou tout en dollars.",
+            "factureKhqr": "Une facture de TVA à payer : khmer et anglais, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler.",
+            "factureCommerciale": "Une facture commerciale, avec la même numérotation que les factures de TVA. Le taux USD/KHR de la GDT est figé sur la facture.",
+            "devis": "Un devis : le total en riels y est indicatif, au taux du jour.",
+            "rapport": "Un rapport d'intervention, signé par le client sur place."
+          }
+        },
+        "galleryAfter": 3,
         "trademarks": "Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur."
       },
       {
@@ -949,7 +965,7 @@
           {
             "icon": "coins",
             "title": "Dollar et riel",
-            "text": "Au Cambodge, on vend souvent en dollars et on encaisse aussi en riels. Odoo gère plusieurs monnaies ; je l'adapte à votre façon de faire : prix en dollars, total en riels sur la facture, taux de change que vous choisissez."
+            "text": "Au Cambodge, on vend souvent en dollars et on encaisse aussi en riels. Odoo gère plusieurs monnaies ; je l'adapte à votre façon de faire : prix en dollars, total en riels sur la facture, taux de change que vous choisissez. La caisse (point de vente Odoo) accepte les dollars et les riels, et rend la monnaie dans les deux."
           },
           {
             "icon": "scale",
@@ -969,14 +985,6 @@
             "callout": true,
             "title": "Vers une traduction khmère certifiée",
             "text": "Nos textes khmers ont été traduits avec l'aide de l'IA et ne sont pas encore relus. Nous cherchons à faire certifier l'ensemble de ces traductions par les autorités cambodgiennes. Elles ne sont pas certifiées aujourd'hui."
-          },
-          {
-            "pending": true,
-            "title": "En cours de développement",
-            "text": "Cette fonction est en préparation, et pas encore disponible :",
-            "list": [
-              "Une caisse (point de vente Odoo) qui accepte les dollars et les riels."
-            ]
           },
           {
             "icon": "info",
@@ -1060,6 +1068,16 @@
                 ]
               },
               {
+                "icon": "coins",
+                "title": "Une caisse en dollars et en riels",
+                "list": [
+                  "Le client paie en dollars, en riels, ou avec les deux à la fois.",
+                  "La monnaie est rendue en dollars et en riels, tout en riels ou tout en dollars.",
+                  "Un ticket de caisse en khmer et en anglais, avec le total en riels.",
+                  "Le paiement par QR code KHQR, vérifié auprès de Bakong."
+                ]
+              },
+              {
                 "icon": "users",
                 "title": "Un espace client en trois langues",
                 "list": [
@@ -1128,15 +1146,19 @@
           }
         ],
         "gallery": {
-          "title": "Exemples de documents",
-          "note": "Documents produits le 26 novembre 2026 par notre Odoo, sur une base de démonstration : clients, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus.",
+          "title": "Documents et caisse en images",
+          "note": "Captures de notre Odoo sur une base de démonstration : la caisse le 29 novembre 2026, les documents le 26 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus.",
+          "enlarge": "agrandir l'image",
           "captions": {
+            "caisseVente": "La caisse (point de vente Odoo) : les articles de la vente et le total en dollars.",
+            "caisseEspeces": "Le client paie avec des dollars et des riels : la caisse calcule la monnaie à rendre, en dollars et en riels.",
+            "ticket": "Le ticket de caisse, en khmer et en anglais : total en riels, somme reçue en dollars et en riels, monnaie rendue.",
+            "caisseTelephone": "La caisse sur téléphone : la monnaie se rend en dollars et en riels, tout en riels ou tout en dollars.",
             "factureKhqr": "Une facture de TVA à payer : khmer et anglais, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler.",
             "factureCommerciale": "Une facture commerciale, avec la même numérotation que les factures de TVA. Le taux USD/KHR de la GDT est figé sur la facture.",
             "devis": "Un devis : le total en riels y est indicatif, au taux du jour.",
             "rapport": "Un rapport d'intervention, signé par le client sur place."
-          },
-          "enlarge": "agrandir l'image"
+          }
         },
         "galleryAfter": 6,
         "trademarks": "Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur."

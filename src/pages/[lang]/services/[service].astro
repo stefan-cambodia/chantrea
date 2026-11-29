@@ -49,7 +49,8 @@ const actionHref = (a) =>
   a.emailSubject ? `mailto:${config.contact.email}?subject=${encodeURIComponent(a.emailSubject)}` : `#${a.anchor}`;
 // Galerie de captures (src/data/service-galleries.js) : la première capture s'affiche aussi dans le haut
 // de page, dans un cadre de navigateur ; la galerie se place après les `galleryAfter` premiers blocs.
-const gallery = galleries[service] && item.gallery ? galleries[service] : null;
+const galleryOf = galleries[service];
+const gallery = galleryOf && item.gallery ? (typeof galleryOf === 'function' ? galleryOf(lang) : galleryOf) : null;
 const heroShot = gallery?.find((s) => s.src.width > s.src.height);
 // Fenêtre de terminal du haut de page : une ligne par carte du bloc désigné par item.terminal.
 const terminal = (item.sections.find((s) => item.terminal && s.id === item.terminal)?.cards ?? [])

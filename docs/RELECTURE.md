@@ -8,7 +8,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Khmer (km) : relecture obligatoire
 
-0 / 1469 textes relus.
+0 / 1486 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -488,6 +488,17 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.5.sections.5.list.1` | មុខងារបន្ថែមតូចមួយដែលមានគោលដៅច្បាស់ ល្អជាងមុខងារបន្ថែមធំ៖ មានអ្វីតិចជាងដែលត្រូវកែសម្រួល នៅរាល់កំណែថ្មី។ | Un petit module bien ciblé vaut mieux qu'un gros : il y a moins à adapter à chaque nouvelle version. |
 | ⏳ à relire | `services.items.5.sections.5.list.2` | Odoo ត្រូវបានអភិវឌ្ឍដោយក្រុមហ៊ុនរបស់វា។ ខ្ញុំមិនមែនជាដៃគូផ្លូវការរបស់ក្រុមហ៊ុន Odoo ទេ។ | Odoo est développé par son éditeur. Je ne suis pas partenaire officiel de l'éditeur d'Odoo. |
 | ⏳ à relire | `services.items.5.sections.5.list.3` | សម្រាប់គម្រោងរបស់លោកអ្នក ខ្ញុំប្រាប់លោកអ្នកយ៉ាងច្បាស់ ពីអ្វីដែលខ្ញុំបានធ្វើរួចហើយនៅកន្លែងផ្សេង និងអ្វីដែលនឹងជារឿងថ្មី។ | Pour votre projet, je vous dis clairement ce que j'ai déjà fait ailleurs, et ce qui serait nouveau. |
+| ⏳ à relire | `services.items.5.gallery.title` | ឯកសារ និងបញ្ជរគិតលុយ ជារូបភាព | Documents et caisse en images |
+| ⏳ à relire | `services.items.5.gallery.note` | រូបភាពពី Odoo របស់យើង លើមូលដ្ឋានទិន្នន័យសាកល្បង៖ បញ្ជរគិតលុយនៅថ្ងៃទី 29 ខែវិច្ឆិកា ឆ្នាំ 2026 និងឯកសារនៅថ្ងៃទី 26 ខែវិច្ឆិកា ឆ្នាំ 2026។ អតិថិជន ផលិតផល ចំនួនទឹកប្រាក់ និងគណនីធនាគារ ជាការប្រឌិត។ អត្ថបទខ្មែរមិនទាន់បានពិនិត្យឡើងវិញនៅឡើយទេ។ អេក្រង់បញ្ជរគិតលុយជាភាសាអង់គ្លេស។ | Captures de notre Odoo sur une base de démonstration : la caisse le 29 novembre 2026, les documents le 26 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus. |
+| ⏳ à relire | `services.items.5.gallery.enlarge` | ពង្រីករូបភាព | agrandir l'image |
+| ⏳ à relire | `services.items.5.gallery.captions.caisseVente` | បញ្ជរគិតលុយ (ប្រព័ន្ធលក់ Odoo)៖ ទំនិញដែលលក់ និងចំនួនសរុបជាប្រាក់ដុល្លារ។ | La caisse (point de vente Odoo) : les articles de la vente et le total en dollars. |
+| ⏳ à relire | `services.items.5.gallery.captions.caisseEspeces` | អតិថិជនបង់ជាប្រាក់ដុល្លារ និងប្រាក់រៀល៖ បញ្ជរគិតលុយគណនាប្រាក់អាប់ ជាប្រាក់ដុល្លារ និងប្រាក់រៀល។ | Le client paie avec des dollars et des riels : la caisse calcule la monnaie à rendre, en dollars et en riels. |
+| ⏳ à relire | `services.items.5.gallery.captions.ticket` | បង្កាន់ដៃ ជាភាសាខ្មែរ និងអង់គ្លេស៖ សរុបជាប្រាក់រៀល ប្រាក់ទទួលជាប្រាក់ដុល្លារ និងប្រាក់រៀល និងប្រាក់អាប់។ | Le ticket de caisse, en khmer et en anglais : total en riels, somme reçue en dollars et en riels, monnaie rendue. |
+| ⏳ à relire | `services.items.5.gallery.captions.caisseTelephone` | បញ្ជរគិតលុយលើទូរស័ព្ទ៖ ប្រាក់អាប់អាចជាប្រាក់ដុល្លារ និងប្រាក់រៀល ជាប្រាក់រៀលទាំងអស់ ឬជាប្រាក់ដុល្លារទាំងអស់។ | La caisse sur téléphone : la monnaie se rend en dollars et en riels, tout en riels ou tout en dollars. |
+| ⏳ à relire | `services.items.5.gallery.captions.factureKhqr` | វិក្កយបត្រអាករដែលត្រូវបង់ប្រាក់៖ ភាសាខ្មែរ និងអង់គ្លេស កាលបរិច្ឆេទ និងលេខជាភាសាខ្មែរ ចំនួនសរុបជាប្រាក់ដុល្លារ និងប្រាក់រៀល និងកូដ QR KHQR សម្រាប់ទូទាត់ប្រាក់។ | Une facture de TVA à payer : khmer et anglais, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler. |
+| ⏳ à relire | `services.items.5.gallery.captions.factureCommerciale` | វិក្កយបត្រពាណិជ្ជកម្ម ដែលប្រើលេខរៀងតែមួយជាមួយវិក្កយបត្រអាករ។ អត្រាប្តូរប្រាក់ USD/KHR របស់អគ្គនាយកដ្ឋានពន្ធដារ ត្រូវបានកំណត់ជាប់លើវិក្កយបត្រ។ | Une facture commerciale, avec la même numérotation que les factures de TVA. Le taux USD/KHR de la GDT est figé sur la facture. |
+| ⏳ à relire | `services.items.5.gallery.captions.devis` | សម្រង់តម្លៃ៖ ចំនួនសរុបជាប្រាក់រៀល គឺសម្រាប់ជាព័ត៌មានប៉ុណ្ណោះ តាមអត្រាប្តូរប្រាក់ប្រចាំថ្ងៃ។ | Un devis : le total en riels y est indicatif, au taux du jour. |
+| ⏳ à relire | `services.items.5.gallery.captions.rapport` | របាយការណ៍សេវាកម្មនៅទីតាំង ដែលអតិថិជនបានចុះហត្ថលេខានៅនឹងកន្លែង។ | Un rapport d'intervention, signé par le client sur place. |
 | ⏳ à relire | `services.items.5.trademarks` | Odoo គឺជាពាណិជ្ជសញ្ញារបស់ម្ចាស់របស់វា។ ការលើកឡើងឈ្មោះនេះ មិនមានន័យថាមានភាពជាដៃគូជាមួយក្រុមហ៊ុនដែលបង្កើតវាឡើយ។ | Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur. |
 | ⏳ à relire | `services.items.6.id` | odoo-cambodia | odoo-cambodia |
 | ⏳ à relire | `services.items.6.parent` | odoo-development | odoo-development |
@@ -509,7 +520,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.6.sections.1.list.3` | កូដ QR KHQR នៅលើវិក្កយបត្រដែលត្រូវបង់ប្រាក់។ | Un QR code KHQR sur les factures à payer. |
 | ⏳ à relire | `services.items.6.sections.2.figure` | invoice | invoice |
 | ⏳ à relire | `services.items.6.sections.3.title` | ប្រាក់ដុល្លារ និងប្រាក់រៀល | Dollar et riel |
-| ⏳ à relire | `services.items.6.sections.3.text` | នៅកម្ពុជា ជារឿយៗគេលក់ជាប្រាក់ដុល្លារ ហើយក៏ទទួលប្រាក់រៀលផងដែរ។ Odoo គ្រប់គ្រងរូបិយប័ណ្ណច្រើនបាន ខ្ញុំកែសម្រួលវាឱ្យត្រូវនឹងរបៀបធ្វើការរបស់លោកអ្នក៖ តម្លៃជាប្រាក់ដុល្លារ សរុបជាប្រាក់រៀលនៅលើវិក្កយបត្រ និងអត្រាប្ដូរប្រាក់ដែលលោកអ្នកជ្រើសរើស។ | Au Cambodge, on vend souvent en dollars et on encaisse aussi en riels. Odoo gère plusieurs monnaies ; je l'adapte à votre façon de faire : prix en dollars, total en riels sur la facture, taux de change que vous choisissez. |
+| ⏳ à relire | `services.items.6.sections.3.text` | នៅកម្ពុជា ជារឿយៗគេលក់ជាប្រាក់ដុល្លារ ហើយក៏ទទួលប្រាក់រៀលផងដែរ។ Odoo គ្រប់គ្រងរូបិយប័ណ្ណច្រើនបាន ខ្ញុំកែសម្រួលវាឱ្យត្រូវនឹងរបៀបធ្វើការរបស់លោកអ្នក៖ តម្លៃជាប្រាក់ដុល្លារ សរុបជាប្រាក់រៀលនៅលើវិក្កយបត្រ និងអត្រាប្ដូរប្រាក់ដែលលោកអ្នកជ្រើសរើស។ បញ្ជរគិតលុយ (ប្រព័ន្ធលក់ Odoo) ទទួលប្រាក់ដុល្លារ និងប្រាក់រៀល ហើយអាប់ប្រាក់ជាប្រាក់ទាំងពីរ។ | Au Cambodge, on vend souvent en dollars et on encaisse aussi en riels. Odoo gère plusieurs monnaies ; je l'adapte à votre façon de faire : prix en dollars, total en riels sur la facture, taux de change que vous choisissez. La caisse (point de vente Odoo) accepte les dollars et les riels, et rend la monnaie dans les deux. |
 | ⏳ à relire | `services.items.6.sections.4.title` | ច្បាប់ក្នុងស្រុក | Les règles locales |
 | ⏳ à relire | `services.items.6.sections.4.text` | អាករលើតម្លៃបន្ថែម (VAT) លេខរៀងវិក្កយបត្រ ព័ត៌មានដែលត្រូវតែមាន និងរបាយការណ៍សម្រាប់គណនេយ្យកររបស់លោកអ្នក៖ ខ្ញុំដាក់ចូលក្នុង Odoo នូវច្បាប់ដែលគណនេយ្យកររបស់លោកអ្នកបានផ្ទៀងផ្ទាត់។ ខ្ញុំអភិវឌ្ឍកម្មវិធី ចំណែកគណនេយ្យកររបស់លោកអ្នក ជាអ្នកប្រាប់ថាច្បាប់តម្រូវឱ្យមានអ្វីខ្លះ។ | TVA, numérotation des factures, mentions obligatoires, rapports pour votre comptable : je mets en place dans Odoo les règles que votre comptable a validées. Je développe le logiciel ; c'est votre comptable qui dit ce que la loi demande. |
 | ⏳ à relire | `services.items.6.sections.5.title` | បានធ្វើរួចហើយ៖ Odoo ផ្ទាល់ខ្លួនរបស់យើង | Déjà réalisé : notre propre Odoo |
@@ -518,14 +529,11 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.6.sections.5.link.label` | មើលការកែសម្រួល Odoo របស់យើង | Voir nos modifications d'Odoo |
 | ⏳ à relire | `services.items.6.sections.6.title` | ឆ្ពោះទៅរកការបកប្រែភាសាខ្មែរដែលមានការទទួលស្គាល់ | Vers une traduction khmère certifiée |
 | ⏳ à relire | `services.items.6.sections.6.text` | អត្ថបទភាសាខ្មែររបស់យើង ត្រូវបានបកប្រែដោយមានជំនួយពី AI ហើយមិនទាន់ត្រូវបានពិនិត្យនៅឡើយទេ។ យើងកំពុងស្វែងរកការទទួលស្គាល់ (certification) ការបកប្រែទាំងអស់នេះ ពីអាជ្ញាធរកម្ពុជា។ បច្ចុប្បន្ន ការបកប្រែទាំងនេះមិនទាន់ទទួលបានការទទួលស្គាល់នៅឡើយទេ។ | Nos textes khmers ont été traduits avec l'aide de l'IA et ne sont pas encore relus. Nous cherchons à faire certifier l'ensemble de ces traductions par les autorités cambodgiennes. Elles ne sont pas certifiées aujourd'hui. |
-| ⏳ à relire | `services.items.6.sections.7.title` | កំពុងអភិវឌ្ឍ | En cours de développement |
-| ⏳ à relire | `services.items.6.sections.7.text` | មុខងារនេះកំពុងរៀបចំ ហើយមិនទាន់អាចប្រើបាននៅឡើយទេ៖ | Cette fonction est en préparation, et pas encore disponible : |
-| ⏳ à relire | `services.items.6.sections.7.list.0` | បញ្ជរគិតលុយ (ប្រព័ន្ធលក់ Odoo) ដែលទទួលប្រាក់ដុល្លារ និងប្រាក់រៀល។ | Une caisse (point de vente Odoo) qui accepte les dollars et les riels. |
-| ⏳ à relire | `services.items.6.sections.8.title` | អ្វីដែលគួរដឹង | Ce qu'il faut savoir |
-| ⏳ à relire | `services.items.6.sections.8.list.0` | ការបកប្រែជាភាសាខ្មែរ ត្រូវបានរៀបចំដោយ AI បន្ទាប់មកត្រូវបានពិនិត្យដោយបុគ្គលិកក្នុងក្រុមការងាររបស់លោកអ្នក ដែលចេះភាសាខ្មែរ មុនពេលដាក់ឱ្យប្រើប្រាស់។ | La traduction khmère est préparée avec l'IA, puis relue par une personne de votre équipe qui parle khmer, avant la mise en service. |
-| ⏳ à relire | `services.items.6.sections.8.list.1` | ការភ្ជាប់ជាមួយសេវាអនឡាញរបស់រដ្ឋបាល ឬរបស់ធនាគារ ត្រូវសិក្សាតាមករណីនីមួយៗ។ | Les liens avec les services en ligne de l'administration ou des banques s'étudient au cas par cas. |
-| ⏳ à relire | `services.items.6.sections.8.list.2` | ខ្ញុំមិនផ្ដល់វិញ្ញាបនបត្រ ឬការអនុញ្ញាតផ្នែកពន្ធដារណាមួយឡើយ។ | Je ne délivre aucune certification ni agrément fiscal. |
-| ⏳ à relire | `services.items.6.sections.8.list.3` | យើងសាកល្បងលើឯកសារពិតរបស់លោកអ្នក មុននឹងសម្រេចចិត្ត។ | On teste sur vos vrais documents avant de décider. |
+| ⏳ à relire | `services.items.6.sections.7.title` | អ្វីដែលគួរដឹង | Ce qu'il faut savoir |
+| ⏳ à relire | `services.items.6.sections.7.list.0` | ការបកប្រែជាភាសាខ្មែរ ត្រូវបានរៀបចំដោយ AI បន្ទាប់មកត្រូវបានពិនិត្យដោយបុគ្គលិកក្នុងក្រុមការងាររបស់លោកអ្នក ដែលចេះភាសាខ្មែរ មុនពេលដាក់ឱ្យប្រើប្រាស់។ | La traduction khmère est préparée avec l'IA, puis relue par une personne de votre équipe qui parle khmer, avant la mise en service. |
+| ⏳ à relire | `services.items.6.sections.7.list.1` | ការភ្ជាប់ជាមួយសេវាអនឡាញរបស់រដ្ឋបាល ឬរបស់ធនាគារ ត្រូវសិក្សាតាមករណីនីមួយៗ។ | Les liens avec les services en ligne de l'administration ou des banques s'étudient au cas par cas. |
+| ⏳ à relire | `services.items.6.sections.7.list.2` | ខ្ញុំមិនផ្ដល់វិញ្ញាបនបត្រ ឬការអនុញ្ញាតផ្នែកពន្ធដារណាមួយឡើយ។ | Je ne délivre aucune certification ni agrément fiscal. |
+| ⏳ à relire | `services.items.6.sections.7.list.3` | យើងសាកល្បងលើឯកសារពិតរបស់លោកអ្នក មុននឹងសម្រេចចិត្ត។ | On teste sur vos vrais documents avant de décider. |
 | ⏳ à relire | `services.items.6.trademarks` | Odoo គឺជាពាណិជ្ជសញ្ញារបស់ម្ចាស់របស់វា។ ការលើកឡើងឈ្មោះនេះ មិនមានន័យថាមានភាពជាដៃគូជាមួយក្រុមហ៊ុនដែលបង្កើតវាឡើយ។ | Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur. |
 | ⏳ à relire | `services.items.7.id` | odoo | odoo |
 | ⏳ à relire | `services.items.7.parent` | infrastructure | infrastructure |
@@ -568,17 +576,22 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.7.sections.4.cards.0.list.3` | អត្រាប្តូរប្រាក់ផ្លូវការ USD/KHR ទាញយករាល់ថ្ងៃពីអគ្គនាយកដ្ឋានពន្ធដារ ឬធនាគារជាតិនៃកម្ពុជា ហើយកំណត់ជាប់លើវិក្កយបត្រ នៅពេលវិក្កយបត្រត្រូវបានបញ្ជាក់។ | Taux officiel USD/KHR récupéré chaque jour auprès de la Direction générale des impôts (GDT) ou de la Banque nationale du Cambodge, puis figé sur la facture à sa validation. |
 | ⏳ à relire | `services.items.7.sections.4.cards.0.list.4` | វិក្កយបត្រអាករ ឬវិក្កយបត្រពាណិជ្ជកម្ម ដោយប្រើលេខរៀងតែមួយ។ | Facture de TVA ou facture commerciale, avec une seule numérotation. |
 | ⏳ à relire | `services.items.7.sections.4.cards.0.list.5` | កូដ QR KHQR នៅលើវិក្កយបត្រដែលត្រូវបង់ប្រាក់។ | Un QR code KHQR sur les factures à payer. |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.title` | ទំព័រអតិថិជនជាបីភាសា | Un espace client en trois langues |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.list.0` | ជាភាសាខ្មែរ អង់គ្លេស ឬបារាំង តាមភាសារបស់អតិថិជន។ | En khmer, en anglais ou en français, dans la langue du client. |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.list.1` | សំណើជំនួយ សម្រង់តម្លៃ វិក្កយបត្រ កិច្ចសន្យា និងឧបករណ៍។ | Demandes d'assistance, devis, factures, contrats et matériel. |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.list.2` | អតិថិជនម្នាក់ៗ ឃើញតែទិន្នន័យរបស់ក្រុមហ៊ុនខ្លួនប៉ុណ្ណោះ។ | Chaque client ne voit que les données de sa société. |
-| ⏳ à relire | `services.items.7.sections.4.cards.2.title` | Odoo ជាភាសាខ្មែរសម្រាប់អតិថិជន | Odoo en khmer pour les clients |
-| ⏳ à relire | `services.items.7.sections.4.cards.2.list.0` | ប្រហែល 700 អត្ថបទ៖ ឯកសារ ទំព័រអតិថិជន និងអ៊ីមែល។ | Environ 700 textes : documents, pages de l'espace client, courriels. |
-| ⏳ à relire | `services.items.7.sections.4.cards.2.list.1` | អត្ថបទរបស់ Odoo និង OCA ដែលអតិថិជនឃើញ ដែលកំណែដើមបកប្រែតិចតួច ឬមិនបានបកប្រែសោះ។ | Les textes d'Odoo et des modules OCA que voient les clients, peu ou pas traduits à l'origine. |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.title` | ការងារនៅទីតាំង និងឧបករណ៍ | Interventions et parc matériel |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.list.0` | អតិថិជនចុះហត្ថលេខាលើការងារនៅនឹងកន្លែង តាមថេប្លេត ឬទូរស័ព្ទ។ | Le client signe l'intervention sur place, sur tablette ou téléphone. |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.list.1` | របាយការណ៍ការងារជា PDF ជាភាសាខ្មែរ និងអង់គ្លេស។ | Rapport d'intervention en PDF, en khmer et en anglais. |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.list.2` | កំណត់ត្រាសម្រាប់ឧបករណ៍នីមួយៗ ជាមួយការជូនដំណឹងមុនពេលការធានាផុតកំណត់។ | Une fiche par équipement, avec une alerte avant la fin de la garantie. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.title` | បញ្ជរគិតលុយជាប្រាក់ដុល្លារ និងប្រាក់រៀល | Une caisse en dollars et en riels |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.0` | អតិថិជនបង់ជាប្រាក់ដុល្លារ ប្រាក់រៀល ឬទាំងពីររួមគ្នា។ | Le client paie en dollars, en riels, ou avec les deux à la fois. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.1` | ប្រាក់អាប់ជាប្រាក់ដុល្លារ និងប្រាក់រៀល ជាប្រាក់រៀលទាំងអស់ ឬជាប្រាក់ដុល្លារទាំងអស់។ | La monnaie est rendue en dollars et en riels, tout en riels ou tout en dollars. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.2` | បង្កាន់ដៃជាភាសាខ្មែរ និងអង់គ្លេស ដោយមានសរុបជាប្រាក់រៀល។ | Un ticket de caisse en khmer et en anglais, avec le total en riels. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.3` | ការទូទាត់ប្រាក់តាម KHQR ដែលផ្ទៀងផ្ទាត់ជាមួយ Bakong។ | Le paiement par QR code KHQR, vérifié auprès de Bakong. |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.title` | ទំព័រអតិថិជនជាបីភាសា | Un espace client en trois langues |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.list.0` | ជាភាសាខ្មែរ អង់គ្លេស ឬបារាំង តាមភាសារបស់អតិថិជន។ | En khmer, en anglais ou en français, dans la langue du client. |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.list.1` | សំណើជំនួយ សម្រង់តម្លៃ វិក្កយបត្រ កិច្ចសន្យា និងឧបករណ៍។ | Demandes d'assistance, devis, factures, contrats et matériel. |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.list.2` | អតិថិជនម្នាក់ៗ ឃើញតែទិន្នន័យរបស់ក្រុមហ៊ុនខ្លួនប៉ុណ្ណោះ។ | Chaque client ne voit que les données de sa société. |
+| ⏳ à relire | `services.items.7.sections.4.cards.3.title` | Odoo ជាភាសាខ្មែរសម្រាប់អតិថិជន | Odoo en khmer pour les clients |
+| ⏳ à relire | `services.items.7.sections.4.cards.3.list.0` | ប្រហែល 700 អត្ថបទ៖ ឯកសារ ទំព័រអតិថិជន និងអ៊ីមែល។ | Environ 700 textes : documents, pages de l'espace client, courriels. |
+| ⏳ à relire | `services.items.7.sections.4.cards.3.list.1` | អត្ថបទរបស់ Odoo និង OCA ដែលអតិថិជនឃើញ ដែលកំណែដើមបកប្រែតិចតួច ឬមិនបានបកប្រែសោះ។ | Les textes d'Odoo et des modules OCA que voient les clients, peu ou pas traduits à l'origine. |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.title` | ការងារនៅទីតាំង និងឧបករណ៍ | Interventions et parc matériel |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.list.0` | អតិថិជនចុះហត្ថលេខាលើការងារនៅនឹងកន្លែង តាមថេប្លេត ឬទូរស័ព្ទ។ | Le client signe l'intervention sur place, sur tablette ou téléphone. |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.list.1` | របាយការណ៍ការងារជា PDF ជាភាសាខ្មែរ និងអង់គ្លេស។ | Rapport d'intervention en PDF, en khmer et en anglais. |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.list.2` | កំណត់ត្រាសម្រាប់ឧបករណ៍នីមួយៗ ជាមួយការជូនដំណឹងមុនពេលការធានាផុតកំណត់។ | Une fiche par équipement, avec une alerte avant la fin de la garantie. |
 | ⏳ à relire | `services.items.7.sections.5.title` | ឆ្ពោះទៅរកការបកប្រែភាសាខ្មែរដែលមានការទទួលស្គាល់ | Vers une traduction khmère certifiée |
 | ⏳ à relire | `services.items.7.sections.5.text` | អត្ថបទភាសាខ្មែររបស់យើង ត្រូវបានបកប្រែដោយមានជំនួយពី AI ហើយមិនទាន់ត្រូវបានពិនិត្យនៅឡើយទេ។ យើងកំពុងស្វែងរកការទទួលស្គាល់ (certification) ការបកប្រែទាំងអស់នេះ ពីអាជ្ញាធរកម្ពុជា។ បច្ចុប្បន្ន ការបកប្រែទាំងនេះមិនទាន់ទទួលបានការទទួលស្គាល់នៅឡើយទេ។ | Nos textes khmers ont été traduits avec l'aide de l'IA et ne sont pas encore relus. Nous cherchons à faire certifier l'ensemble de ces traductions par les autorités cambodgiennes. Elles ne sont pas certifiées aujourd'hui. |
 | ⏳ à relire | `services.items.7.sections.6.title` | កន្លែងដែលវាដំណើរការ | Où il tourne |
@@ -601,13 +614,17 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.7.sections.8.list.2` | Odoo ត្រូវបានអភិវឌ្ឍដោយក្រុមហ៊ុនរបស់វា គឺ Odoo SA។ ខ្ញុំមិនមែនជាដៃគូផ្លូវការរបស់ក្រុមហ៊ុននេះទេ។ | Odoo est développé par son éditeur, Odoo SA. Je ne suis pas partenaire officiel de l'éditeur. |
 | ⏳ à relire | `services.items.7.sections.8.list.3` | ទិន្នន័យរបស់លោកអ្នកនៅតែជារបស់លោកអ្នក។ ប្រសិនបើលោកអ្នកប្ដូរអ្នកផ្ដល់សេវា លោកអ្នកទទួលបានច្បាប់ចម្លងពេញលេញ និងសិទ្ធិចូលប្រើ។ | Vos données restent à vous. Si vous changez de prestataire, vous récupérez une copie complète et les accès. |
 | ⏳ à relire | `services.items.7.sections.8.list.4` | កញ្ចប់សេវា និងតម្លៃ៖ [À COMPLÉTER PAR STEFAN] | Formules et tarifs : [À COMPLÉTER PAR STEFAN] |
-| ⏳ à relire | `services.items.7.gallery.title` | ឧទាហរណ៍ឯកសារ | Exemples de documents |
-| ⏳ à relire | `services.items.7.gallery.note` | ឯកសារដែល Odoo របស់យើងបានបង្កើតនៅថ្ងៃទី 26 ខែវិច្ឆិកា ឆ្នាំ 2026 លើមូលដ្ឋានទិន្នន័យសាកល្បង៖ អតិថិជន ចំនួនទឹកប្រាក់ និងគណនីធនាគារ ជាការប្រឌិត។ អត្ថបទខ្មែរមិនទាន់បានពិនិត្យឡើងវិញនៅឡើយទេ។ | Documents produits le 26 novembre 2026 par notre Odoo, sur une base de démonstration : clients, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus. |
+| ⏳ à relire | `services.items.7.gallery.title` | ឯកសារ និងបញ្ជរគិតលុយ ជារូបភាព | Documents et caisse en images |
+| ⏳ à relire | `services.items.7.gallery.note` | រូបភាពពី Odoo របស់យើង លើមូលដ្ឋានទិន្នន័យសាកល្បង៖ បញ្ជរគិតលុយនៅថ្ងៃទី 29 ខែវិច្ឆិកា ឆ្នាំ 2026 និងឯកសារនៅថ្ងៃទី 26 ខែវិច្ឆិកា ឆ្នាំ 2026។ អតិថិជន ផលិតផល ចំនួនទឹកប្រាក់ និងគណនីធនាគារ ជាការប្រឌិត។ អត្ថបទខ្មែរមិនទាន់បានពិនិត្យឡើងវិញនៅឡើយទេ។ អេក្រង់បញ្ជរគិតលុយជាភាសាអង់គ្លេស។ | Captures de notre Odoo sur une base de démonstration : la caisse le 29 novembre 2026, les documents le 26 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus. |
+| ⏳ à relire | `services.items.7.gallery.enlarge` | ពង្រីករូបភាព | agrandir l'image |
+| ⏳ à relire | `services.items.7.gallery.captions.caisseVente` | បញ្ជរគិតលុយ (ប្រព័ន្ធលក់ Odoo)៖ ទំនិញដែលលក់ និងចំនួនសរុបជាប្រាក់ដុល្លារ។ | La caisse (point de vente Odoo) : les articles de la vente et le total en dollars. |
+| ⏳ à relire | `services.items.7.gallery.captions.caisseEspeces` | អតិថិជនបង់ជាប្រាក់ដុល្លារ និងប្រាក់រៀល៖ បញ្ជរគិតលុយគណនាប្រាក់អាប់ ជាប្រាក់ដុល្លារ និងប្រាក់រៀល។ | Le client paie avec des dollars et des riels : la caisse calcule la monnaie à rendre, en dollars et en riels. |
+| ⏳ à relire | `services.items.7.gallery.captions.ticket` | បង្កាន់ដៃ ជាភាសាខ្មែរ និងអង់គ្លេស៖ សរុបជាប្រាក់រៀល ប្រាក់ទទួលជាប្រាក់ដុល្លារ និងប្រាក់រៀល និងប្រាក់អាប់។ | Le ticket de caisse, en khmer et en anglais : total en riels, somme reçue en dollars et en riels, monnaie rendue. |
+| ⏳ à relire | `services.items.7.gallery.captions.caisseTelephone` | បញ្ជរគិតលុយលើទូរស័ព្ទ៖ ប្រាក់អាប់អាចជាប្រាក់ដុល្លារ និងប្រាក់រៀល ជាប្រាក់រៀលទាំងអស់ ឬជាប្រាក់ដុល្លារទាំងអស់។ | La caisse sur téléphone : la monnaie se rend en dollars et en riels, tout en riels ou tout en dollars. |
 | ⏳ à relire | `services.items.7.gallery.captions.factureKhqr` | វិក្កយបត្រអាករដែលត្រូវបង់ប្រាក់៖ ភាសាខ្មែរ និងអង់គ្លេស កាលបរិច្ឆេទ និងលេខជាភាសាខ្មែរ ចំនួនសរុបជាប្រាក់ដុល្លារ និងប្រាក់រៀល និងកូដ QR KHQR សម្រាប់ទូទាត់ប្រាក់។ | Une facture de TVA à payer : khmer et anglais, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler. |
 | ⏳ à relire | `services.items.7.gallery.captions.factureCommerciale` | វិក្កយបត្រពាណិជ្ជកម្ម ដែលប្រើលេខរៀងតែមួយជាមួយវិក្កយបត្រអាករ។ អត្រាប្តូរប្រាក់ USD/KHR របស់អគ្គនាយកដ្ឋានពន្ធដារ ត្រូវបានកំណត់ជាប់លើវិក្កយបត្រ។ | Une facture commerciale, avec la même numérotation que les factures de TVA. Le taux USD/KHR de la GDT est figé sur la facture. |
 | ⏳ à relire | `services.items.7.gallery.captions.devis` | សម្រង់តម្លៃ៖ ចំនួនសរុបជាប្រាក់រៀល គឺសម្រាប់ជាព័ត៌មានប៉ុណ្ណោះ តាមអត្រាប្តូរប្រាក់ប្រចាំថ្ងៃ។ | Un devis : le total en riels y est indicatif, au taux du jour. |
 | ⏳ à relire | `services.items.7.gallery.captions.rapport` | របាយការណ៍សេវាកម្មនៅទីតាំង ដែលអតិថិជនបានចុះហត្ថលេខានៅនឹងកន្លែង។ | Un rapport d'intervention, signé par le client sur place. |
-| ⏳ à relire | `services.items.7.gallery.enlarge` | ពង្រីករូបភាព | agrandir l'image |
 | ⏳ à relire | `services.items.7.trademarks` | Odoo គឺជាពាណិជ្ជសញ្ញារបស់ម្ចាស់របស់វា។ ការលើកឡើងឈ្មោះនេះ មិនមានន័យថាមានភាពជាដៃគូជាមួយក្រុមហ៊ុនដែលបង្កើតវាឡើយ។ | Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur. |
 | ⏳ à relire | `services.items.8.id` | mattermost | mattermost |
 | ⏳ à relire | `services.items.8.parent` | infrastructure | infrastructure |
@@ -1484,7 +1501,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Russe (ru) : relecture conseillée
 
-0 / 1469 textes relus.
+0 / 1486 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -1964,6 +1981,17 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.5.sections.5.list.1` | Небольшой модуль с чёткой задачей лучше большого: с каждой новой версией меньше переделок. | Un petit module bien ciblé vaut mieux qu'un gros : il y a moins à adapter à chaque nouvelle version. |
 | ⏳ à relire | `services.items.5.sections.5.list.2` | Odoo создаётся своим разработчиком. Я не являюсь официальным партнёром разработчика Odoo. | Odoo est développé par son éditeur. Je ne suis pas partenaire officiel de l'éditeur d'Odoo. |
 | ⏳ à relire | `services.items.5.sections.5.list.3` | По вашему проекту я прямо скажу, что уже делал раньше, а что будет впервые. | Pour votre projet, je vous dis clairement ce que j'ai déjà fait ailleurs, et ce qui serait nouveau. |
+| ⏳ à relire | `services.items.5.gallery.title` | Документы и касса в картинках | Documents et caisse en images |
+| ⏳ à relire | `services.items.5.gallery.note` | Снимки нашего Odoo на демонстрационной базе: касса — 29 ноября 2026 года, документы — 26 ноября 2026 года. Клиенты, товары, суммы и банковский счёт вымышлены. Кхмерские тексты ещё не вычитаны. Экраны кассы — на английском. | Captures de notre Odoo sur une base de démonstration : la caisse le 29 novembre 2026, les documents le 26 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus. |
+| ⏳ à relire | `services.items.5.gallery.enlarge` | увеличить изображение | agrandir l'image |
+| ⏳ à relire | `services.items.5.gallery.captions.caisseVente` | Касса (точка продаж Odoo): товары продажи и итог в долларах. | La caisse (point de vente Odoo) : les articles de la vente et le total en dollars. |
+| ⏳ à relire | `services.items.5.gallery.captions.caisseEspeces` | Клиент платит долларами и риелями: касса считает сдачу в долларах и риелях. | Le client paie avec des dollars et des riels : la caisse calcule la monnaie à rendre, en dollars et en riels. |
+| ⏳ à relire | `services.items.5.gallery.captions.ticket` | Чек на кхмерском и английском: итог в риелях, полученная сумма в долларах и риелях, сдача. | Le ticket de caisse, en khmer et en anglais : total en riels, somme reçue en dollars et en riels, monnaie rendue. |
+| ⏳ à relire | `services.items.5.gallery.captions.caisseTelephone` | Касса на телефоне: сдачу можно дать долларами и риелями, только риелями или только долларами. | La caisse sur téléphone : la monnaie se rend en dollars et en riels, tout en riels ou tout en dollars. |
+| ⏳ à relire | `services.items.5.gallery.captions.factureKhqr` | Счёт с НДС к оплате: кхмерский и английский, даты и цифры на кхмерском, итоги в долларах и риелях и QR-код KHQR для оплаты. | Une facture de TVA à payer : khmer et anglais, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler. |
+| ⏳ à relire | `services.items.5.gallery.captions.factureCommerciale` | Коммерческий счёт с той же нумерацией, что и счета с НДС. Курс USD/KHR от GDT фиксируется в счёте. | Une facture commerciale, avec la même numérotation que les factures de TVA. Le taux USD/KHR de la GDT est figé sur la facture. |
+| ⏳ à relire | `services.items.5.gallery.captions.devis` | Коммерческое предложение: итог в риелях указан для справки, по курсу дня. | Un devis : le total en riels y est indicatif, au taux du jour. |
+| ⏳ à relire | `services.items.5.gallery.captions.rapport` | Отчёт о выезде, подписанный клиентом на месте. | Un rapport d'intervention, signé par le client sur place. |
 | ⏳ à relire | `services.items.5.trademarks` | Odoo — товарный знак своего владельца. Его упоминание не означает какого-либо партнёрства с его разработчиком. | Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur. |
 | ⏳ à relire | `services.items.6.id` | odoo-cambodia | odoo-cambodia |
 | ⏳ à relire | `services.items.6.parent` | odoo-development | odoo-development |
@@ -1985,7 +2013,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.6.sections.1.list.3` | QR-код KHQR в счетах к оплате. | Un QR code KHQR sur les factures à payer. |
 | ⏳ à relire | `services.items.6.sections.2.figure` | invoice | invoice |
 | ⏳ à relire | `services.items.6.sections.3.title` | Доллар и риель | Dollar et riel |
-| ⏳ à relire | `services.items.6.sections.3.text` | В Камбодже цены часто указывают в долларах, а оплату принимают и в риелях. Odoo работает с несколькими валютами; я настраиваю его под ваш порядок работы: цены в долларах, итог в риелях в счёте и курс, который выбираете вы. | Au Cambodge, on vend souvent en dollars et on encaisse aussi en riels. Odoo gère plusieurs monnaies ; je l'adapte à votre façon de faire : prix en dollars, total en riels sur la facture, taux de change que vous choisissez. |
+| ⏳ à relire | `services.items.6.sections.3.text` | В Камбодже цены часто указывают в долларах, а оплату принимают и в риелях. Odoo работает с несколькими валютами; я настраиваю его под ваш порядок работы: цены в долларах, итог в риелях в счёте и курс, который выбираете вы. Касса (точка продаж Odoo) принимает доллары и риели и даёт сдачу в обеих валютах. | Au Cambodge, on vend souvent en dollars et on encaisse aussi en riels. Odoo gère plusieurs monnaies ; je l'adapte à votre façon de faire : prix en dollars, total en riels sur la facture, taux de change que vous choisissez. La caisse (point de vente Odoo) accepte les dollars et les riels, et rend la monnaie dans les deux. |
 | ⏳ à relire | `services.items.6.sections.4.title` | Местные правила | Les règles locales |
 | ⏳ à relire | `services.items.6.sections.4.text` | НДС, нумерация счетов, обязательные реквизиты, отчёты для вашего бухгалтера: я внедряю в Odoo правила, которые согласовал ваш бухгалтер. Я разрабатываю программу, а что требует закон, говорит ваш бухгалтер. | TVA, numérotation des factures, mentions obligatoires, rapports pour votre comptable : je mets en place dans Odoo les règles que votre comptable a validées. Je développe le logiciel ; c'est votre comptable qui dit ce que la loi demande. |
 | ⏳ à relire | `services.items.6.sections.5.title` | Уже сделано: наш собственный Odoo | Déjà réalisé : notre propre Odoo |
@@ -1994,14 +2022,11 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.6.sections.5.link.label` | Наши доработки Odoo | Voir nos modifications d'Odoo |
 | ⏳ à relire | `services.items.6.sections.6.title` | К сертифицированному кхмерскому переводу | Vers une traduction khmère certifiée |
 | ⏳ à relire | `services.items.6.sections.6.text` | Наши тексты на кхмерском переведены с помощью ИИ и ещё не проверены. Мы добиваемся сертификации всех этих переводов камбоджийскими властями. Сейчас они не сертифицированы. | Nos textes khmers ont été traduits avec l'aide de l'IA et ne sont pas encore relus. Nous cherchons à faire certifier l'ensemble de ces traductions par les autorités cambodgiennes. Elles ne sont pas certifiées aujourd'hui. |
-| ⏳ à relire | `services.items.6.sections.7.title` | В разработке | En cours de développement |
-| ⏳ à relire | `services.items.6.sections.7.text` | Эта функция готовится и пока недоступна: | Cette fonction est en préparation, et pas encore disponible : |
-| ⏳ à relire | `services.items.6.sections.7.list.0` | Касса (точка продаж Odoo), принимающая доллары и риели. | Une caisse (point de vente Odoo) qui accepte les dollars et les riels. |
-| ⏳ à relire | `services.items.6.sections.8.title` | Что нужно знать | Ce qu'il faut savoir |
-| ⏳ à relire | `services.items.6.sections.8.list.0` | Перевод на кхмерский готовится с помощью ИИ, затем до запуска его проверяет сотрудник вашей компании, владеющий кхмерским. | La traduction khmère est préparée avec l'IA, puis relue par une personne de votre équipe qui parle khmer, avant la mise en service. |
-| ⏳ à relire | `services.items.6.sections.8.list.1` | Связь с онлайн-сервисами госорганов или банков изучается в каждом случае отдельно. | Les liens avec les services en ligne de l'administration ou des banques s'étudient au cas par cas. |
-| ⏳ à relire | `services.items.6.sections.8.list.2` | Я не выдаю никаких сертификатов и налоговых разрешений. | Je ne délivre aucune certification ni agrément fiscal. |
-| ⏳ à relire | `services.items.6.sections.8.list.3` | Перед решением проверяем на ваших реальных документах. | On teste sur vos vrais documents avant de décider. |
+| ⏳ à relire | `services.items.6.sections.7.title` | Что нужно знать | Ce qu'il faut savoir |
+| ⏳ à relire | `services.items.6.sections.7.list.0` | Перевод на кхмерский готовится с помощью ИИ, затем до запуска его проверяет сотрудник вашей компании, владеющий кхмерским. | La traduction khmère est préparée avec l'IA, puis relue par une personne de votre équipe qui parle khmer, avant la mise en service. |
+| ⏳ à relire | `services.items.6.sections.7.list.1` | Связь с онлайн-сервисами госорганов или банков изучается в каждом случае отдельно. | Les liens avec les services en ligne de l'administration ou des banques s'étudient au cas par cas. |
+| ⏳ à relire | `services.items.6.sections.7.list.2` | Я не выдаю никаких сертификатов и налоговых разрешений. | Je ne délivre aucune certification ni agrément fiscal. |
+| ⏳ à relire | `services.items.6.sections.7.list.3` | Перед решением проверяем на ваших реальных документах. | On teste sur vos vrais documents avant de décider. |
 | ⏳ à relire | `services.items.6.trademarks` | Odoo — товарный знак своего владельца. Его упоминание не означает какого-либо партнёрства с его разработчиком. | Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur. |
 | ⏳ à relire | `services.items.7.id` | odoo | odoo |
 | ⏳ à relire | `services.items.7.parent` | infrastructure | infrastructure |
@@ -2043,17 +2068,22 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.7.sections.4.cards.0.list.3` | Официальный курс USD/KHR каждый день загружается из Главного налогового управления (GDT) или Национального банка Камбоджи и фиксируется в счёте при его проведении. | Taux officiel USD/KHR récupéré chaque jour auprès de la Direction générale des impôts (GDT) ou de la Banque nationale du Cambodge, puis figé sur la facture à sa validation. |
 | ⏳ à relire | `services.items.7.sections.4.cards.0.list.4` | Счёт с НДС или коммерческий счёт, с единой нумерацией. | Facture de TVA ou facture commerciale, avec une seule numérotation. |
 | ⏳ à relire | `services.items.7.sections.4.cards.0.list.5` | QR-код KHQR в счетах к оплате. | Un QR code KHQR sur les factures à payer. |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.title` | Личный кабинет клиента на трёх языках | Un espace client en trois langues |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.list.0` | На кхмерском, английском или французском — на языке клиента. | En khmer, en anglais ou en français, dans la langue du client. |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.list.1` | Заявки в поддержку, предложения, счета, договоры и оборудование. | Demandes d'assistance, devis, factures, contrats et matériel. |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.list.2` | Каждый клиент видит только данные своей компании. | Chaque client ne voit que les données de sa société. |
-| ⏳ à relire | `services.items.7.sections.4.cards.2.title` | Odoo на кхмерском для клиентов | Odoo en khmer pour les clients |
-| ⏳ à relire | `services.items.7.sections.4.cards.2.list.0` | Около 700 текстов: документы, страницы кабинета, письма. | Environ 700 textes : documents, pages de l'espace client, courriels. |
-| ⏳ à relire | `services.items.7.sections.4.cards.2.list.1` | Тексты Odoo и модулей OCA, которые видят клиенты, в оригинале почти или совсем не переведённые. | Les textes d'Odoo et des modules OCA que voient les clients, peu ou pas traduits à l'origine. |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.title` | Выезды и оборудование | Interventions et parc matériel |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.list.0` | Клиент подписывает работу на месте, на планшете или телефоне. | Le client signe l'intervention sur place, sur tablette ou téléphone. |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.list.1` | Отчёт о работе в PDF, на кхмерском и английском. | Rapport d'intervention en PDF, en khmer et en anglais. |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.list.2` | Карточка каждого устройства с напоминанием до окончания гарантии. | Une fiche par équipement, avec une alerte avant la fin de la garantie. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.title` | Касса в долларах и риелях | Une caisse en dollars et en riels |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.0` | Клиент платит долларами, риелями или и тем и другим сразу. | Le client paie en dollars, en riels, ou avec les deux à la fois. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.1` | Сдача — долларами и риелями, только риелями или только долларами. | La monnaie est rendue en dollars et en riels, tout en riels ou tout en dollars. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.2` | Чек на кхмерском и английском, с итогом в риелях. | Un ticket de caisse en khmer et en anglais, avec le total en riels. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.3` | Оплата по QR-коду KHQR с проверкой через Bakong. | Le paiement par QR code KHQR, vérifié auprès de Bakong. |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.title` | Личный кабинет клиента на трёх языках | Un espace client en trois langues |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.list.0` | На кхмерском, английском или французском — на языке клиента. | En khmer, en anglais ou en français, dans la langue du client. |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.list.1` | Заявки в поддержку, предложения, счета, договоры и оборудование. | Demandes d'assistance, devis, factures, contrats et matériel. |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.list.2` | Каждый клиент видит только данные своей компании. | Chaque client ne voit que les données de sa société. |
+| ⏳ à relire | `services.items.7.sections.4.cards.3.title` | Odoo на кхмерском для клиентов | Odoo en khmer pour les clients |
+| ⏳ à relire | `services.items.7.sections.4.cards.3.list.0` | Около 700 текстов: документы, страницы кабинета, письма. | Environ 700 textes : documents, pages de l'espace client, courriels. |
+| ⏳ à relire | `services.items.7.sections.4.cards.3.list.1` | Тексты Odoo и модулей OCA, которые видят клиенты, в оригинале почти или совсем не переведённые. | Les textes d'Odoo et des modules OCA que voient les clients, peu ou pas traduits à l'origine. |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.title` | Выезды и оборудование | Interventions et parc matériel |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.list.0` | Клиент подписывает работу на месте, на планшете или телефоне. | Le client signe l'intervention sur place, sur tablette ou téléphone. |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.list.1` | Отчёт о работе в PDF, на кхмерском и английском. | Rapport d'intervention en PDF, en khmer et en anglais. |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.list.2` | Карточка каждого устройства с напоминанием до окончания гарантии. | Une fiche par équipement, avec une alerte avant la fin de la garantie. |
 | ⏳ à relire | `services.items.7.sections.5.title` | К сертифицированному кхмерскому переводу | Vers une traduction khmère certifiée |
 | ⏳ à relire | `services.items.7.sections.5.text` | Наши тексты на кхмерском переведены с помощью ИИ и ещё не проверены. Мы добиваемся сертификации всех этих переводов камбоджийскими властями. Сейчас они не сертифицированы. | Nos textes khmers ont été traduits avec l'aide de l'IA et ne sont pas encore relus. Nous cherchons à faire certifier l'ensemble de ces traductions par les autorités cambodgiennes. Elles ne sont pas certifiées aujourd'hui. |
 | ⏳ à relire | `services.items.7.sections.6.title` | Где он работает | Où il tourne |
@@ -2076,13 +2106,17 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.7.sections.8.list.2` | Odoo создаётся своим разработчиком, компанией Odoo SA. Я не являюсь официальным партнёром разработчика. | Odoo est développé par son éditeur, Odoo SA. Je ne suis pas partenaire officiel de l'éditeur. |
 | ⏳ à relire | `services.items.7.sections.8.list.3` | Ваши данные остаются вашими. Если вы меняете подрядчика, вы получаете полную копию и доступы. | Vos données restent à vous. Si vous changez de prestataire, vous récupérez une copie complète et les accès. |
 | ⏳ à relire | `services.items.7.sections.8.list.4` | Варианты и цены: [À COMPLÉTER PAR STEFAN] | Formules et tarifs : [À COMPLÉTER PAR STEFAN] |
-| ⏳ à relire | `services.items.7.gallery.title` | Примеры документов | Exemples de documents |
-| ⏳ à relire | `services.items.7.gallery.note` | Документы созданы нашим Odoo 26 ноября 2026 года на демонстрационной базе: клиенты, суммы и банковский счёт вымышлены. Кхмерские тексты ещё не вычитаны. | Documents produits le 26 novembre 2026 par notre Odoo, sur une base de démonstration : clients, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus. |
+| ⏳ à relire | `services.items.7.gallery.title` | Документы и касса в картинках | Documents et caisse en images |
+| ⏳ à relire | `services.items.7.gallery.note` | Снимки нашего Odoo на демонстрационной базе: касса — 29 ноября 2026 года, документы — 26 ноября 2026 года. Клиенты, товары, суммы и банковский счёт вымышлены. Кхмерские тексты ещё не вычитаны. Экраны кассы — на английском. | Captures de notre Odoo sur une base de démonstration : la caisse le 29 novembre 2026, les documents le 26 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus. |
+| ⏳ à relire | `services.items.7.gallery.enlarge` | увеличить изображение | agrandir l'image |
+| ⏳ à relire | `services.items.7.gallery.captions.caisseVente` | Касса (точка продаж Odoo): товары продажи и итог в долларах. | La caisse (point de vente Odoo) : les articles de la vente et le total en dollars. |
+| ⏳ à relire | `services.items.7.gallery.captions.caisseEspeces` | Клиент платит долларами и риелями: касса считает сдачу в долларах и риелях. | Le client paie avec des dollars et des riels : la caisse calcule la monnaie à rendre, en dollars et en riels. |
+| ⏳ à relire | `services.items.7.gallery.captions.ticket` | Чек на кхмерском и английском: итог в риелях, полученная сумма в долларах и риелях, сдача. | Le ticket de caisse, en khmer et en anglais : total en riels, somme reçue en dollars et en riels, monnaie rendue. |
+| ⏳ à relire | `services.items.7.gallery.captions.caisseTelephone` | Касса на телефоне: сдачу можно дать долларами и риелями, только риелями или только долларами. | La caisse sur téléphone : la monnaie se rend en dollars et en riels, tout en riels ou tout en dollars. |
 | ⏳ à relire | `services.items.7.gallery.captions.factureKhqr` | Счёт с НДС к оплате: кхмерский и английский, даты и цифры на кхмерском, итоги в долларах и риелях и QR-код KHQR для оплаты. | Une facture de TVA à payer : khmer et anglais, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler. |
 | ⏳ à relire | `services.items.7.gallery.captions.factureCommerciale` | Коммерческий счёт с той же нумерацией, что и счета с НДС. Курс USD/KHR от GDT фиксируется в счёте. | Une facture commerciale, avec la même numérotation que les factures de TVA. Le taux USD/KHR de la GDT est figé sur la facture. |
 | ⏳ à relire | `services.items.7.gallery.captions.devis` | Коммерческое предложение: итог в риелях указан для справки, по курсу дня. | Un devis : le total en riels y est indicatif, au taux du jour. |
 | ⏳ à relire | `services.items.7.gallery.captions.rapport` | Отчёт о выезде, подписанный клиентом на месте. | Un rapport d'intervention, signé par le client sur place. |
-| ⏳ à relire | `services.items.7.gallery.enlarge` | увеличить изображение | agrandir l'image |
 | ⏳ à relire | `services.items.7.trademarks` | Odoo — товарный знак своего владельца. Его упоминание не означает какого-либо партнёрства с его разработчиком. | Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur. |
 | ⏳ à relire | `services.items.8.id` | mattermost | mattermost |
 | ⏳ à relire | `services.items.8.parent` | infrastructure | infrastructure |
@@ -2960,7 +2994,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Chinois simplifié (zh) : relecture conseillée
 
-0 / 1468 textes relus.
+0 / 1485 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -3440,6 +3474,17 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.5.sections.5.list.1` | 小而专一的模块比大模块好：每次新版本需要调整的地方更少。 | Un petit module bien ciblé vaut mieux qu'un gros : il y a moins à adapter à chaque nouvelle version. |
 | ⏳ à relire | `services.items.5.sections.5.list.2` | Odoo 由其开发商开发。我不是 Odoo 开发商的官方合作伙伴。 | Odoo est développé par son éditeur. Je ne suis pas partenaire officiel de l'éditeur d'Odoo. |
 | ⏳ à relire | `services.items.5.sections.5.list.3` | 关于您的项目，哪些我在别处做过，哪些是新的，我会说清楚。 | Pour votre projet, je vous dis clairement ce que j'ai déjà fait ailleurs, et ce qui serait nouveau. |
+| ⏳ à relire | `services.items.5.gallery.title` | 单据和收银台图示 | Documents et caisse en images |
+| ⏳ à relire | `services.items.5.gallery.note` | 截图来自我们 Odoo 的演示数据库：收银台截于 2026 年 11 月 29 日，单据生成于 2026 年 11 月 26 日。客户、商品、金额和银行账户均为虚构。高棉语文本尚未经过审校。收银台界面为英文。 | Captures de notre Odoo sur une base de démonstration : la caisse le 29 novembre 2026, les documents le 26 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus. |
+| ⏳ à relire | `services.items.5.gallery.enlarge` | 放大图片 | agrandir l'image |
+| ⏳ à relire | `services.items.5.gallery.captions.caisseVente` | 收银台（Odoo 销售点）：所售商品和美元总额。 | La caisse (point de vente Odoo) : les articles de la vente et le total en dollars. |
+| ⏳ à relire | `services.items.5.gallery.captions.caisseEspeces` | 顾客用美元和瑞尔付款：收银台计算找零，找美元和瑞尔。 | Le client paie avec des dollars et des riels : la caisse calcule la monnaie à rendre, en dollars et en riels. |
+| ⏳ à relire | `services.items.5.gallery.captions.ticket` | 高棉语和英语收据：瑞尔总额、收到的美元和瑞尔金额，以及找零。 | Le ticket de caisse, en khmer et en anglais : total en riels, somme reçue en dollars et en riels, monnaie rendue. |
+| ⏳ à relire | `services.items.5.gallery.captions.caisseTelephone` | 手机上的收银台：找零可以美元加瑞尔、全部瑞尔或全部美元。 | La caisse sur téléphone : la monnaie se rend en dollars et en riels, tout en riels ou tout en dollars. |
+| ⏳ à relire | `services.items.5.gallery.captions.factureKhqr` | 待付款的增值税发票：高棉语和英语，高棉文日期和数字，美元和瑞尔总额，并附 KHQR 付款二维码。 | Une facture de TVA à payer : khmer et anglais, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler. |
+| ⏳ à relire | `services.items.5.gallery.captions.factureCommerciale` | 商业发票，与增值税发票统一编号。发票上锁定税务总局（GDT）的美元/瑞尔汇率。 | Une facture commerciale, avec la même numérotation que les factures de TVA. Le taux USD/KHR de la GDT est figé sur la facture. |
+| ⏳ à relire | `services.items.5.gallery.captions.devis` | 报价单：瑞尔总额仅供参考，按当日汇率计算。 | Un devis : le total en riels y est indicatif, au taux du jour. |
+| ⏳ à relire | `services.items.5.gallery.captions.rapport` | 现场服务报告，由客户在现场签字。 | Un rapport d'intervention, signé par le client sur place. |
 | ⏳ à relire | `services.items.5.trademarks` | Odoo 是其所有者的商标。提及它并不表示与其开发商存在任何合作关系。 | Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur. |
 | ⏳ à relire | `services.items.6.id` | odoo-cambodia | odoo-cambodia |
 | ⏳ à relire | `services.items.6.parent` | odoo-development | odoo-development |
@@ -3461,7 +3506,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.6.sections.1.list.3` | 待付款发票上印有 KHQR 二维码。 | Un QR code KHQR sur les factures à payer. |
 | ⏳ à relire | `services.items.6.sections.2.figure` | invoice | invoice |
 | ⏳ à relire | `services.items.6.sections.3.title` | 美元和瑞尔 | Dollar et riel |
-| ⏳ à relire | `services.items.6.sections.3.text` | 在柬埔寨，商品常以美元标价，收款时也收瑞尔。Odoo 支持多种货币；我按您的做法来调整：美元标价、发票上显示瑞尔合计、由您决定汇率。 | Au Cambodge, on vend souvent en dollars et on encaisse aussi en riels. Odoo gère plusieurs monnaies ; je l'adapte à votre façon de faire : prix en dollars, total en riels sur la facture, taux de change que vous choisissez. |
+| ⏳ à relire | `services.items.6.sections.3.text` | 在柬埔寨，商品常以美元标价，收款时也收瑞尔。Odoo 支持多种货币；我按您的做法来调整：美元标价、发票上显示瑞尔合计、由您决定汇率。收银台（Odoo 销售点）同时收美元和瑞尔，并可用两种货币找零。 | Au Cambodge, on vend souvent en dollars et on encaisse aussi en riels. Odoo gère plusieurs monnaies ; je l'adapte à votre façon de faire : prix en dollars, total en riels sur la facture, taux de change que vous choisissez. La caisse (point de vente Odoo) accepte les dollars et les riels, et rend la monnaie dans les deux. |
 | ⏳ à relire | `services.items.6.sections.4.title` | 本地规则 | Les règles locales |
 | ⏳ à relire | `services.items.6.sections.4.text` | 增值税、发票编号、必备信息、给会计的报表：您的会计确认过的规则，由我在 Odoo 里实现。软件由我开发；法律要求什么，由您的会计来定。 | TVA, numérotation des factures, mentions obligatoires, rapports pour votre comptable : je mets en place dans Odoo les règles que votre comptable a validées. Je développe le logiciel ; c'est votre comptable qui dit ce que la loi demande. |
 | ⏳ à relire | `services.items.6.sections.5.title` | 已经完成：我们自己的 Odoo | Déjà réalisé : notre propre Odoo |
@@ -3470,14 +3515,11 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.6.sections.5.link.label` | 查看我们对 Odoo 的改进 | Voir nos modifications d'Odoo |
 | ⏳ à relire | `services.items.6.sections.6.title` | 迈向经认证的高棉语翻译 | Vers une traduction khmère certifiée |
 | ⏳ à relire | `services.items.6.sections.6.text` | 我们的高棉语文本借助 AI 翻译，尚未经过审校。我们正在寻求柬埔寨主管部门对全部这些翻译进行认证。目前它们尚未获得认证。 | Nos textes khmers ont été traduits avec l'aide de l'IA et ne sont pas encore relus. Nous cherchons à faire certifier l'ensemble de ces traductions par les autorités cambodgiennes. Elles ne sont pas certifiées aujourd'hui. |
-| ⏳ à relire | `services.items.6.sections.7.title` | 开发中 | En cours de développement |
-| ⏳ à relire | `services.items.6.sections.7.text` | 以下功能正在准备中，暂时还不能使用： | Cette fonction est en préparation, et pas encore disponible : |
-| ⏳ à relire | `services.items.6.sections.7.list.0` | 同时收美元和瑞尔的收银台（Odoo 销售点）。 | Une caisse (point de vente Odoo) qui accepte les dollars et les riels. |
-| ⏳ à relire | `services.items.6.sections.8.title` | 需要了解的事 | Ce qu'il faut savoir |
-| ⏳ à relire | `services.items.6.sections.8.list.0` | 高棉语翻译先由 AI 准备，上线前再由您团队中懂高棉语的同事审核。 | La traduction khmère est préparée avec l'IA, puis relue par une personne de votre équipe qui parle khmer, avant la mise en service. |
-| ⏳ à relire | `services.items.6.sections.8.list.1` | 与政府部门或银行在线服务的对接，需逐案评估。 | Les liens avec les services en ligne de l'administration ou des banques s'étudient au cas par cas. |
-| ⏳ à relire | `services.items.6.sections.8.list.2` | 我不出具任何认证或税务批准。 | Je ne délivre aucune certification ni agrément fiscal. |
-| ⏳ à relire | `services.items.6.sections.8.list.3` | 先用您的真实单据测试，再做决定。 | On teste sur vos vrais documents avant de décider. |
+| ⏳ à relire | `services.items.6.sections.7.title` | 需要了解的事 | Ce qu'il faut savoir |
+| ⏳ à relire | `services.items.6.sections.7.list.0` | 高棉语翻译先由 AI 准备，上线前再由您团队中懂高棉语的同事审核。 | La traduction khmère est préparée avec l'IA, puis relue par une personne de votre équipe qui parle khmer, avant la mise en service. |
+| ⏳ à relire | `services.items.6.sections.7.list.1` | 与政府部门或银行在线服务的对接，需逐案评估。 | Les liens avec les services en ligne de l'administration ou des banques s'étudient au cas par cas. |
+| ⏳ à relire | `services.items.6.sections.7.list.2` | 我不出具任何认证或税务批准。 | Je ne délivre aucune certification ni agrément fiscal. |
+| ⏳ à relire | `services.items.6.sections.7.list.3` | 先用您的真实单据测试，再做决定。 | On teste sur vos vrais documents avant de décider. |
 | ⏳ à relire | `services.items.6.trademarks` | Odoo 是其所有者的商标。提及它并不表示与其开发商存在任何合作关系。 | Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur. |
 | ⏳ à relire | `services.items.7.id` | odoo | odoo |
 | ⏳ à relire | `services.items.7.parent` | infrastructure | infrastructure |
@@ -3519,17 +3561,22 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.7.sections.4.cards.0.list.3` | 每天从柬埔寨税务总局（GDT）或柬埔寨国家银行获取官方美元/瑞尔汇率，并在发票确认时锁定。 | Taux officiel USD/KHR récupéré chaque jour auprès de la Direction générale des impôts (GDT) ou de la Banque nationale du Cambodge, puis figé sur la facture à sa validation. |
 | ⏳ à relire | `services.items.7.sections.4.cards.0.list.4` | 增值税发票或商业发票，统一编号。 | Facture de TVA ou facture commerciale, avec une seule numérotation. |
 | ⏳ à relire | `services.items.7.sections.4.cards.0.list.5` | 待付款发票上印有 KHQR 二维码。 | Un QR code KHQR sur les factures à payer. |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.title` | 三种语言的客户门户 | Un espace client en trois langues |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.list.0` | 按客户的语言显示高棉语、英语或法语。 | En khmer, en anglais ou en français, dans la langue du client. |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.list.1` | 支持请求、报价单、发票、合同和设备。 | Demandes d'assistance, devis, factures, contrats et matériel. |
-| ⏳ à relire | `services.items.7.sections.4.cards.1.list.2` | 每位客户只能看到自己公司的数据。 | Chaque client ne voit que les données de sa société. |
-| ⏳ à relire | `services.items.7.sections.4.cards.2.title` | 面向客户的高棉语 Odoo | Odoo en khmer pour les clients |
-| ⏳ à relire | `services.items.7.sections.4.cards.2.list.0` | 约 700 条文本：单据、客户门户页面、邮件。 | Environ 700 textes : documents, pages de l'espace client, courriels. |
-| ⏳ à relire | `services.items.7.sections.4.cards.2.list.1` | 客户能看到的 Odoo 和 OCA 模块文本，原版很少或完全没有翻译。 | Les textes d'Odoo et des modules OCA que voient les clients, peu ou pas traduits à l'origine. |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.title` | 上门服务和设备 | Interventions et parc matériel |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.list.0` | 客户在现场用平板或手机签字确认。 | Le client signe l'intervention sur place, sur tablette ou téléphone. |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.list.1` | 高棉语和英语的 PDF 服务报告。 | Rapport d'intervention en PDF, en khmer et en anglais. |
-| ⏳ à relire | `services.items.7.sections.4.cards.3.list.2` | 每台设备都有档案，保修到期前会提醒。 | Une fiche par équipement, avec une alerte avant la fin de la garantie. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.title` | 美元和瑞尔收银台 | Une caisse en dollars et en riels |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.0` | 顾客可用美元、瑞尔或两者同时付款。 | Le client paie en dollars, en riels, ou avec les deux à la fois. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.1` | 找零可以美元加瑞尔、全部瑞尔或全部美元。 | La monnaie est rendue en dollars et en riels, tout en riels ou tout en dollars. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.2` | 高棉语和英语收据，附瑞尔总额。 | Un ticket de caisse en khmer et en anglais, avec le total en riels. |
+| ⏳ à relire | `services.items.7.sections.4.cards.1.list.3` | KHQR 二维码付款，经 Bakong 核实。 | Le paiement par QR code KHQR, vérifié auprès de Bakong. |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.title` | 三种语言的客户门户 | Un espace client en trois langues |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.list.0` | 按客户的语言显示高棉语、英语或法语。 | En khmer, en anglais ou en français, dans la langue du client. |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.list.1` | 支持请求、报价单、发票、合同和设备。 | Demandes d'assistance, devis, factures, contrats et matériel. |
+| ⏳ à relire | `services.items.7.sections.4.cards.2.list.2` | 每位客户只能看到自己公司的数据。 | Chaque client ne voit que les données de sa société. |
+| ⏳ à relire | `services.items.7.sections.4.cards.3.title` | 面向客户的高棉语 Odoo | Odoo en khmer pour les clients |
+| ⏳ à relire | `services.items.7.sections.4.cards.3.list.0` | 约 700 条文本：单据、客户门户页面、邮件。 | Environ 700 textes : documents, pages de l'espace client, courriels. |
+| ⏳ à relire | `services.items.7.sections.4.cards.3.list.1` | 客户能看到的 Odoo 和 OCA 模块文本，原版很少或完全没有翻译。 | Les textes d'Odoo et des modules OCA que voient les clients, peu ou pas traduits à l'origine. |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.title` | 上门服务和设备 | Interventions et parc matériel |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.list.0` | 客户在现场用平板或手机签字确认。 | Le client signe l'intervention sur place, sur tablette ou téléphone. |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.list.1` | 高棉语和英语的 PDF 服务报告。 | Rapport d'intervention en PDF, en khmer et en anglais. |
+| ⏳ à relire | `services.items.7.sections.4.cards.4.list.2` | 每台设备都有档案，保修到期前会提醒。 | Une fiche par équipement, avec une alerte avant la fin de la garantie. |
 | ⏳ à relire | `services.items.7.sections.5.title` | 迈向经认证的高棉语翻译 | Vers une traduction khmère certifiée |
 | ⏳ à relire | `services.items.7.sections.5.text` | 我们的高棉语文本借助 AI 翻译，尚未经过审校。我们正在寻求柬埔寨主管部门对全部这些翻译进行认证。目前它们尚未获得认证。 | Nos textes khmers ont été traduits avec l'aide de l'IA et ne sont pas encore relus. Nous cherchons à faire certifier l'ensemble de ces traductions par les autorités cambodgiennes. Elles ne sont pas certifiées aujourd'hui. |
 | ⏳ à relire | `services.items.7.sections.6.title` | 在哪里运行 | Où il tourne |
@@ -3552,13 +3599,17 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `services.items.7.sections.8.list.2` | Odoo 由其开发商 Odoo SA 开发。我不是该开发商的官方合作伙伴。 | Odoo est développé par son éditeur, Odoo SA. Je ne suis pas partenaire officiel de l'éditeur. |
 | ⏳ à relire | `services.items.7.sections.8.list.3` | 数据始终归您所有。如果您更换服务商，可以拿到完整的数据副本和各项访问权限。 | Vos données restent à vous. Si vous changez de prestataire, vous récupérez une copie complète et les accès. |
 | ⏳ à relire | `services.items.7.sections.8.list.4` | 方案和价格：[À COMPLÉTER PAR STEFAN] | Formules et tarifs : [À COMPLÉTER PAR STEFAN] |
-| ⏳ à relire | `services.items.7.gallery.title` | 单据示例 | Exemples de documents |
-| ⏳ à relire | `services.items.7.gallery.note` | 这些单据由我们的 Odoo 于 2026 年 11 月 26 日在演示数据库上生成：客户、金额和银行账户均为虚构。高棉语文本尚未经过审校。 | Documents produits le 26 novembre 2026 par notre Odoo, sur une base de démonstration : clients, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus. |
+| ⏳ à relire | `services.items.7.gallery.title` | 单据和收银台图示 | Documents et caisse en images |
+| ⏳ à relire | `services.items.7.gallery.note` | 截图来自我们 Odoo 的演示数据库：收银台截于 2026 年 11 月 29 日，单据生成于 2026 年 11 月 26 日。客户、商品、金额和银行账户均为虚构。高棉语文本尚未经过审校。收银台界面为英文。 | Captures de notre Odoo sur une base de démonstration : la caisse le 29 novembre 2026, les documents le 26 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus. |
+| ⏳ à relire | `services.items.7.gallery.enlarge` | 放大图片 | agrandir l'image |
+| ⏳ à relire | `services.items.7.gallery.captions.caisseVente` | 收银台（Odoo 销售点）：所售商品和美元总额。 | La caisse (point de vente Odoo) : les articles de la vente et le total en dollars. |
+| ⏳ à relire | `services.items.7.gallery.captions.caisseEspeces` | 顾客用美元和瑞尔付款：收银台计算找零，找美元和瑞尔。 | Le client paie avec des dollars et des riels : la caisse calcule la monnaie à rendre, en dollars et en riels. |
+| ⏳ à relire | `services.items.7.gallery.captions.ticket` | 高棉语和英语收据：瑞尔总额、收到的美元和瑞尔金额，以及找零。 | Le ticket de caisse, en khmer et en anglais : total en riels, somme reçue en dollars et en riels, monnaie rendue. |
+| ⏳ à relire | `services.items.7.gallery.captions.caisseTelephone` | 手机上的收银台：找零可以美元加瑞尔、全部瑞尔或全部美元。 | La caisse sur téléphone : la monnaie se rend en dollars et en riels, tout en riels ou tout en dollars. |
 | ⏳ à relire | `services.items.7.gallery.captions.factureKhqr` | 待付款的增值税发票：高棉语和英语，高棉文日期和数字，美元和瑞尔总额，并附 KHQR 付款二维码。 | Une facture de TVA à payer : khmer et anglais, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler. |
 | ⏳ à relire | `services.items.7.gallery.captions.factureCommerciale` | 商业发票，与增值税发票统一编号。发票上锁定税务总局（GDT）的美元/瑞尔汇率。 | Une facture commerciale, avec la même numérotation que les factures de TVA. Le taux USD/KHR de la GDT est figé sur la facture. |
 | ⏳ à relire | `services.items.7.gallery.captions.devis` | 报价单：瑞尔总额仅供参考，按当日汇率计算。 | Un devis : le total en riels y est indicatif, au taux du jour. |
 | ⏳ à relire | `services.items.7.gallery.captions.rapport` | 现场服务报告，由客户在现场签字。 | Un rapport d'intervention, signé par le client sur place. |
-| ⏳ à relire | `services.items.7.gallery.enlarge` | 放大图片 | agrandir l'image |
 | ⏳ à relire | `services.items.7.trademarks` | Odoo 是其所有者的商标。提及它并不表示与其开发商存在任何合作关系。 | Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur. |
 | ⏳ à relire | `services.items.8.id` | mattermost | mattermost |
 | ⏳ à relire | `services.items.8.parent` | infrastructure | infrastructure |
