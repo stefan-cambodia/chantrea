@@ -869,7 +869,7 @@
           {
             "icon": "receipt",
             "title": "Already done: our own Odoo",
-            "text": "For Chantrea Systems, we have developed our own Odoo 19 Community modules: quotations and invoices in Khmer and the customer's language (English, French, Russian or Chinese), with totals in US dollars and riels, a customer portal in three languages, about 700 texts translated into Khmer, and on-site jobs signed by the customer.",
+            "text": "For Chantrea Systems, we have developed our own Odoo 19 Community modules: quotations and invoices in Khmer and the customer's language (English, French, Russian or Chinese), with totals in US dollars and riels, a customer portal in five languages, about 700 texts translated into Khmer, and on-site jobs signed by the customer.",
             "link": {
               "page": "services/odoo",
               "label": "See our changes to Odoo"
@@ -953,7 +953,7 @@
             "icon": "receipt",
             "title": "Documents in Khmer",
             "list": [
-              "Quotes, invoices, receipts and delivery slips in Khmer, or bilingual Khmer-English.",
+              "Quotes, invoices, receipts and delivery slips in Khmer, or bilingual: Khmer and each customer's language (English, French, Russian or Chinese).",
               "Khmer fonts that display and print correctly, including in PDFs.",
               "Dates and numbers in Khmer on documents.",
               "A KHQR code on invoices to be paid."
@@ -975,7 +975,7 @@
           {
             "icon": "receipt",
             "title": "Already done: our own Odoo",
-            "text": "For Chantrea Systems, we have developed our own Odoo 19 Community modules: quotations and invoices in Khmer and the customer's language (English, French, Russian or Chinese), with totals in US dollars and riels, a customer portal in three languages, about 700 texts translated into Khmer, and on-site jobs signed by the customer.",
+            "text": "For Chantrea Systems, we have developed our own Odoo 19 Community modules: quotations and invoices in Khmer and the customer's language (English, French, Russian or Chinese), with totals in US dollars and riels, a customer portal in five languages, about 700 texts translated into Khmer, and on-site jobs signed by the customer.",
             "link": {
               "page": "services/odoo",
               "label": "See our changes to Odoo"
@@ -1079,9 +1079,9 @@
               },
               {
                 "icon": "users",
-                "title": "A customer portal in three languages",
+                "title": "A customer portal in five languages",
                 "list": [
-                  "In Khmer, English or French, in the customer's language.",
+                  "In Khmer, English, French, Russian or Chinese, in the customer's language.",
                   "Support requests, quotations, invoices, contracts and equipment.",
                   "Each customer only sees their own company's data."
                 ]

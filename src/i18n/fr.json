@@ -869,7 +869,7 @@
           {
             "icon": "receipt",
             "title": "Déjà réalisé : notre propre Odoo",
-            "text": "Pour Chantrea Systems, nous avons développé nos propres modules Odoo 19 Community : devis et factures en khmer et dans la langue du client (anglais, français, russe ou chinois), avec les totaux en dollars et en riels, un espace client en trois langues, environ 700 textes traduits en khmer, et des interventions signées sur place.",
+            "text": "Pour Chantrea Systems, nous avons développé nos propres modules Odoo 19 Community : devis et factures en khmer et dans la langue du client (anglais, français, russe ou chinois), avec les totaux en dollars et en riels, un espace client en cinq langues, environ 700 textes traduits en khmer, et des interventions signées sur place.",
             "link": {
               "page": "services/odoo",
               "label": "Voir nos modifications d'Odoo"
@@ -953,7 +953,7 @@
             "icon": "receipt",
             "title": "Des documents en khmer",
             "list": [
-              "Devis, factures, reçus et bons de livraison en khmer, ou bilingues khmer-anglais.",
+              "Devis, factures, reçus et bons de livraison en khmer, ou bilingues : le khmer et la langue de chaque client (anglais, français, russe ou chinois).",
               "Des polices khmères qui s'affichent et s'impriment correctement, y compris dans les PDF.",
               "Les dates et les chiffres en khmer sur les documents.",
               "Un QR code KHQR sur les factures à payer."
@@ -975,7 +975,7 @@
           {
             "icon": "receipt",
             "title": "Déjà réalisé : notre propre Odoo",
-            "text": "Pour Chantrea Systems, nous avons développé nos propres modules Odoo 19 Community : devis et factures en khmer et dans la langue du client (anglais, français, russe ou chinois), avec les totaux en dollars et en riels, un espace client en trois langues, environ 700 textes traduits en khmer, et des interventions signées sur place.",
+            "text": "Pour Chantrea Systems, nous avons développé nos propres modules Odoo 19 Community : devis et factures en khmer et dans la langue du client (anglais, français, russe ou chinois), avec les totaux en dollars et en riels, un espace client en cinq langues, environ 700 textes traduits en khmer, et des interventions signées sur place.",
             "link": {
               "page": "services/odoo",
               "label": "Voir nos modifications d'Odoo"
@@ -1079,9 +1079,9 @@
               },
               {
                 "icon": "users",
-                "title": "Un espace client en trois langues",
+                "title": "Un espace client en cinq langues",
                 "list": [
-                  "En khmer, en anglais ou en français, dans la langue du client.",
+                  "En khmer, en anglais, en français, en russe ou en chinois, dans la langue du client.",
                   "Demandes d'assistance, devis, factures, contrats et matériel.",
                   "Chaque client ne voit que les données de sa société."
                 ]
