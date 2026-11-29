@@ -1,4 +1,4 @@
-// Derniers changements des dépôts publics, pour la page « Derniers commits ».
+// Derniers changements des dépôts du compte, publics et privés, pour la page « Derniers commits ».
 //
 // La liste est lue sur GitHub AU MOMENT OÙ LE SITE EST CONSTRUIT, puis écrite dans la page :
 // elle s'affiche donc sans JavaScript, et les moteurs de recherche la lisent.
@@ -9,18 +9,26 @@
 // dans le navigateur du visiteur et remplace la liste si un dépôt a reçu un envoi depuis.
 // Les deux lectures suivent la même règle : garder les deux fichiers d'accord.
 //
-// Seuls les dépôts PUBLICS du compte (site.config.mjs → github) sont lus : jamais un dépôt privé,
-// jamais une copie (fork) du projet de quelqu'un d'autre.
+// Les dépôts du compte (site.config.mjs → github) sont lus, sauf les copies (fork) du projet de
+// quelqu'un d'autre. Les dépôts PRIVÉS ne sont lus qu'avec un jeton personnel, CHANGES_TOKEN
+// (secret du dépôt, voir README.md) : le jeton du workflow, GITHUB_TOKEN, ne voit pas les autres
+// dépôts privés. Sans CHANGES_TOKEN, la liste ne contient que les dépôts publics.
+// Un changement d'un dépôt privé est affiché sans lien (GitHub refuserait la page aux visiteurs),
+// et le navigateur ne peut pas le relire : il garde ceux écrits ici (voir whats-new.astro).
 import config from '../../site.config.mjs';
 
 export const MAX_CHANGES = 20;
 const MAX_REPOS = 12;
 const API = 'https://api.github.com';
 
+// Jeton personnel en lecture seule : il ouvre aussi les dépôts privés du compte.
+const PRIVATE_TOKEN = process.env.CHANGES_TOKEN;
+
 async function api(path) {
   const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'static-site-build' };
-  // Dans GitHub Actions, le jeton du workflow évite la limite de 60 lectures par heure.
-  if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  // Dans GitHub Actions, le jeton du workflow évite au moins la limite de 60 lectures par heure.
+  const token = PRIVATE_TOKEN || process.env.GITHUB_TOKEN;
+  if (token) headers.Authorization = `Bearer ${token}`;
   let failure;
   for (let attempt = 0; attempt < 3; attempt++) {
     if (attempt) await new Promise((resolve) => setTimeout(resolve, attempt * 1500));
@@ -41,17 +49,24 @@ async function commitsOf(repo) {
   const commits = await api(`/repos/${repo.full_name}/commits?per_page=${MAX_CHANGES}`);
   return commits.map((c) => ({
     repo: repo.name,
-    repoUrl: repo.html_url,
+    private: repo.private,
+    repoUrl: repo.private ? null : repo.html_url,
     sha: c.sha,
-    url: c.html_url,
+    url: repo.private ? null : c.html_url,
     message: (c.commit.message || '').split('\n')[0].trim(),
     date: c.commit.committer?.date || c.commit.author?.date,
   }));
 }
 
 async function load() {
-  const repos = (await api(`/users/${config.github}/repos?per_page=100&sort=pushed`))
-    .filter((r) => !r.private && !r.fork && r.pushed_at)
+  // Avec le jeton personnel, /user/repos donne aussi les dépôts privés ; /users/<compte>/repos
+  // ne donne jamais que les publics.
+  if (!PRIVATE_TOKEN) console.warn('[Derniers commits] Pas de CHANGES_TOKEN : dépôts publics seulement.');
+  const owner = config.github.toLowerCase();
+  const repos = (await api(PRIVATE_TOKEN
+    ? '/user/repos?per_page=100&sort=pushed&affiliation=owner&visibility=all'
+    : `/users/${config.github}/repos?per_page=100&sort=pushed`))
+    .filter((r) => r.owner?.login?.toLowerCase() === owner && !r.fork && r.pushed_at)
     .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
     .slice(0, MAX_REPOS);
 

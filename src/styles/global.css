@@ -1143,13 +1143,15 @@ h2.group-title { margin-top: 0; }
   padding: .15rem .5rem; border-radius: 6px; border: 1px solid var(--line); background: var(--bg-alt);
   font-family: var(--font-mono); font-size: .78rem; font-weight: 700; line-height: 1.5; color: var(--text); text-decoration: none;
 }
-.change__repo:hover { border-color: var(--accent); }
+a.change__repo:hover { border-color: var(--accent); }
+/* Dépôt privé : pas de lien, bordure en pointillés. */
+.change__repo--private { border-style: dashed; color: var(--muted); }
 /* Message coupé après deux lignes : certains sont très longs ; le lien mène au texte complet. */
 .change__message {
   grid-area: message; color: var(--text); text-decoration: none; overflow-wrap: anywhere;
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
 }
-.change__message:hover { color: var(--accent); text-decoration: underline; }
+a.change__message:hover { color: var(--accent); text-decoration: underline; }
 .change__sha { grid-area: sha; font-family: var(--font-mono); font-size: .8rem; color: var(--muted); }
 .changes__foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; margin: 1.5rem 0 0; color: var(--muted); font-size: .95rem; }
 .changes__foot a { font-weight: 600; }

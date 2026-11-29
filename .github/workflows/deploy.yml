@@ -25,6 +25,9 @@ jobs:
     env:
       # Jeton du workflow : lit les dépôts publics sans la limite de 60 lectures par heure.
       GITHUB_TOKEN: ${{ github.token }}
+      # Jeton personnel en lecture seule (secret du dépôt) : lit aussi les dépôts privés.
+      # Sans ce secret, la page « Derniers commits » ne montre que les dépôts publics.
+      CHANGES_TOKEN: ${{ secrets.CHANGES_TOKEN }}
       # Mise à jour programmée : si GitHub ne donne pas la liste, la construction échoue
       # et le site en ligne reste tel quel, avec sa liste précédente.
       CHANGES_REQUIRED: ${{ github.event_name == 'schedule' && '1' || '' }}

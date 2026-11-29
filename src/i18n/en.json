@@ -45,8 +45,8 @@
       "description": "The HMS hotel software, a site for learning Khmer, Android games and an emulator, projects in development such as Angkor in 3D, and music in the browser."
     },
     "whatsNew": {
-      "title": "Last commits in our public projects — Chantrea Systems",
-      "description": "The latest changes recorded in Chantrea Systems' public projects, newest first, read from GitHub."
+      "title": "Last commits in our projects — Chantrea Systems",
+      "description": "The latest changes recorded in Chantrea Systems' projects, public and private, newest first, read from GitHub."
     },
     "about": {
       "title": "About — Chantrea Systems",
@@ -2719,10 +2719,11 @@
   },
   "whatsNew": {
     "title": "Last commits",
-    "lead": "The latest changes recorded in our public projects, newest first: a view of what is moving forward right now.",
+    "lead": "The latest changes recorded in our projects, public and private, newest first: a view of what is moving forward right now. Private projects have no link: their code is not public.",
     "source": "List read from GitHub and refreshed several times a day. Last refreshed: {date}. Times are Cambodia time.",
     "asWritten": "Each line is shown as it was written, in French or in English.",
     "count": "Changes: {changes} · Projects: {projects}",
+    "private": "private project",
     "all": "All activity on GitHub",
     "error": "The list could not be read from GitHub when the site was last refreshed."
   },

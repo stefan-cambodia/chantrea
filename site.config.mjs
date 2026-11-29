@@ -30,8 +30,9 @@ export default {
   // français (environ 105 px) et en russe (environ 125 px) sur un écran de 1200 px ou plus.
   portalUrl: null,
 
-  // Compte GitHub dont les dépôts PUBLICS alimentent la page « Derniers commits »
-  // (liste lue à chaque construction du site, voir src/lib/changes.js).
+  // Compte GitHub dont les dépôts, publics et privés, alimentent la page « Derniers commits »
+  // (liste lue à chaque construction du site, voir src/lib/changes.js ; les dépôts privés
+  // demandent le secret CHANGES_TOKEN, voir README.md).
   github: 'stefan-cambodia',
 
   location: {

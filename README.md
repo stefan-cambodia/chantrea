@@ -122,8 +122,21 @@ Règle : décrire ce que le projet fait pour l'utilisateur, jamais comment il es
 ## Page « Derniers commits »
 
 La page `/fr/whats-new/` (lien « Derniers commits » du menu ; elle s'appelait « Quoi de neuf ? » à sa création) affiche les 20 derniers changements des
-dépôts **publics** du compte GitHub noté dans `site.config.mjs` → `github`, regroupés par jour, à
-l'heure du Cambodge. Les dépôts privés et les copies (forks) n'y apparaissent jamais.
+dépôts du compte GitHub noté dans `site.config.mjs` → `github`, **publics et privés**, regroupés par
+jour, à l'heure du Cambodge. Les copies (forks) n'y apparaissent jamais.
+
+- **Dépôts privés** : ils ne sont lus qu'avec un jeton personnel, le secret `CHANGES_TOKEN` du dépôt
+  `chantrea` (le jeton du workflow ne voit que ce dépôt-ci). À créer une fois :
+  GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** →
+  *Generate new token* ; Resource owner : `stefan-cambodia` ; Repository access : **All repositories** ;
+  Permissions → Repository : **Contents : Read-only** (Metadata : Read-only vient avec). Puis le
+  copier dans `chantrea` → Settings → Secrets and variables → Actions → *New repository secret*,
+  nom `CHANGES_TOKEN` (ou `gh secret set CHANGES_TOKEN -R stefan-cambodia/chantrea`). Penser à le
+  renouveler avant sa date d'expiration. Sans ce secret, la page n'affiche que les dépôts publics.
+  En local : `CHANGES_TOKEN=$(gh auth token) npm run build`.
+- Un changement d'un dépôt privé montre le nom du dépôt et la première ligne du message, **sans
+  lien** (GitHub refuserait la page aux visiteurs). Tout message de commit d'un dépôt privé devient
+  donc public : ne pas y écrire de nom de client, d'adresse de serveur ni de secret.
 
 - La liste est lue sur GitHub **pendant la construction du site** (`src/lib/changes.js`), puis écrite
   dans la page : elle s'affiche sans JavaScript, et les moteurs de recherche la lisent.
@@ -132,7 +145,8 @@ l'heure du Cambodge. Les dépôts privés et les copies (forks) n'y apparaissent
   programmées : le 26 et le 27 novembre 2026, les deux premières n'ont pas été lancées.
 - Entre deux publications, un script dans la page (`src/pages/[lang]/whats-new.astro`) relit GitHub
   **dans le navigateur du visiteur** et remplace la liste si un dépôt a reçu un envoi depuis la
-  construction. Le navigateur contacte alors `api.github.com`, sans identification : GitHub accepte
+  construction (dépôts publics seulement ; les changements privés sont repris de la construction).
+  Le navigateur contacte alors `api.github.com`, sans identification : GitHub accepte
   60 lectures par heure et par adresse ; une visite en utilise 1 s'il n'y a rien de nouveau, sinon
   de 4 à 13, et le résultat est gardé dix minutes dans l'onglet (`sessionStorage`, pas de cookie).
   Si GitHub ne répond pas, la liste écrite à la construction reste affichée.

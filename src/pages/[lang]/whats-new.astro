@@ -1,11 +1,13 @@
 ---
-// Derniers commits : les derniers changements des projets publics, regroupés par jour.
+// Derniers commits : les derniers changements des projets, publics et privés, regroupés par jour.
 // La liste est écrite deux fois :
 // 1. pendant la construction du site (src/lib/changes.js) : du HTML simple, lisible sans
 //    JavaScript ;
 // 2. dans le navigateur, par le script en bas de page : il relit GitHub et remplace la liste
 //    quand un dépôt a reçu un envoi depuis la construction. Si GitHub ne répond pas, la liste
 //    écrite à la construction reste affichée.
+// Les changements des dépôts privés sont écrits sans lien. Le navigateur ne peut pas les relire :
+// il garde ceux de la construction (data-private) et les mêle aux changements publics relus.
 import config from '../../../site.config.mjs';
 import Page from '../../layouts/Page.astro';
 import PageHero from '../../components/PageHero.astro';
@@ -42,6 +44,7 @@ const count = n.count
   .replace('{changes}', String(items.length))
   .replace('{projects}', String(new Set(items.map((c) => c.repo)).size));
 const [sourceBefore, sourceAfter = ''] = n.source.split('{date}');
+const privateItems = JSON.stringify(items.filter((c) => c.private));
 
 // Le script en bas de page doit écrire les mêmes dates que ci-dessus. Il ne peut pas compter sur
 // le navigateur : Chrome ne connaît pas le khmer et écrirait les jours dans une autre langue.
@@ -76,6 +79,8 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
       data-built={at.toISOString()}
       data-failed={failed ? '' : undefined}
       data-count={n.count}
+      data-private={privateItems}
+      data-private-label={n.private}
       data-new-window={tr.a11y.newWindow}
     >
       {failed && <p class="note changes__error" data-changes="error">{n.error}</p>}
@@ -88,13 +93,23 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
               {day.items.map((c) => (
                 <li class="change">
                   <time class="change__time" datetime={c.date}>{c.time}</time>
-                  <a class="change__repo" href={c.repoUrl} target="_blank" rel="noopener">
-                    {c.repo}<span class="sr-only"> {tr.a11y.newWindow}</span>
-                  </a>
+                  {c.private ? (
+                    <span class="change__repo change__repo--private" title={n.private}>
+                      {c.repo}<span class="sr-only"> ({n.private})</span>
+                    </span>
+                  ) : (
+                    <a class="change__repo" href={c.repoUrl} target="_blank" rel="noopener">
+                      {c.repo}<span class="sr-only"> {tr.a11y.newWindow}</span>
+                    </a>
+                  )}
                   {/* Les messages sont en français ou en anglais selon le projet : pas d'attribut lang fiable. */}
-                  <a class="change__message" href={c.url} title={c.message} target="_blank" rel="noopener">
-                    {c.message || c.short}<span class="sr-only"> {tr.a11y.newWindow}</span>
-                  </a>
+                  {c.private ? (
+                    <span class="change__message" title={c.message}>{c.message || c.short}</span>
+                  ) : (
+                    <a class="change__message" href={c.url} title={c.message} target="_blank" rel="noopener">
+                      {c.message || c.short}<span class="sr-only"> {tr.a11y.newWindow}</span>
+                    </a>
+                  )}
                   <span class="change__sha" aria-hidden="true">{c.short}</span>
                 </li>
               ))}
@@ -113,8 +128,9 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
 
   <script is:inline>
     // Rafraîchit la liste dans le navigateur, entre deux publications du site.
-    // Même règle que src/lib/changes.js (dépôts publics, hors copies, du plus récent au plus
-    // ancien) : garder les deux d'accord. Aucun cookie : le résultat est gardé dix minutes dans
+    // Même règle que src/lib/changes.js (dépôts du compte, hors copies, du plus récent au plus
+    // ancien) : garder les deux d'accord. Sans jeton, GitHub ne donne ici que les dépôts publics :
+    // les changements privés sont ceux écrits à la construction (data-private). Aucun cookie : le résultat est gardé dix minutes dans
     // la mémoire de l'onglet (sessionStorage), pour ne pas relire GitHub à chaque page.
     // À la moindre erreur (GitHub muet, limite de lectures atteinte), la liste écrite à la
     // construction reste telle quelle.
@@ -125,6 +141,7 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
       var formats = JSON.parse(d.formats);
       var MAX = Number(d.max), MAX_REPOS = 12, TTL = 6e5, KEY = 'changes-v1';
       var built = Date.parse(d.built);
+      var privateList = JSON.parse(d.private || '[]');
       var part = function (name) { return root.querySelector('[data-changes="' + name + '"]'); };
 
       async function get(path) {
@@ -219,12 +236,21 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
           var short = c.sha.slice(0, 7);
           var time = el('time', 'change__time', write(c.date, formats.time));
           time.dateTime = c.date;
-          var message = link('change__message', c.url, c.message || short);
+          var repo, message;
+          if (c.private) {
+            repo = el('span', 'change__repo change__repo--private', c.repo);
+            repo.title = d.privateLabel;
+            repo.append(el('span', 'sr-only', ' (' + d.privateLabel + ')'));
+            message = el('span', 'change__message', c.message || short);
+          } else {
+            repo = link('change__repo', c.repoUrl, c.repo);
+            message = link('change__message', c.url, c.message || short);
+          }
           message.title = c.message;
           var sha = el('span', 'change__sha', short);
           sha.setAttribute('aria-hidden', 'true');
           var li = el('li', 'change');
-          li.append(time, link('change__repo', c.repoUrl, c.repo), message, sha);
+          li.append(time, repo, message, sha);
           ul.append(li);
         });
         part('days').replaceChildren(days);
@@ -267,7 +293,12 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
           try { sessionStorage.setItem(KEY, JSON.stringify(kept)); } catch (e) {}
         }
 
-        if (kept.list) show(kept.list);
+        // Changements publics relus, mêlés aux changements privés écrits à la construction.
+        if (kept.list) {
+          show(kept.list.concat(privateList)
+            .sort(function (a, b) { return Date.parse(b.date) - Date.parse(a.date); })
+            .slice(0, MAX));
+        }
         mark(kept.t);
       } catch (e) {}
     })();

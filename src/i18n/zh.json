@@ -45,8 +45,8 @@
       "description": "HMS 酒店管理软件、一个高棉语学习网站、Android 游戏和模拟器、开发中的项目（如 3D 吴哥），以及在浏览器里运行的音乐。"
     },
     "whatsNew": {
-      "title": "公开项目的最新提交 — Chantrea Systems",
-      "description": "Chantrea Systems 公开项目中记录的最新更改，从新到旧，读取自 GitHub。"
+      "title": "我们项目的最新提交 — Chantrea Systems",
+      "description": "Chantrea Systems 公开和私有项目中记录的最新更改，从新到旧，读取自 GitHub。"
     },
     "about": {
       "title": "关于 — Chantrea Systems",
@@ -2718,10 +2718,11 @@
   },
   "whatsNew": {
     "title": "最新提交",
-    "lead": "我们公开项目中记录的最新更改，从新到旧：一览目前正在推进的工作。",
+    "lead": "我们公开和私有项目中记录的最新更改，从新到旧：一览目前正在推进的工作。私有项目没有链接：其代码未公开。",
     "source": "列表读取自 GitHub，每天更新数次。最近更新：{date}。时间均为柬埔寨时间。",
     "asWritten": "每一行均按原文显示，为法语或英语。",
     "count": "更改：{changes} · 项目：{projects}",
+    "private": "私有项目",
     "all": "GitHub 上的全部动态",
     "error": "网站上次更新时，未能从 GitHub 读取列表。"
   },
