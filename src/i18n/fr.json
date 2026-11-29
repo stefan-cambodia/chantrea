@@ -938,7 +938,9 @@
             "title": "Des documents en khmer",
             "list": [
               "Devis, factures, reçus et bons de livraison en khmer, ou bilingues khmer-anglais.",
-              "Des polices khmères qui s'affichent et s'impriment correctement, y compris dans les PDF."
+              "Des polices khmères qui s'affichent et s'impriment correctement, y compris dans les PDF.",
+              "Les dates et les chiffres en khmer sur les documents.",
+              "Un QR code KHQR sur les factures à payer."
             ]
           },
           {
@@ -971,11 +973,9 @@
           {
             "pending": true,
             "title": "En cours de développement",
-            "text": "Ces fonctions sont en préparation, et pas encore disponibles :",
+            "text": "Cette fonction est en préparation, et pas encore disponible :",
             "list": [
-              "Les dates et les chiffres en khmer sur les documents.",
-              "Une caisse (point de vente Odoo) qui accepte les dollars et les riels.",
-              "Le paiement par QR code KHQR."
+              "Une caisse (point de vente Odoo) qui accepte les dollars et les riels."
             ]
           },
           {
@@ -1052,9 +1052,11 @@
                 "title": "Devis et factures cambodgiens",
                 "list": [
                   "Imprimés en khmer, avec l'anglais juste en dessous.",
+                  "Dates et chiffres en khmer.",
                   "Total en dollars et en riels.",
                   "Taux officiel USD/KHR récupéré chaque jour auprès de la Direction générale des impôts (GDT) ou de la Banque nationale du Cambodge, puis figé sur la facture à sa validation.",
-                  "Facture de TVA ou facture commerciale, avec une seule numérotation."
+                  "Facture de TVA ou facture commerciale, avec une seule numérotation.",
+                  "Un QR code KHQR sur les factures à payer."
                 ]
               },
               {
@@ -1125,6 +1127,18 @@
             ]
           }
         ],
+        "gallery": {
+          "title": "Exemples de documents",
+          "note": "Documents produits le 26 novembre 2026 par notre Odoo, sur une base de démonstration : clients, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus.",
+          "captions": {
+            "factureKhqr": "Une facture de TVA à payer : khmer et anglais, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler.",
+            "factureCommerciale": "Une facture commerciale, avec la même numérotation que les factures de TVA. Le taux USD/KHR de la GDT est figé sur la facture.",
+            "devis": "Un devis : le total en riels y est indicatif, au taux du jour.",
+            "rapport": "Un rapport d'intervention, signé par le client sur place."
+          },
+          "enlarge": "agrandir l'image"
+        },
+        "galleryAfter": 6,
         "trademarks": "Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur."
       },
       {

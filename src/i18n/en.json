@@ -938,7 +938,9 @@
             "title": "Documents in Khmer",
             "list": [
               "Quotes, invoices, receipts and delivery slips in Khmer, or bilingual Khmer-English.",
-              "Khmer fonts that display and print correctly, including in PDFs."
+              "Khmer fonts that display and print correctly, including in PDFs.",
+              "Dates and numbers in Khmer on documents.",
+              "A KHQR code on invoices to be paid."
             ]
           },
           {
@@ -971,11 +973,9 @@
           {
             "pending": true,
             "title": "In development",
-            "text": "These features are being prepared and are not available yet:",
+            "text": "This feature is being prepared and is not available yet:",
             "list": [
-              "Dates and numbers in Khmer on documents.",
-              "A till (Odoo point of sale) that accepts dollars and riels.",
-              "Payment by KHQR code."
+              "A till (Odoo point of sale) that accepts dollars and riels."
             ]
           },
           {
@@ -1052,9 +1052,11 @@
                 "title": "Cambodian quotations and invoices",
                 "list": [
                   "Printed in Khmer, with the English just below.",
+                  "Dates and numbers in Khmer.",
                   "Totals in US dollars and in riels.",
                   "Official USD/KHR rate fetched every day from the General Department of Taxation (GDT) or the National Bank of Cambodia, then fixed on the invoice when it is validated.",
-                  "VAT invoice or commercial invoice, with a single numbering."
+                  "VAT invoice or commercial invoice, with a single numbering.",
+                  "A KHQR code on invoices to be paid."
                 ]
               },
               {
@@ -1125,6 +1127,18 @@
             ]
           }
         ],
+        "gallery": {
+          "title": "Sample documents",
+          "note": "Documents produced on 26 November 2026 by our Odoo, on a demonstration database: customers, amounts and bank account are fictitious. The Khmer texts have not been reviewed yet.",
+          "captions": {
+            "factureKhqr": "A VAT invoice to be paid: Khmer and English, Khmer dates and numbers, totals in dollars and riels, and a KHQR code to pay it.",
+            "factureCommerciale": "A commercial invoice, numbered in the same series as VAT invoices. The GDT USD/KHR rate is fixed on the invoice.",
+            "devis": "A quotation: the total in riels is for information only, at the day's rate.",
+            "rapport": "An on-site service report, signed by the customer on site."
+          },
+          "enlarge": "enlarge image"
+        },
+        "galleryAfter": 6,
         "trademarks": "Odoo is a trademark of its owner. Mentioning it does not imply any partnership with its publisher."
       },
       {

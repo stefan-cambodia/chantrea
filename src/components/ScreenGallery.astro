@@ -1,13 +1,13 @@
 ---
 // Galerie de captures : images optimisées (AVIF/WebP, plusieurs tailles),
 // chargées seulement quand elles approchent de l'écran. Un clic ouvre la grande version.
-// screens : [{ caption, src }], la première en grand (sauf capture en hauteur).
+// screens : [{ caption, src, document? }], la première en grand (sauf capture en hauteur ou document).
 // Les captures de téléphone tenu droit (hauteur > 1,6 × largeur) s'affichent deux par ligne sur téléphone, quatre sur grand écran.
 // texts   : { title, note, enlarge, captions } (ex. hms.gallery d'un fichier de langue).
 // alt     : fond alterné (section--alt).
 import { Picture, getImage } from 'astro:assets';
 
-interface Props { screens: { caption: string; src: ImageMetadata }[]; texts: any; alt?: boolean }
+interface Props { screens: { caption: string; src: ImageMetadata; document?: boolean }[]; texts: any; alt?: boolean }
 const { screens: list, texts: g, alt = false } = Astro.props;
 const screens = await Promise.all(
   list.map(async (s, i) => ({
@@ -17,7 +17,8 @@ const screens = await Promise.all(
     // Capture de téléphone tenu droit : nettement plus haute que large (ex. 540 × 1200).
     // Une capture d'ordinateur un peu haute (ex. 1440 × 1795) garde la largeur normale.
     tall: s.src.height > s.src.width * 1.6,
-    featured: i === 0 && s.src.height <= s.src.width * 1.6,
+    // Page de document (facture, devis) : jamais en pleine largeur.
+    featured: i === 0 && !s.document && s.src.height <= s.src.width * 1.6,
     eager: i === 0,
   })),
 );
