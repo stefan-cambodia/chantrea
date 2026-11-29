@@ -869,7 +869,7 @@
           {
             "icon": "receipt",
             "title": "Déjà réalisé : notre propre Odoo",
-            "text": "Pour Chantrea Systems, nous avons développé nos propres modules Odoo 19 Community : devis et factures en khmer et en anglais, avec les totaux en dollars et en riels, un espace client en trois langues, environ 700 textes traduits en khmer, et des interventions signées sur place.",
+            "text": "Pour Chantrea Systems, nous avons développé nos propres modules Odoo 19 Community : devis et factures en khmer et dans la langue du client (anglais, français, russe ou chinois), avec les totaux en dollars et en riels, un espace client en trois langues, environ 700 textes traduits en khmer, et des interventions signées sur place.",
             "link": {
               "page": "services/odoo",
               "label": "Voir nos modifications d'Odoo"
@@ -912,14 +912,14 @@
         ],
         "gallery": {
           "title": "Documents et caisse en images",
-          "note": "Captures de notre Odoo sur une base de démonstration : la caisse le 29 novembre 2026, les documents le 26 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus.",
+          "note": "Captures de notre Odoo sur une base de démonstration : la caisse, les documents et le ticket le 29 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Documents et ticket en khmer et en français, pour un client francophone. Les textes khmers ne sont pas encore relus.",
           "enlarge": "agrandir l'image",
           "captions": {
             "caisseVente": "La caisse (point de vente Odoo) : les articles de la vente et le total en dollars.",
             "caisseEspeces": "Le client paie avec des dollars et des riels : la caisse calcule la monnaie à rendre, en dollars et en riels.",
-            "ticket": "Le ticket de caisse, en khmer et en anglais : total en riels, somme reçue en dollars et en riels, monnaie rendue.",
+            "ticket": "Le ticket de caisse, en khmer et dans la langue du client (ici le français) : total en riels, somme reçue en dollars et en riels, monnaie rendue.",
             "caisseTelephone": "La caisse sur téléphone : la monnaie se rend en dollars et en riels, tout en riels ou tout en dollars.",
-            "factureKhqr": "Une facture de TVA à payer : khmer et anglais, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler.",
+            "factureKhqr": "Une facture de TVA à payer : khmer et français, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler.",
             "factureCommerciale": "Une facture commerciale, avec la même numérotation que les factures de TVA. Le taux USD/KHR de la GDT est figé sur la facture.",
             "devis": "Un devis : le total en riels y est indicatif, au taux du jour.",
             "rapport": "Un rapport d'intervention, signé par le client sur place."
@@ -975,7 +975,7 @@
           {
             "icon": "receipt",
             "title": "Déjà réalisé : notre propre Odoo",
-            "text": "Pour Chantrea Systems, nous avons développé nos propres modules Odoo 19 Community : devis et factures en khmer et en anglais, avec les totaux en dollars et en riels, un espace client en trois langues, environ 700 textes traduits en khmer, et des interventions signées sur place.",
+            "text": "Pour Chantrea Systems, nous avons développé nos propres modules Odoo 19 Community : devis et factures en khmer et dans la langue du client (anglais, français, russe ou chinois), avec les totaux en dollars et en riels, un espace client en trois langues, environ 700 textes traduits en khmer, et des interventions signées sur place.",
             "link": {
               "page": "services/odoo",
               "label": "Voir nos modifications d'Odoo"
@@ -1059,7 +1059,7 @@
                 "icon": "receipt",
                 "title": "Devis et factures cambodgiens",
                 "list": [
-                  "Imprimés en khmer, avec l'anglais juste en dessous.",
+                  "Imprimés en khmer, avec la langue du client juste en dessous : anglais, français, russe ou chinois.",
                   "Dates et chiffres en khmer.",
                   "Total en dollars et en riels.",
                   "Taux officiel USD/KHR récupéré chaque jour auprès de la Direction générale des impôts (GDT) ou de la Banque nationale du Cambodge, puis figé sur la facture à sa validation.",
@@ -1073,7 +1073,7 @@
                 "list": [
                   "Le client paie en dollars, en riels, ou avec les deux à la fois.",
                   "La monnaie est rendue en dollars et en riels, tout en riels ou tout en dollars.",
-                  "Un ticket de caisse en khmer et en anglais, avec le total en riels.",
+                  "Un ticket de caisse en khmer et dans la langue du client, avec le total en riels.",
                   "Le paiement par QR code KHQR, vérifié auprès de Bakong."
                 ]
               },
@@ -1099,7 +1099,7 @@
                 "title": "Interventions et parc matériel",
                 "list": [
                   "Le client signe l'intervention sur place, sur tablette ou téléphone.",
-                  "Rapport d'intervention en PDF, en khmer et en anglais.",
+                  "Rapport d'intervention en PDF, en khmer et dans la langue du client.",
                   "Une fiche par équipement, avec une alerte avant la fin de la garantie."
                 ]
               }
@@ -1147,14 +1147,14 @@
         ],
         "gallery": {
           "title": "Documents et caisse en images",
-          "note": "Captures de notre Odoo sur une base de démonstration : la caisse le 29 novembre 2026, les documents le 26 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Les textes khmers ne sont pas encore relus.",
+          "note": "Captures de notre Odoo sur une base de démonstration : la caisse, les documents et le ticket le 29 novembre 2026. Clients, produits, montants et compte bancaire fictifs. Documents et ticket en khmer et en français, pour un client francophone. Les textes khmers ne sont pas encore relus.",
           "enlarge": "agrandir l'image",
           "captions": {
             "caisseVente": "La caisse (point de vente Odoo) : les articles de la vente et le total en dollars.",
             "caisseEspeces": "Le client paie avec des dollars et des riels : la caisse calcule la monnaie à rendre, en dollars et en riels.",
-            "ticket": "Le ticket de caisse, en khmer et en anglais : total en riels, somme reçue en dollars et en riels, monnaie rendue.",
+            "ticket": "Le ticket de caisse, en khmer et dans la langue du client (ici le français) : total en riels, somme reçue en dollars et en riels, monnaie rendue.",
             "caisseTelephone": "La caisse sur téléphone : la monnaie se rend en dollars et en riels, tout en riels ou tout en dollars.",
-            "factureKhqr": "Une facture de TVA à payer : khmer et anglais, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler.",
+            "factureKhqr": "Une facture de TVA à payer : khmer et français, dates et chiffres khmers, totaux en dollars et en riels, et un QR code KHQR pour la régler.",
             "factureCommerciale": "Une facture commerciale, avec la même numérotation que les factures de TVA. Le taux USD/KHR de la GDT est figé sur la facture.",
             "devis": "Un devis : le total en riels y est indicatif, au taux du jour.",
             "rapport": "Un rapport d'intervention, signé par le client sur place."

@@ -869,7 +869,7 @@
           {
             "icon": "receipt",
             "title": "Already done: our own Odoo",
-            "text": "For Chantrea Systems, we have developed our own Odoo 19 Community modules: quotations and invoices in Khmer and English, with totals in US dollars and riels, a customer portal in three languages, about 700 texts translated into Khmer, and on-site jobs signed by the customer.",
+            "text": "For Chantrea Systems, we have developed our own Odoo 19 Community modules: quotations and invoices in Khmer and the customer's language (English, French, Russian or Chinese), with totals in US dollars and riels, a customer portal in three languages, about 700 texts translated into Khmer, and on-site jobs signed by the customer.",
             "link": {
               "page": "services/odoo",
               "label": "See our changes to Odoo"
@@ -912,12 +912,12 @@
         ],
         "gallery": {
           "title": "Documents and till in pictures",
-          "note": "Captured from our Odoo on a demonstration database: the till on 29 November 2026, the documents on 26 November 2026. Customers, products, amounts and bank account are fictitious. The Khmer texts have not been reviewed yet.",
+          "note": "Captured from our Odoo on a demonstration database: the till, the documents and the receipt on 29 November 2026. Customers, products, amounts and bank account are fictitious. Documents and receipt in Khmer and English, for an English-speaking customer or when the customer's language is not set. The Khmer texts have not been reviewed yet.",
           "enlarge": "enlarge image",
           "captions": {
             "caisseVente": "The till (Odoo point of sale): the items sold and the total in dollars.",
             "caisseEspeces": "The customer pays with dollars and riels: the till works out the change, in dollars and riels.",
-            "ticket": "The receipt, in Khmer and English: total in riels, amount received in dollars and riels, change given.",
+            "ticket": "The receipt, in Khmer and the customer's language (English here): total in riels, amount received in dollars and riels, change given.",
             "caisseTelephone": "The till on a phone: change can be given in dollars and riels, all in riels or all in dollars.",
             "factureKhqr": "A VAT invoice to be paid: Khmer and English, Khmer dates and numbers, totals in dollars and riels, and a KHQR code to pay it.",
             "factureCommerciale": "A commercial invoice, numbered in the same series as VAT invoices. The GDT USD/KHR rate is fixed on the invoice.",
@@ -975,7 +975,7 @@
           {
             "icon": "receipt",
             "title": "Already done: our own Odoo",
-            "text": "For Chantrea Systems, we have developed our own Odoo 19 Community modules: quotations and invoices in Khmer and English, with totals in US dollars and riels, a customer portal in three languages, about 700 texts translated into Khmer, and on-site jobs signed by the customer.",
+            "text": "For Chantrea Systems, we have developed our own Odoo 19 Community modules: quotations and invoices in Khmer and the customer's language (English, French, Russian or Chinese), with totals in US dollars and riels, a customer portal in three languages, about 700 texts translated into Khmer, and on-site jobs signed by the customer.",
             "link": {
               "page": "services/odoo",
               "label": "See our changes to Odoo"
@@ -1059,7 +1059,7 @@
                 "icon": "receipt",
                 "title": "Cambodian quotations and invoices",
                 "list": [
-                  "Printed in Khmer, with the English just below.",
+                  "Printed in Khmer, with the customer's language just below: English, French, Russian or Chinese.",
                   "Dates and numbers in Khmer.",
                   "Totals in US dollars and in riels.",
                   "Official USD/KHR rate fetched every day from the General Department of Taxation (GDT) or the National Bank of Cambodia, then fixed on the invoice when it is validated.",
@@ -1073,7 +1073,7 @@
                 "list": [
                   "The customer pays in dollars, in riels, or with both at once.",
                   "Change is given in dollars and riels, all in riels or all in dollars.",
-                  "A receipt in Khmer and English, with the total in riels.",
+                  "A receipt in Khmer and the customer's language, with the total in riels.",
                   "Payment by KHQR code, checked with Bakong."
                 ]
               },
@@ -1099,7 +1099,7 @@
                 "title": "On-site work and equipment",
                 "list": [
                   "The customer signs the job on site, on a tablet or phone.",
-                  "Job report as a PDF, in Khmer and English.",
+                  "Job report as a PDF, in Khmer and the customer's language.",
                   "A record for each piece of equipment, with an alert before the warranty ends."
                 ]
               }
@@ -1147,12 +1147,12 @@
         ],
         "gallery": {
           "title": "Documents and till in pictures",
-          "note": "Captured from our Odoo on a demonstration database: the till on 29 November 2026, the documents on 26 November 2026. Customers, products, amounts and bank account are fictitious. The Khmer texts have not been reviewed yet.",
+          "note": "Captured from our Odoo on a demonstration database: the till, the documents and the receipt on 29 November 2026. Customers, products, amounts and bank account are fictitious. Documents and receipt in Khmer and English, for an English-speaking customer or when the customer's language is not set. The Khmer texts have not been reviewed yet.",
           "enlarge": "enlarge image",
           "captions": {
             "caisseVente": "The till (Odoo point of sale): the items sold and the total in dollars.",
             "caisseEspeces": "The customer pays with dollars and riels: the till works out the change, in dollars and riels.",
-            "ticket": "The receipt, in Khmer and English: total in riels, amount received in dollars and riels, change given.",
+            "ticket": "The receipt, in Khmer and the customer's language (English here): total in riels, amount received in dollars and riels, change given.",
             "caisseTelephone": "The till on a phone: change can be given in dollars and riels, all in riels or all in dollars.",
             "factureKhqr": "A VAT invoice to be paid: Khmer and English, Khmer dates and numbers, totals in dollars and riels, and a KHQR code to pay it.",
             "factureCommerciale": "A commercial invoice, numbered in the same series as VAT invoices. The GDT USD/KHR rate is fixed on the invoice.",
