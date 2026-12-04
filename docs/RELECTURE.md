@@ -8,7 +8,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Khmer (km) : relecture obligatoire
 
-0 / 1486 textes relus.
+0 / 1502 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -1429,6 +1429,22 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `whatsNew.private` | គម្រោងឯកជន | projet privé |
 | ⏳ à relire | `whatsNew.all` | សកម្មភាពទាំងអស់លើ GitHub | Toute l'activité sur GitHub |
 | ⏳ à relire | `whatsNew.error` | មិនអាចអានបញ្ជីពី GitHub បានទេ នៅពេលធ្វើបច្ចុប្បន្នភាពគេហទំព័រចុងក្រោយ។ | La liste n'a pas pu être lue sur GitHub lors de la dernière mise à jour du site. |
+| ⏳ à relire | `whatsNew.filters.label` | ចម្រោះការផ្លាស់ប្តូរ | Filtrer les changements |
+| ⏳ à relire | `whatsNew.filters.search` | ស្វែងរក | Rechercher |
+| ⏳ à relire | `whatsNew.filters.searchHint` | សារ គម្រោង ឬលេខសម្គាល់ | Message, projet ou identifiant |
+| ⏳ à relire | `whatsNew.filters.day` | ថ្ងៃ | Jour |
+| ⏳ à relire | `whatsNew.filters.allDays` | គ្រប់ថ្ងៃ | Tous les jours |
+| ⏳ à relire | `whatsNew.filters.perPage` | ក្នុងមួយទំព័រ | Par page |
+| ⏳ à relire | `whatsNew.filters.everything` | ទាំងអស់ | Tout |
+| ⏳ à relire | `whatsNew.filters.projects` | គម្រោង | Projets |
+| ⏳ à relire | `whatsNew.filters.allProjects` | គម្រោងទាំងអស់ | Tous les projets |
+| ⏳ à relire | `whatsNew.filters.shown` | ការផ្លាស់ប្តូរ {from} ដល់ {to} ក្នុងចំណោម {total} | Changements {from} à {to} sur {total} |
+| ⏳ à relire | `whatsNew.filters.none` | គ្មានការផ្លាស់ប្តូរណាមួយត្រូវនឹងតម្រងទាំងនេះទេ។ | Aucun changement ne correspond à ces filtres. |
+| ⏳ à relire | `whatsNew.filters.reset` | លុបតម្រង | Effacer les filtres |
+| ⏳ à relire | `whatsNew.filters.pages` | ទំព័រនៃបញ្ជី | Pages de la liste |
+| ⏳ à relire | `whatsNew.filters.previous` | មុន | Précédent |
+| ⏳ à relire | `whatsNew.filters.next` | បន្ទាប់ | Suivant |
+| ⏳ à relire | `whatsNew.filters.page` | ទំព័រ {n} | Page {n} |
 | ⏳ à relire | `about.title` | អំពីខ្ញុំ | À propos |
 | ⏳ à relire | `about.lead` | ខ្ញុំឈ្មោះ Stefan ជាស្ថាបនិកនៃ Chantrea Systems។ ខ្ញុំរស់នៅកំពត កម្ពុជា។ | Je suis Stefan, fondateur de Chantrea Systems, installé à Kampot, au Cambodge. |
 | ⏳ à relire | `about.sections.0.title` | ហេតុអ្វីបានជាឈ្មោះ «Chantrea» | Pourquoi « Chantrea » |
@@ -1501,7 +1517,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Russe (ru) : relecture conseillée
 
-0 / 1486 textes relus.
+0 / 1502 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -2922,6 +2938,22 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `whatsNew.private` | закрытый проект | projet privé |
 | ⏳ à relire | `whatsNew.all` | Вся активность на GitHub | Toute l'activité sur GitHub |
 | ⏳ à relire | `whatsNew.error` | При последнем обновлении сайта не удалось загрузить список с GitHub. | La liste n'a pas pu être lue sur GitHub lors de la dernière mise à jour du site. |
+| ⏳ à relire | `whatsNew.filters.label` | Фильтр изменений | Filtrer les changements |
+| ⏳ à relire | `whatsNew.filters.search` | Поиск | Rechercher |
+| ⏳ à relire | `whatsNew.filters.searchHint` | Сообщение, проект или идентификатор | Message, projet ou identifiant |
+| ⏳ à relire | `whatsNew.filters.day` | День | Jour |
+| ⏳ à relire | `whatsNew.filters.allDays` | Все дни | Tous les jours |
+| ⏳ à relire | `whatsNew.filters.perPage` | На странице | Par page |
+| ⏳ à relire | `whatsNew.filters.everything` | Все | Tout |
+| ⏳ à relire | `whatsNew.filters.projects` | Проекты | Projets |
+| ⏳ à relire | `whatsNew.filters.allProjects` | Все проекты | Tous les projets |
+| ⏳ à relire | `whatsNew.filters.shown` | Изменения с {from} по {to} из {total} | Changements {from} à {to} sur {total} |
+| ⏳ à relire | `whatsNew.filters.none` | Нет изменений, соответствующих этим фильтрам. | Aucun changement ne correspond à ces filtres. |
+| ⏳ à relire | `whatsNew.filters.reset` | Сбросить фильтры | Effacer les filtres |
+| ⏳ à relire | `whatsNew.filters.pages` | Страницы списка | Pages de la liste |
+| ⏳ à relire | `whatsNew.filters.previous` | Назад | Précédent |
+| ⏳ à relire | `whatsNew.filters.next` | Вперёд | Suivant |
+| ⏳ à relire | `whatsNew.filters.page` | Страница {n} | Page {n} |
 | ⏳ à relire | `about.title` | Обо мне | À propos |
 | ⏳ à relire | `about.lead` | Меня зовут Стефан, я основатель Chantrea Systems. Я живу в Кампоте, Камбоджа. | Je suis Stefan, fondateur de Chantrea Systems, installé à Kampot, au Cambodge. |
 | ⏳ à relire | `about.sections.0.title` | Почему «Chantrea» | Pourquoi « Chantrea » |
@@ -2994,7 +3026,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Chinois simplifié (zh) : relecture conseillée
 
-0 / 1485 textes relus.
+0 / 1501 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -4414,6 +4446,22 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `whatsNew.private` | 私有项目 | projet privé |
 | ⏳ à relire | `whatsNew.all` | GitHub 上的全部动态 | Toute l'activité sur GitHub |
 | ⏳ à relire | `whatsNew.error` | 网站上次更新时，未能从 GitHub 读取列表。 | La liste n'a pas pu être lue sur GitHub lors de la dernière mise à jour du site. |
+| ⏳ à relire | `whatsNew.filters.label` | 筛选更改 | Filtrer les changements |
+| ⏳ à relire | `whatsNew.filters.search` | 搜索 | Rechercher |
+| ⏳ à relire | `whatsNew.filters.searchHint` | 提交说明、项目或标识 | Message, projet ou identifiant |
+| ⏳ à relire | `whatsNew.filters.day` | 日期 | Jour |
+| ⏳ à relire | `whatsNew.filters.allDays` | 全部日期 | Tous les jours |
+| ⏳ à relire | `whatsNew.filters.perPage` | 每页 | Par page |
+| ⏳ à relire | `whatsNew.filters.everything` | 全部 | Tout |
+| ⏳ à relire | `whatsNew.filters.projects` | 项目 | Projets |
+| ⏳ à relire | `whatsNew.filters.allProjects` | 全部项目 | Tous les projets |
+| ⏳ à relire | `whatsNew.filters.shown` | 第 {from}–{to} 条更改，共 {total} 条 | Changements {from} à {to} sur {total} |
+| ⏳ à relire | `whatsNew.filters.none` | 没有符合这些筛选条件的更改。 | Aucun changement ne correspond à ces filtres. |
+| ⏳ à relire | `whatsNew.filters.reset` | 清除筛选 | Effacer les filtres |
+| ⏳ à relire | `whatsNew.filters.pages` | 列表分页 | Pages de la liste |
+| ⏳ à relire | `whatsNew.filters.previous` | 上一页 | Précédent |
+| ⏳ à relire | `whatsNew.filters.next` | 下一页 | Suivant |
+| ⏳ à relire | `whatsNew.filters.page` | 第 {n} 页 | Page {n} |
 | ⏳ à relire | `about.title` | 关于 | À propos |
 | ⏳ à relire | `about.lead` | 我是 Stefan，Chantrea Systems 的创办人，住在柬埔寨贡布。 | Je suis Stefan, fondateur de Chantrea Systems, installé à Kampot, au Cambodge. |
 | ⏳ à relire | `about.sections.0.title` | 为什么叫「Chantrea」 | Pourquoi « Chantrea » |

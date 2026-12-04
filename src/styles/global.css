@@ -1156,7 +1156,64 @@ a.change__message:hover { color: var(--accent); text-decoration: underline; }
 .changes__foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; margin: 1.5rem 0 0; color: var(--muted); font-size: .95rem; }
 .changes__foot a { font-weight: 600; }
 .changes__error { margin-top: 0; }
+
+/* Filtres (montrés par le script) : recherche, jour, lignes par page, puis une pastille par projet. */
+.changes-tools {
+  display: grid; gap: 1rem; margin: 0 0 1.5rem; padding: 1.1rem 1.2rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.changes-tools[hidden] { display: none; }
+.changes-tools__row { display: flex; flex-wrap: wrap; gap: .8rem 1rem; align-items: end; }
+.changes-field { display: grid; gap: .3rem; }
+.changes-field--search { flex: 1 1 16rem; }
+.changes-field__label { padding: 0; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+:lang(km) .changes-field__label, :lang(zh) .changes-field__label { text-transform: none; letter-spacing: 0; font-size: .9rem; }
+.changes-field input, .changes-field select {
+  min-height: 2.5rem; padding: .45rem .7rem; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--bg); color: var(--text); font: inherit; font-size: .95rem;
+}
+.changes-field input { width: 100%; }
+.changes-field input:focus, .changes-field select:focus { border-color: var(--accent); }
+.changes-projects { margin: 0; padding: 0; border: 0; min-width: 0; }
+.changes-projects legend { margin-bottom: .45rem; }
+.changes-projects__list { display: flex; flex-wrap: wrap; gap: .45rem; }
+.changes-chip {
+  display: inline-flex; align-items: center; gap: .45rem; padding: .3rem .4rem .3rem .65rem; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--bg-alt); color: var(--text);
+  font-family: var(--font-mono); font-size: .78rem; font-weight: 700; line-height: 1.4;
+}
+.changes-chip:hover { border-color: var(--accent); }
+.changes-chip:first-child { font-family: inherit; font-size: .85rem; }
+.changes-chip--private { border-style: dashed; }
+.changes-chip__count { min-width: 1.6em; padding: 0 .4rem; border-radius: 999px; background: var(--surface); color: var(--muted); text-align: center; font-weight: 600; }
+.changes-chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); border-style: solid; color: var(--accent-ink); }
+.changes-chip[aria-pressed="true"] .changes-chip__count { background: color-mix(in srgb, var(--accent-ink) 22%, transparent); color: inherit; }
+.changes-chip.is-empty { opacity: .45; }
+.changes__status { margin: 0 0 1rem; color: var(--muted); font-size: .95rem; scroll-margin-top: 1.5rem; }
+.changes__status:focus { outline: none; }
+.changes__empty { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem; margin: 0; color: var(--muted); }
+.changes__empty[hidden] { display: none; }
+.changes__reset { padding: .45rem 1rem; font-size: .9rem; }
+
+/* Pages : précédent, numéros (« … » entre les groupes), suivant. */
+.changes-pager[hidden] { display: none; }
+.changes-pager__list { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .35rem; margin: 1.8rem 0 0; padding: 0; list-style: none; }
+.changes-pager__btn {
+  min-width: 2.5rem; min-height: 2.5rem; padding: .3rem .7rem; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--text);
+  font: inherit; font-size: .92rem; font-variant-numeric: tabular-nums;
+}
+.changes-pager__btn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.changes-pager__btn[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.changes-pager__btn:disabled { cursor: default; opacity: .4; }
+.changes-pager__gap { padding: 0 .2rem; color: var(--muted); }
 @media (max-width: 700px) {
+  .changes-tools { padding: 1rem; }
+  .changes-field:not(.changes-field--search) { flex: 1 1 7rem; min-width: 0; }
+  .changes-field select { width: 100%; }
+  /* Pastilles sur une seule ligne, qu'on fait défiler du doigt. */
+  .changes-projects__list { flex-wrap: nowrap; overflow-x: auto; margin-inline: -1rem; padding: 0 1rem .4rem; scrollbar-width: thin; }
+  .changes-chip { flex: none; }
   .changes-list { padding-inline: 1rem; }
   .change { grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "time repo sha" "message message message"; }
 }

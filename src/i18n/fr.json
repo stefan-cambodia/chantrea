@@ -2687,7 +2687,25 @@
     "count": "Changements : {changes} · Projets : {projects}",
     "private": "projet privé",
     "all": "Toute l'activité sur GitHub",
-    "error": "La liste n'a pas pu être lue sur GitHub lors de la dernière mise à jour du site."
+    "error": "La liste n'a pas pu être lue sur GitHub lors de la dernière mise à jour du site.",
+    "filters": {
+      "label": "Filtrer les changements",
+      "search": "Rechercher",
+      "searchHint": "Message, projet ou identifiant",
+      "day": "Jour",
+      "allDays": "Tous les jours",
+      "perPage": "Par page",
+      "everything": "Tout",
+      "projects": "Projets",
+      "allProjects": "Tous les projets",
+      "shown": "Changements {from} à {to} sur {total}",
+      "none": "Aucun changement ne correspond à ces filtres.",
+      "reset": "Effacer les filtres",
+      "pages": "Pages de la liste",
+      "previous": "Précédent",
+      "next": "Suivant",
+      "page": "Page {n}"
+    }
   },
   "about": {
     "title": "À propos",

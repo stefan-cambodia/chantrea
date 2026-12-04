@@ -81,9 +81,44 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
       data-count={n.count}
       data-private-label={n.private}
       data-new-window={tr.a11y.newWindow}
+      data-labels={JSON.stringify(n.filters)}
     >
       {failed && <p class="note changes__error" data-changes="error">{n.error}</p>}
       <p class="section__intro" data-changes="intro" hidden={failed}>{sourceBefore}<time data-changes="stamp" datetime={at.toISOString()}>{stamp.format(at)}</time>{sourceAfter} {n.asWritten}</p>
+
+      {/* Filtres et pages : cachés sans JavaScript (la liste entière reste alors affichée),
+          montrés et remplis par le script en bas de page. */}
+      <form class="changes-tools" data-changes="tools" role="search" aria-label={n.filters.label} hidden>
+        <div class="changes-tools__row">
+          <label class="changes-field changes-field--search">
+            <span class="changes-field__label">{n.filters.search}</span>
+            <input type="search" data-changes="q" placeholder={n.filters.searchHint} autocomplete="off" spellcheck="false" />
+          </label>
+          <label class="changes-field">
+            <span class="changes-field__label">{n.filters.day}</span>
+            <select data-changes="day"><option value="">{n.filters.allDays}</option></select>
+          </label>
+          <label class="changes-field">
+            <span class="changes-field__label">{n.filters.perPage}</span>
+            <select data-changes="size">
+              <option value="25">25</option>
+              <option value="50" selected>50</option>
+              <option value="100">100</option>
+              <option value="0">{n.filters.everything}</option>
+            </select>
+          </label>
+        </div>
+        <fieldset class="changes-projects">
+          <legend class="changes-field__label">{n.filters.projects}</legend>
+          <div class="changes-projects__list" data-changes="projects"></div>
+        </fieldset>
+      </form>
+      <p class="changes__status" data-changes="status" aria-live="polite" tabindex="-1" hidden></p>
+      <p class="changes__empty" data-changes="empty" hidden>
+        {n.filters.none}
+        <button type="button" class="btn btn--ghost changes__reset" data-changes="reset">{n.filters.reset}</button>
+      </p>
+
       <div data-changes="days">
         {days.map((day) => (
           <section class="changes-day" aria-labelledby={`day-${day.key}`}>
@@ -116,6 +151,7 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
           </section>
         ))}
       </div>
+      <nav class="changes-pager" data-changes="pager" aria-label={n.filters.pages} hidden></nav>
       <p class="changes__foot">
         <span data-changes="count" hidden={failed}>{count}</span>
         <a href={profile} target="_blank" rel="noopener">
@@ -242,11 +278,12 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
         }).join('');
       }
 
-      function show(list) {
+      // Les lignes d'une page de la liste, regroupées par jour.
+      function rows(list) {
         var days = document.createDocumentFragment();
         var last, ul;
         list.forEach(function (c) {
-          var key = write(c.date);
+          var key = c.key;
           if (key !== last) {
             last = key;
             var day = el('section', 'changes-day');
@@ -278,11 +315,236 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
           li.append(time, repo, message, sha);
           ul.append(li);
         });
-        part('days').replaceChildren(days);
+        return days;
+      }
 
-        var projects = new Set(list.map(function (c) { return c.repo; })).size;
+      // ─── Filtres et pages ─────────────────────────────────────
+      // Projets (plusieurs à la fois), jour, recherche dans les messages, nombre de lignes par
+      // page. L'état est gardé dans l'adresse de la page (?repo=a,b&q=…&day=AAAA-MM-JJ&size=25&page=2) :
+      // une vue filtrée peut être envoyée à quelqu'un, et survit au rechargement.
+      var L = JSON.parse(d.labels);
+      var tools = part('tools'), qInput = part('q'), daySelect = part('day'), sizeSelect = part('size');
+      var status = part('status'), empty = part('empty');
+      var SIZES = ['25', '50', '100', '0']; // 0 = tout sur une page
+      var list = [];
+      var state = { repos: [], q: '', day: '', size: 50, page: 1 };
+      (function () {
+        var p = new URLSearchParams(location.search);
+        state.repos = (p.get('repo') || '').split(',').filter(Boolean);
+        state.q = p.get('q') || '';
+        state.day = /^\d{4}-\d{2}-\d{2}$/.test(p.get('day') || '') ? p.get('day') : '';
+        if (SIZES.indexOf(p.get('size')) >= 0) state.size = Number(p.get('size'));
+        state.page = Math.max(1, parseInt(p.get('page'), 10) || 1);
+      })();
+      qInput.value = state.q;
+      sizeSelect.value = String(state.size);
+
+      function save() {
+        var p = new URLSearchParams(location.search);
+        [['repo', state.repos.join(',')], ['q', state.q.trim()], ['day', state.day],
+          ['size', state.size === 50 ? '' : String(state.size)], ['page', state.page > 1 ? String(state.page) : '']]
+          .forEach(function (kv) { if (kv[1]) p.set(kv[0], kv[1]); else p.delete(kv[0]); });
+        var s = p.toString();
+        try { history.replaceState(history.state, '', location.pathname + (s ? '?' + s : '') + location.hash); } catch (e) {}
+      }
+
+      // Recherche sans tenir compte des majuscules ni des accents ; tous les mots doivent y être.
+      function fold(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+      var words = [];
+      function matches(c, skip) {
+        if (skip !== 'repo' && state.repos.length && state.repos.indexOf(c.repo) < 0) return false;
+        if (skip !== 'day' && state.day && c.key !== state.day) return false;
+        return words.every(function (w) { return c.hay.indexOf(w) >= 0; });
+      }
+
+      // Une pastille par projet, la plus active d'abord, avec son nombre de changements.
+      function chip(value, text, isPrivate) {
+        var b = el('button', 'changes-chip' + (isPrivate ? ' changes-chip--private' : ''));
+        b.type = 'button';
+        b.dataset.repo = value;
+        b.append(el('span', 'changes-chip__name', text), el('span', 'changes-chip__count'));
+        if (isPrivate) {
+          b.title = d.privateLabel;
+          b.firstChild.append(el('span', 'sr-only', ' (' + d.privateLabel + ')'));
+        }
+        return b;
+      }
+
+      // Nouvelle liste (celle de la construction, puis celle relue sur GitHub).
+      function setList(next) {
+        list = next;
+        var totals = {}, privates = {}, days = [];
+        list.forEach(function (c) {
+          c.key = write(c.date);
+          c.hay = fold(c.message + ' ' + c.repo + ' ' + c.sha);
+          totals[c.repo] = (totals[c.repo] || 0) + 1;
+          if (c.private) privates[c.repo] = true;
+          if (days[days.length - 1] !== c.key) days.push(c.key);
+        });
+        var names = Object.keys(totals).sort(function (a, b) { return totals[b] - totals[a] || a.localeCompare(b); });
+        var focused = document.activeElement && document.activeElement.dataset && document.activeElement.dataset.repo;
+        var box = part('projects');
+        box.replaceChildren(chip('', L.allProjects, false));
+        names.forEach(function (name) { box.append(chip(name, name, privates[name])); });
+        if (focused != null) {
+          var again = box.querySelector('[data-repo="' + CSS.escape(focused) + '"]');
+          if (again) again.focus();
+        }
+        state.repos = state.repos.filter(function (r) { return totals[r]; });
+
+        daySelect.replaceChildren(daySelect.options[0]);
+        days.forEach(function (key) {
+          var first = list.find(function (c) { return c.key === key; });
+          var option = el('option', null, write(first.date, formats.day));
+          option.value = key;
+          option.dataset.label = option.textContent;
+          daySelect.append(option);
+        });
+        if (days.indexOf(state.day) < 0) state.day = '';
+        daySelect.value = state.day;
+
+        tools.hidden = !list.length;
+        render();
+      }
+
+      function render(moved) {
+        words = fold(state.q).split(/\s+/).filter(Boolean);
+        var found = list.filter(function (c) { return matches(c); });
+        var size = state.size || Math.max(found.length, 1);
+        var pages = Math.max(1, Math.ceil(found.length / size));
+        state.page = Math.min(state.page, pages);
+        var start = (state.page - 1) * size;
+        var shown = found.slice(start, start + size);
+        part('days').replaceChildren(rows(shown));
+
+        // Nombres des pastilles et des jours : ce que chacun donnerait avec les autres filtres.
+        var byRepo = {}, byDay = {}, all = 0;
+        list.forEach(function (c) {
+          if (matches(c, 'repo')) { byRepo[c.repo] = (byRepo[c.repo] || 0) + 1; all++; }
+          if (matches(c, 'day')) byDay[c.key] = (byDay[c.key] || 0) + 1;
+        });
+        part('projects').querySelectorAll('.changes-chip').forEach(function (b) {
+          var repo = b.dataset.repo;
+          var on = repo ? state.repos.indexOf(repo) >= 0 : !state.repos.length;
+          var count = repo ? byRepo[repo] || 0 : all;
+          b.setAttribute('aria-pressed', String(on));
+          b.lastChild.textContent = count;
+          b.classList.toggle('is-empty', !count && !on);
+        });
+        Array.prototype.forEach.call(daySelect.options, function (o) {
+          if (o.value) o.textContent = o.dataset.label + ' (' + (byDay[o.value] || 0) + ')';
+        });
+
+        status.textContent = L.shown.replace('{from}', start + 1).replace('{to}', start + shown.length).replace('{total}', found.length);
+        status.hidden = !found.length;
+        empty.hidden = !!found.length || !list.length;
+        pager(pages);
+        save();
+        if (moved) {
+          status.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+          status.focus({ preventScroll: true });
+        }
+      }
+
+      // Numéros de page : le premier, le dernier, et ceux autour de la page en cours.
+      function numbers(current, total) {
+        var out = [];
+        for (var p = 1; p <= total; p++) {
+          if (p === 1 || p === total || Math.abs(p - current) <= 1
+            || (current <= 3 && p <= 4) || (current >= total - 2 && p >= total - 3)) out.push(p);
+          else if (out[out.length - 1] !== 0) out.push(0); // 0 = « … »
+        }
+        return out;
+      }
+
+      function pager(pages) {
+        var nav = part('pager');
+        nav.hidden = pages < 2;
+        if (pages < 2) return nav.replaceChildren();
+        var ul = el('ul', 'changes-pager__list');
+        function add(node) { var li = el('li'); li.append(node); ul.append(li); }
+        function button(page, text, className) {
+          var b = el('button', 'changes-pager__btn' + (className ? ' ' + className : ''), text);
+          b.type = 'button';
+          b.dataset.page = page;
+          return b;
+        }
+        var prev = button(state.page - 1, '← ' + L.previous, 'changes-pager__step');
+        prev.disabled = state.page === 1;
+        add(prev);
+        numbers(state.page, pages).forEach(function (p) {
+          if (!p) {
+            var gap = el('span', 'changes-pager__gap', '…');
+            gap.setAttribute('aria-hidden', 'true');
+            return add(gap);
+          }
+          var b = button(p, String(p));
+          b.setAttribute('aria-label', L.page.replace('{n}', p));
+          if (p === state.page) b.setAttribute('aria-current', 'page');
+          add(b);
+        });
+        var next = button(state.page + 1, L.next + ' →', 'changes-pager__step');
+        next.disabled = state.page === pages;
+        add(next);
+        nav.replaceChildren(ul);
+      }
+
+      tools.addEventListener('submit', function (e) { e.preventDefault(); });
+      var typing;
+      qInput.addEventListener('input', function () {
+        clearTimeout(typing);
+        typing = setTimeout(function () { state.q = qInput.value; state.page = 1; render(); }, 150);
+      });
+      daySelect.addEventListener('change', function () { state.day = daySelect.value; state.page = 1; render(); });
+      sizeSelect.addEventListener('change', function () {
+        // La première ligne affichée reste sur la nouvelle page.
+        var first = (state.page - 1) * (state.size || 0);
+        state.size = Number(sizeSelect.value);
+        state.page = state.size ? Math.floor(first / state.size) + 1 : 1;
+        render();
+      });
+      part('projects').addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-repo]');
+        if (!b) return;
+        var repo = b.dataset.repo, i = state.repos.indexOf(repo);
+        if (!repo) state.repos = [];
+        else if (i >= 0) state.repos.splice(i, 1);
+        else state.repos.push(repo);
+        state.page = 1;
+        render();
+      });
+      part('pager').addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-page]');
+        if (!b || b.disabled) return;
+        state.page = Number(b.dataset.page);
+        render(true);
+      });
+      part('reset').addEventListener('click', function () {
+        state.repos = []; state.q = ''; state.day = ''; state.page = 1;
+        qInput.value = ''; daySelect.value = '';
+        render();
+        qInput.focus();
+      });
+      // « / » place le curseur dans la recherche, comme sur GitHub.
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || tools.hidden) return;
+        var t = e.target;
+        if (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) return;
+        e.preventDefault();
+        qInput.focus();
+        qInput.select();
+      });
+
+      // La liste écrite à la construction, tout de suite (avant toute lecture de GitHub) :
+      // la première page s'affiche sans attendre.
+      setList(builtList);
+
+      // Liste relue sur GitHub : nombre total, introduction, message d'erreur effacé.
+      function show(next) {
+        setList(next);
+        var projects = new Set(next.map(function (c) { return c.repo; })).size;
         var count = part('count');
-        count.textContent = d.count.replace('{changes}', list.length).replace('{projects}', projects);
+        count.textContent = d.count.replace('{changes}', next.length).replace('{projects}', projects);
         count.hidden = false;
         part('intro').hidden = false;
         var error = part('error');

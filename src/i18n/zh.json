@@ -2686,7 +2686,25 @@
     "count": "更改：{changes} · 项目：{projects}",
     "private": "私有项目",
     "all": "GitHub 上的全部动态",
-    "error": "网站上次更新时，未能从 GitHub 读取列表。"
+    "error": "网站上次更新时，未能从 GitHub 读取列表。",
+    "filters": {
+      "label": "筛选更改",
+      "search": "搜索",
+      "searchHint": "提交说明、项目或标识",
+      "day": "日期",
+      "allDays": "全部日期",
+      "perPage": "每页",
+      "everything": "全部",
+      "projects": "项目",
+      "allProjects": "全部项目",
+      "shown": "第 {from}–{to} 条更改，共 {total} 条",
+      "none": "没有符合这些筛选条件的更改。",
+      "reset": "清除筛选",
+      "pages": "列表分页",
+      "previous": "上一页",
+      "next": "下一页",
+      "page": "第 {n} 页"
+    }
   },
   "about": {
     "title": "关于",

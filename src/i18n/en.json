@@ -2687,7 +2687,25 @@
     "count": "Changes: {changes} · Projects: {projects}",
     "private": "private project",
     "all": "All activity on GitHub",
-    "error": "The list could not be read from GitHub when the site was last refreshed."
+    "error": "The list could not be read from GitHub when the site was last refreshed.",
+    "filters": {
+      "label": "Filter the changes",
+      "search": "Search",
+      "searchHint": "Message, project or ID",
+      "day": "Day",
+      "allDays": "All days",
+      "perPage": "Per page",
+      "everything": "All",
+      "projects": "Projects",
+      "allProjects": "All projects",
+      "shown": "Changes {from} to {to} of {total}",
+      "none": "No change matches these filters.",
+      "reset": "Clear filters",
+      "pages": "List pages",
+      "previous": "Previous",
+      "next": "Next",
+      "page": "Page {n}"
+    }
   },
   "about": {
     "title": "About",
