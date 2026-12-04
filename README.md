@@ -121,9 +121,11 @@ Règle : décrire ce que le projet fait pour l'utilisateur, jamais comment il es
 
 ## Page « Derniers commits »
 
-La page `/fr/whats-new/` (lien « Derniers commits » du menu ; elle s'appelait « Quoi de neuf ? » à sa création) affiche les 20 derniers changements des
-dépôts du compte GitHub noté dans `site.config.mjs` → `github`, **publics et privés**, regroupés par
-jour, à l'heure du Cambodge. Les copies (forks) n'y apparaissent jamais.
+La page `/fr/whats-new/` (lien « Derniers commits » du menu ; elle s'appelait « Quoi de neuf ? » à sa création) affiche **tous** les changements des 7 derniers
+jours (`DAYS` dans `src/lib/changes.js`) des dépôts du compte GitHub noté dans `site.config.mjs` →
+`github`, **publics et privés**, sur **toutes les branches** (un commit présent sur plusieurs
+branches n'apparaît qu'une fois), regroupés par jour, à l'heure du Cambodge. Les copies (forks)
+n'y apparaissent jamais. Début décembre 2026, cela fait environ 650 lignes.
 
 - **Dépôts privés** : ils ne sont lus qu'avec un jeton personnel, le secret `CHANGES_TOKEN` du dépôt
   `chantrea` (le jeton du workflow ne voit que ce dépôt-ci). À créer une fois :
@@ -137,20 +139,23 @@ jour, à l'heure du Cambodge. Les copies (forks) n'y apparaissent jamais.
 - Un changement d'un dépôt privé montre le nom du dépôt et la première ligne du message, **sans
   lien** (GitHub refuserait la page aux visiteurs). Tout message de commit d'un dépôt privé devient
   donc public : ne pas y écrire de nom de client, d'adresse de serveur ni de secret. Les dépôts
-  privés notés dans `site.config.mjs` → `hiddenRepos` ne sont jamais montrés (aujourd'hui :
-  `security`, la Vigie).
+  notés dans `site.config.mjs` → `hiddenRepos` ne sont jamais montrés (aujourd'hui : aucun ; la
+  Vigie, `security`, est montrée depuis le 4 décembre 2026).
 
 - La liste est lue sur GitHub **pendant la construction du site** (`src/lib/changes.js`), puis écrite
   dans la page : elle s'affiche sans JavaScript, et les moteurs de recherche la lisent.
-- Elle est refaite à chaque publication : à chaque envoi sur `main`, et quatre fois par jour
+- Elle est refaite à chaque publication : à chaque envoi sur `main`, et toutes les heures
   (`schedule` dans `.github/workflows/deploy.yml`). GitHub ne garantit pas ces reconstructions
-  programmées : le 26 et le 27 novembre 2026, les deux premières n'ont pas été lancées.
+  programmées : fin novembre 2026, avec quatre par jour, une seule par jour a tourné. Les commits
+  des dépôts privés n'apparaissent qu'à la reconstruction suivante. Pour forcer une mise à jour :
+  `gh workflow run deploy.yml -R stefan-cambodia/chantrea`.
 - Entre deux publications, un script dans la page (`src/pages/[lang]/whats-new.astro`) relit GitHub
-  **dans le navigateur du visiteur** et remplace la liste si un dépôt a reçu un envoi depuis la
-  construction (dépôts publics seulement ; les changements privés sont repris de la construction).
-  Le navigateur contacte alors `api.github.com`, sans identification : GitHub accepte
-  60 lectures par heure et par adresse ; une visite en utilise 1 s'il n'y a rien de nouveau, sinon
-  de 4 à 13, et le résultat est gardé dix minutes dans l'onglet (`sessionStorage`, pas de cookie).
+  **dans le navigateur du visiteur** : les dépôts publics qui ont reçu un envoi depuis la
+  construction sont relus (toutes leurs branches), les autres et tous les dépôts privés gardent
+  les lignes écrites à la construction. Le navigateur contacte alors `api.github.com`, sans
+  identification : GitHub accepte 60 lectures par heure et par adresse ; une visite en utilise 1
+  s'il n'y a rien de nouveau, sinon 2 par dépôt relu plus 1 par branche (`stefan-cambodia.github.io`
+  en a 17), et le résultat est gardé dix minutes dans l'onglet (`sessionStorage`, pas de cookie).
   Si GitHub ne répond pas, la liste écrite à la construction reste affichée.
 - Le script écrit les dates avec des modèles préparés à la construction (noms des jours et des mois
   compris) : Chrome ne connaît pas le khmer et écrirait les jours dans une autre langue.
@@ -161,8 +166,9 @@ jour, à l'heure du Cambodge. Les copies (forks) n'y apparaissent jamais.
 - Les textes de la page sont sous `whatsNew` dans chaque fichier de langue ; `{date}`, `{changes}`
   et `{projects}` sont remplacés à la construction, puis par le script, et ne se traduisent pas.
 
-En local, GitHub accepte 60 lectures par heure sans identification ; une construction en utilise
-moins de dix. Au-delà, lancer `GITHUB_TOKEN=$(gh auth token) npm run build`.
+En local, GitHub accepte 60 lectures par heure sans identification ; une construction lit chaque
+branche de chaque dépôt récent et dépasse vite cette limite : lancer
+`CHANGES_TOKEN=$(gh auth token) npm run build`.
 
 ## Relecture des traductions
 
@@ -177,7 +183,7 @@ node scripts/relecture.mjs   # met à jour docs/RELECTURE.md
 ## Publier
 
 Le site se publie **automatiquement** à chaque envoi sur la branche `main` (`.github/workflows/deploy.yml`),
-et se reconstruit tout seul quatre fois par jour pour rafraîchir la page « Derniers commits ».
+et se reconstruit tout seul toutes les heures pour rafraîchir la page « Derniers commits ».
 
 Une seule fois au départ : sur GitHub, **Settings → Pages → Build and deployment → Source : GitHub Actions**.
 

@@ -1,5 +1,5 @@
-# Publie le site sur GitHub Pages à chaque envoi sur la branche main, et le reconstruit quatre fois
-# par jour : la page « Quoi de neuf ? » lit les derniers changements sur GitHub pendant la construction.
+# Publie le site sur GitHub Pages à chaque envoi sur la branche main, et le reconstruit toutes les
+# heures : la page « Derniers commits » lit les derniers changements sur GitHub pendant la construction.
 # Prérequis (une seule fois) : Settings → Pages → Source : « GitHub Actions ».
 name: Publication du site
 
@@ -7,7 +7,10 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '23 */6 * * *' # 00:23, 06:23, 12:23 et 18:23 UTC (07:23, 13:23, 19:23 et 01:23 au Cambodge)
+    # Toutes les heures : GitHub saute souvent des reconstructions programmées (fin novembre 2026,
+    # une seule sur quatre par jour a tourné), et les commits des dépôts privés n'apparaissent
+    # qu'à la reconstruction suivante.
+    - cron: '23 * * * *' # à la 23e minute de chaque heure
   workflow_dispatch:
 
 permissions:

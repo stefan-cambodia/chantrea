@@ -34,9 +34,9 @@ export default {
   // (liste lue à chaque construction du site, voir src/lib/changes.js ; les dépôts privés
   // demandent le secret CHANGES_TOKEN, voir README.md).
   github: 'stefan-cambodia',
-  // Dépôts privés jamais montrés sur la page « Derniers commits ».
-  // 'security' : la Vigie, dont le site ne doit montrer aucun détail technique.
-  hiddenRepos: ['security'],
+  // Dépôts jamais montrés sur la page « Derniers commits » (noms de dépôts, ex. ['test']).
+  // Vide : tous les dépôts du compte sont montrés, Vigie (security) comprise (Stefan, 2026-12-04).
+  hiddenRepos: [],
 
   location: {
     city: 'Kampot',
