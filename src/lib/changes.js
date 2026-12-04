@@ -65,12 +65,17 @@ async function each(list, fn) {
   return out;
 }
 
+// Commits écrits par un robot (Dependabot) : jamais montrés, ni leurs branches lues (Stefan, 2026-12-04).
+const BOT = /^dependabot/i;
+const byBot = (c) => BOT.test(c.author?.login ?? '') || BOT.test(c.commit.author?.name ?? '');
+
 // Les commits d'un dépôt depuis « since », toutes branches confondues.
 async function commitsOf(repo, since) {
-  const branches = await api(`/repos/${repo.full_name}/branches?per_page=100`);
+  const branches = (await api(`/repos/${repo.full_name}/branches?per_page=100`))
+    .filter((b) => !BOT.test(b.name));
   const lists = await each(branches, (b) =>
     api(`/repos/${repo.full_name}/commits?sha=${encodeURIComponent(b.name)}&since=${since}&per_page=100`));
-  return lists.flat().map((c) => ({
+  return lists.flat().filter((c) => !byBot(c)).map((c) => ({
     repo: repo.name,
     private: repo.private,
     repoUrl: repo.private ? null : repo.html_url,

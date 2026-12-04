@@ -128,7 +128,7 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
   <script is:inline>
     // Rafraîchit la liste dans le navigateur, entre deux publications du site.
     // Même règle que src/lib/changes.js (dépôts du compte, hors copies, toutes branches, commits
-    // des DAYS derniers jours) : garder les deux d'accord. Sans jeton, GitHub ne donne ici que les
+    // des DAYS derniers jours, sans ceux de Dependabot) : garder les deux d'accord. Sans jeton, GitHub ne donne ici que les
     // dépôts publics : seuls ceux qui ont reçu un envoi depuis la construction sont relus, les
     // autres (et tous les dépôts privés) gardent les changements écrits à la construction.
     // Aucun cookie : le résultat est gardé dix minutes dans la mémoire de l'onglet
@@ -139,7 +139,8 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
       if (!root || !window.fetch) return;
       var d = root.dataset;
       var formats = JSON.parse(d.formats);
-      var DAYS = Number(d.days), TTL = 6e5, KEY = 'changes-v2';
+      var DAYS = Number(d.days), TTL = 6e5, KEY = 'changes-v3';
+      var BOT = /^dependabot/i; // commits de Dependabot : jamais montrés
       var built = Date.parse(d.built);
       // La liste écrite à la construction, relue dans la page (une ligne = un commit).
       var builtList = Array.prototype.map.call(root.querySelectorAll('li.change'), function (li) {
@@ -165,11 +166,14 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
 
       // Les commits d'un dépôt depuis « since », toutes branches confondues.
       async function commitsOf(repo, since) {
-        var branches = await get('/repos/' + repo.full_name + '/branches?per_page=100');
+        var branches = (await get('/repos/' + repo.full_name + '/branches?per_page=100'))
+          .filter(function (b) { return !BOT.test(b.name); });
         var lists = await Promise.all(branches.map(function (b) {
           return get('/repos/' + repo.full_name + '/commits?sha=' + encodeURIComponent(b.name) + '&since=' + since + '&per_page=100');
         }));
-        return [].concat.apply([], lists).map(function (c) {
+        return [].concat.apply([], lists).filter(function (c) {
+          return !BOT.test((c.author && c.author.login) || '') && !BOT.test((c.commit.author && c.commit.author.name) || '');
+        }).map(function (c) {
           return {
             repo: repo.name,
             repoUrl: repo.html_url,
