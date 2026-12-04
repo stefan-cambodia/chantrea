@@ -139,8 +139,8 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
       if (!root || !window.fetch) return;
       var d = root.dataset;
       var formats = JSON.parse(d.formats);
-      var DAYS = Number(d.days), TTL = 6e5, KEY = 'changes-v3';
-      var BOT = /^dependabot/i; // commits de Dependabot : jamais montrés
+      var DAYS = Number(d.days), TTL = 6e5, KEY = 'changes-v4';
+      var BOT = /^dependabot/i; // commits de Dependabot et fusions de ses propositions : jamais montrés
       var built = Date.parse(d.built);
       // La liste écrite à la construction, relue dans la page (une ligne = un commit).
       var builtList = Array.prototype.map.call(root.querySelectorAll('li.change'), function (li) {
@@ -171,9 +171,18 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
         var lists = await Promise.all(branches.map(function (b) {
           return get('/repos/' + repo.full_name + '/commits?sha=' + encodeURIComponent(b.name) + '&since=' + since + '&per_page=100');
         }));
-        return [].concat.apply([], lists).filter(function (c) {
-          return !BOT.test((c.author && c.author.login) || '') && !BOT.test((c.commit.author && c.commit.author.name) || '');
-        }).map(function (c) {
+        var all = [].concat.apply([], lists), known = {};
+        function byBot(c) {
+          return !!c && (BOT.test((c.author && c.author.login) || '') || BOT.test((c.commit.author && c.commit.author.name) || ''));
+        }
+        all.forEach(function (c) { known[c.sha] = c; });
+        // Fusion d'une proposition de Dependabot : même règle que src/lib/changes.js (ici, sans
+        // relire un 2e parent plus ancien que « since » : les dépôts publics n'ont pas Dependabot).
+        function botMerge(c) {
+          return c.parents && c.parents.length > 1
+            && (/dependabot\//i.test(c.commit.message || '') || byBot(known[c.parents[1].sha]));
+        }
+        return all.filter(function (c) { return !byBot(c) && !botMerge(c); }).map(function (c) {
           return {
             repo: repo.name,
             repoUrl: repo.html_url,

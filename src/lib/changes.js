@@ -65,7 +65,11 @@ async function each(list, fn) {
   return out;
 }
 
-// Commits écrits par un robot (Dependabot) : jamais montrés, ni leurs branches lues (Stefan, 2026-12-04).
+// Dependabot (Stefan, 2026-12-04) : ni ses commits, ni ses branches, ni les fusions de ses
+// propositions ne sont montrés. Une fusion est la sienne si son message nomme une branche
+// dependabot/… (« Merge branch 'dependabot/…' », « Merge pull request #… from …/dependabot/… »)
+// ou si la branche fusionnée (2e parent) se termine par un commit de Dependabot
+// (« Merge remote-tracking branch 'refs/remotes/pr/25' »).
 const BOT = /^dependabot/i;
 const byBot = (c) => BOT.test(c.author?.login ?? '') || BOT.test(c.commit.author?.name ?? '');
 
@@ -75,7 +79,14 @@ async function commitsOf(repo, since) {
     .filter((b) => !BOT.test(b.name));
   const lists = await each(branches, (b) =>
     api(`/repos/${repo.full_name}/commits?sha=${encodeURIComponent(b.name)}&since=${since}&per_page=100`));
-  return lists.flat().filter((c) => !byBot(c)).map((c) => ({
+  const all = lists.flat();
+  const known = new Map(all.map((c) => [c.sha, c]));
+  // Le 2e parent d'une fusion, lu sur GitHub s'il est plus ancien que « since ».
+  const parent = async (sha) => known.get(sha) ?? (await api(`/repos/${repo.full_name}/commits/${sha}`))[0];
+  const botMerge = async (c) => c.parents?.length > 1
+    && (/dependabot\//i.test(c.commit.message || '') || byBot(await parent(c.parents[1].sha)));
+  const merges = await each(all, botMerge);
+  return all.filter((c, i) => !byBot(c) && !merges[i]).map((c) => ({
     repo: repo.name,
     private: repo.private,
     repoUrl: repo.private ? null : repo.html_url,

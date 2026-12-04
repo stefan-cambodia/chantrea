@@ -124,8 +124,8 @@ Règle : décrire ce que le projet fait pour l'utilisateur, jamais comment il es
 La page `/fr/whats-new/` (lien « Derniers commits » du menu ; elle s'appelait « Quoi de neuf ? » à sa création) affiche **tous** les changements des 7 derniers
 jours (`DAYS` dans `src/lib/changes.js`) des dépôts du compte GitHub noté dans `site.config.mjs` →
 `github`, **publics et privés**, sur **toutes les branches** (un commit présent sur plusieurs
-branches n'apparaît qu'une fois ; les commits de Dependabot et ses branches `dependabot/…` sont
-exclus), regroupés par jour, à l'heure du Cambodge. Les copies (forks)
+branches n'apparaît qu'une fois ; les commits de Dependabot, ses branches `dependabot/…` et les
+fusions de ses propositions sont exclus), regroupés par jour, à l'heure du Cambodge. Les copies (forks)
 n'y apparaissent jamais. Début décembre 2026, cela fait environ 650 lignes.
 
 - **Dépôts privés** : ils ne sont lus qu'avec un jeton personnel, le secret `CHANGES_TOKEN` du dépôt
