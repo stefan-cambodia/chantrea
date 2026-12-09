@@ -24,6 +24,10 @@
       "title": "Angkor World Engine, the Angkor region in 3D — Chantrea Systems",
       "description": "The Angkor and Siem Reap region in 3D at real scale (37 × 45 km), built from open geographic data. Fly or drive, on a computer or an Android phone."
     },
+    "angkorLibrary": {
+      "title": "Angkor library, the sources of the 3D temples — Chantrea Systems",
+      "description": "The documents behind the 3D models of the temples of Angkor: 2,622 EFEO survey drawings, old photographs and maps, excavation journals and reports of the Conservation d’Angkor, linked to their originals on NAKALA."
+    },
     "acpc": {
       "title": "Acpc, an Amstrad CPC emulator for Android — Chantrea Systems",
       "description": "The Amstrad CPC 464, 664, 6128, 6128 Plus and GX4000 on Android: discs, tapes, cartridges, automatic game start. About 700 titles tested."
@@ -82,6 +86,7 @@
     "linux": "Linux",
     "rally": "Cambodia Rally",
     "angkor": "Angkor 3D",
+    "library": "Library",
     "work": "Work",
     "whatsNew": "Last commits",
     "about": "About",
@@ -2225,7 +2230,85 @@
       ],
       "cta": "See all projects"
     },
-    "credits": "Data: © OpenStreetMap contributors (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0)"
+    "credits": "Data: © OpenStreetMap contributors (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0)",
+    "libraryLink": "The drawings the temples are built from are in the Angkor library"
+  },
+  "angkorLibrary": {
+    "eyebrow": "Online · Archive documents",
+    "title": "Angkor library",
+    "lead": "The documents behind the 3D models of the temples of Angkor, free to browse: architectural survey drawings, old photographs and maps, excavation journals and reports of the Conservation d’Angkor. Every copy links to its original on NAKALA.",
+    "status": "Online, free access",
+    "open": "Open the library",
+    "openShort": "Open",
+    "englishOnly": "The libraries are in English.",
+    "statsLabel": "The library in figures",
+    "stats": [
+      {
+        "value": "2,622",
+        "label": "EFEO survey drawings"
+      },
+      {
+        "value": "47",
+        "label": "temples, with the drawings of their 3D model"
+      },
+      {
+        "value": "7,246",
+        "label": "pages of excavation journals, 1909 to 1954"
+      },
+      {
+        "value": "4,620",
+        "label": "pages of Conservation reports, 1908 to 1973"
+      },
+      {
+        "value": "CC BY 4.0",
+        "label": "licence of most documents"
+      }
+    ],
+    "librariesTitle": "Three libraries",
+    "librariesIntro": "The journals and the reports run to thousands of pages, so each has a library of its own. All three can be browsed page by page, and every document links to its record on NAKALA, where the original is.",
+    "libraries": {
+      "drawings": {
+        "kind": "Drawings, photographs and maps",
+        "title": "Surveys and collections",
+        "text": "The 2,622 EFEO survey drawings (plans, sections and elevations), by monument, and for 47 temples the drawings their 3D model names. With old photographs and maps of Cambodia."
+      },
+      "journals": {
+        "kind": "Excavation journals",
+        "title": "The journals of the Conservation",
+        "text": "The excavation journals of the Conservation d’Angkor, 1909 to 1954: 7,246 pages, to read page by page."
+      },
+      "reports": {
+        "kind": "Reports",
+        "title": "The reports of the Conservation",
+        "text": "The reports of the Conservation d’Angkor, 1908 to 1973: 4,620 pages, to read page by page."
+      }
+    },
+    "gallery": {
+      "title": "A few drawings",
+      "note": "Surveys of the Conservation d’Angkor, © École française d’Extrême-Orient, CC BY 4.0. Reduced copies: the originals are on NAKALA.",
+      "enlarge": "enlarge the picture",
+      "captions": {
+        "westPart": "Angkor Wat, second enclosure, west part seen from the court: elevation at 1:50.",
+        "bakong": "Bakong, plan of the pyramid and east-west section at 1:100, report of November 1940.",
+        "levelling": "Angkor Wat, levelling plan of the temple at 1:200."
+      }
+    },
+    "sources": {
+      "title": "The sources of Angkor World Engine",
+      "text": "The temples of Angkor World Engine are built from these surveys: terraces, stairs and towers follow the published plans and dimensions. For each temple, the library shows the drawings used.",
+      "items": [
+        "For each temple, the drawings its 3D model names",
+        "Every document linked to its record on NAKALA, with its original",
+        "The licence of every document given",
+        "Free access, no sign-up"
+      ],
+      "cta": "Discover Angkor World Engine"
+    },
+    "licence": {
+      "title": "Licences",
+      "text": "Every document keeps the licence of its record on NAKALA. Drawings, journals and reports: © École française d’Extrême-Orient, fonds of the Conservation d’Angkor, CC BY 4.0 (a few journals under the etalab 2.0 Open Licence). Some collections of photographs and maps are under CC BY-NC-SA: no commercial use, and copies shared alike. The pictures are reduced in size, not otherwise changed."
+    },
+    "credits": "Drawings on this page: © École française d’Extrême-Orient (EFEO), fonds of the Conservation d’Angkor, CC BY 4.0, published on NAKALA (doi:10.34847/nkl.9ec3jz9y, nkl.a67a1ub9, nkl.5d732c16). Reduced copies."
   },
   "apps": {
     "acpc": {
@@ -2607,6 +2690,14 @@
         "status": "Online",
         "text": "One lesson a day, under ten minutes, with every word and expression in seven languages: French, English, Khmer, Spanish, Italian, Russian and Chinese. Alphabets with audio, a glossary you can search in any language, and flashcards.",
         "link": "Open the site"
+      },
+      "angkorlib": {
+        "title": "Angkor library",
+        "kind": "Archive documents",
+        "status": "Online",
+        "text": "The documents behind the 3D models of the temples of Angkor: 2,622 EFEO drawings, old photographs and maps, and over 11,000 pages of excavation journals and reports. Every copy links to its original on NAKALA.",
+        "shows": "Shows: processing archives in bulk, fast and light websites, cited sources.",
+        "link": "Discover the library"
       },
       "acpc": {
         "title": "Acpc",

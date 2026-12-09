@@ -6,6 +6,7 @@
 
 import { homeScreen as rally } from './rally-screens.js';
 import { homeScreen as angkor } from './angkor-screens.js';
+import { homeDrawing as angkorlib } from './angkor-library.js';
 import apps from './app-pages.js';
 import learnkh from '../assets/work/learn-kh.jpg';
 import asokoban from '../assets/work/asokoban-feature.png';
@@ -20,6 +21,7 @@ const firstScreen = (id) => apps.find((a) => a.id === id).screens[0].src;
 
 export default {
   learnkh: [learnkh],
+  angkorlib: [angkorlib.src],
   acpc: [firstScreen('acpc')],
   asokoban: [asokoban],
   snake3d: [firstScreen('snake3d')],

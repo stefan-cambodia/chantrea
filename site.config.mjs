@@ -26,8 +26,8 @@ export default {
 
   // Adresse de l'espace client Odoo, par exemple 'https://espace.chantreasystems.com/my'.
   // null = lien masqué.
-  // À régler avant de l'activer : avec ce neuvième lien, le menu complet est trop large en
-  // français (environ 105 px) et en russe (environ 125 px) sur un écran de 1200 px ou plus.
+  // À régler avant de l'activer : avec ce dixième lien, le menu complet est trop large en
+  // français et en russe ; le site affiche alors le menu du téléphone à toutes les largeurs.
   portalUrl: null,
 
   // Compte GitHub dont les dépôts, publics et privés, alimentent la page « Derniers commits »

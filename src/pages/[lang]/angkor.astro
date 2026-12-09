@@ -1,6 +1,6 @@
 ---
 // Angkor World Engine : bandeau sur une capture aérienne, chiffres de la région, galerie,
-// données réelles (schéma des couches), temples, autres points du projet avec pictogrammes, ce que le projet montre.
+// données réelles (schéma des couches), temples (avec le lien vers la Bibliothèque d'Angkor), autres points du projet avec pictogrammes, ce que le projet montre.
 // Textes : angkor.* de chaque fichier de langue ; captures : src/data/angkor-screens.js.
 import Page from '../../layouts/Page.astro';
 import ScreenGallery from '../../components/ScreenGallery.astro';
@@ -113,6 +113,7 @@ const causeway = shot('causeway');
         <p class="lead-sm">{templesHead}</p>
         <ul class="rally-circuit__places angkor-temples__names">{templeNames.map((n) => <li>{n}</li>)}</ul>
         <ul class="checklist">{temples.items.slice(1).map((i) => <li>{i}</li>)}</ul>
+        <a class="card__link" href={href(lang, 'angkor-library')}>{a.libraryLink} →</a>
       </div>
     </div>
   </section>

@@ -2,6 +2,7 @@
 // Accueil : présentation (captures HMS et Vigie), quatre domaines, HMS, infrastructure, Odoo et Mattermost, sécurité,
 // sélection de réalisations (« En cours », « Nos réalisations », « Son et musique », comme la page Réalisations),
 // fondateur et méthode, publics, contact.
+// La Bibliothèque d'Angkor est mise en avant dans son propre bandeau, juste avant les réalisations.
 import Page from '../../layouts/Page.astro';
 import Txt from '../../components/Txt.astro';
 import MoonPhase from '../../components/MoonPhase.astro';
@@ -18,6 +19,7 @@ import { screensFor } from '../../data/hms-screens.js';
 import projects from '../../data/projects.js';
 import workImages from '../../data/work-images.js';
 import vigieScreens from '../../data/vigie-screens.js';
+import { homeDrawing, libraries, libraryUrl } from '../../data/angkor-library.js';
 import { langPaths, t, href } from '../../i18n/index.js';
 
 export const getStaticPaths = langPaths;
@@ -44,6 +46,9 @@ const audienceIcons = ['hotel', 'tag', 'globe', 'cloud'];
 const odooDev = tr.services.items.find((i) => i.id === 'odoo-development');
 const odooDomain = tr.services.items.find((i) => i.id === odooDev.parent);
 const odooKh = tr.services.items.find((i) => i.id === 'odoo-cambodia');
+// Bandeau « Bibliothèque d'Angkor » : textes de sa fiche (angkorLibrary) et de sa carte (work.items.angkorlib).
+const lib = tr.angkorLibrary;
+const libUrl = libraryUrl(libraries[0].url, lang);
 
 // Sélection de réalisations, dans l'ordre de la page Réalisations :
 // deux projets en cours, tous les projets de « Nos réalisations », puis « Son et musique », chacun avec son image
@@ -60,7 +65,8 @@ const workGroups = [
   },
   {
     id: 'products', tag: 'tag--product', card: 'project--product',
-    items: byGroup('products').map((p) => ({ ...p, image: p.id === 'hms' ? hmsScreen.src : workImages[p.id]?.[0] })),
+    // Sans la Bibliothèque d'Angkor, qui a son bandeau : six cartes, deux rangées de trois.
+    items: byGroup('products').filter((p) => p.id !== 'angkorlib').map((p) => ({ ...p, image: p.id === 'hms' ? hmsScreen.src : workImages[p.id]?.[0] })),
   },
   { id: 'sound', tag: 'tag--sound', card: 'project--sound', items: byGroup('sound').map((p) => ({ ...p, image: workImages[p.id]?.[0] })) },
 ];
@@ -226,6 +232,29 @@ const workGroups = [
                    sizes="(min-width: 1120px) 560px, (min-width: 900px) 50vw, 100vw" quality={78} loading="lazy" />
         </a>
       </div>
+    </div>
+  </section>
+
+  <section class="section night library-band" aria-labelledby="library-title">
+    <div class="container split split--center">
+      <div>
+        <p class="eyebrow">{lib.eyebrow}</p>
+        <h2 id="library-title">{lib.title}</h2>
+        <p class="lead-sm">{lib.lead}</p>
+        <ul class="library-band__stats">
+          {lib.stats.slice(0, 4).map((s) => <li><b>{s.value}</b> {s.label}</li>)}
+        </ul>
+        <div class="actions">
+          <a class="btn btn--primary" href={href(lang, 'angkor-library')}>{w.items.angkorlib.link} →</a>
+          <a class="btn btn--ghost" href={libUrl} target="_blank" rel="noopener">
+            {lib.open} ↗<span class="sr-only"> {tr.a11y.newWindow}</span>
+          </a>
+        </div>
+      </div>
+      <a class="library-sheet" href={href(lang, 'angkor-library')} tabindex="-1" aria-hidden="true">
+        <Picture src={homeDrawing.src} alt="" formats={['avif', 'webp']} widths={[480, 720, 960]}
+                 sizes="(min-width: 1120px) 536px, (min-width: 860px) 45vw, 100vw" quality={78} loading="lazy" />
+      </a>
     </div>
   </section>
 

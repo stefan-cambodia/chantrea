@@ -8,7 +8,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Khmer (km) : relecture obligatoire
 
-0 / 1502 textes relus.
+0 / 1557 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -24,6 +24,8 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `meta.rally.description` | ហ្គេមប្រណាំង 3D សម្រាប់ Android លើផ្លូវពិតៗជុំវិញប្រាសាទអង្គរ។ អ្នកលេងពី 2 ដល់ 8 នាក់ នៅលើ Wi-Fi តែមួយ ដោយមិនត្រូវការអ៊ីនធឺណិត។ យានយន្ត 8 ផ្លូវប្រណាំង 2 និង 7 ភាសា។ | Jeu de course en 3D pour Android, sur les vraies routes autour d'Angkor. De 2 à 8 joueurs sur le même Wi-Fi, sans internet. 8 véhicules, 2 circuits. |
 | ⏳ à relire | `meta.angkor.title` | Angkor World Engine តំបន់អង្គរជា 3D — Chantrea Systems | Angkor World Engine, Angkor en 3D — Chantrea Systems |
 | ⏳ à relire | `meta.angkor.description` | តំបន់អង្គរ និងសៀមរាប ដែលបានបង្កើតឡើងវិញជា 3D តាមទំហំពិត 37 × 45 គីឡូម៉ែត្រ ពីទិន្នន័យភូមិសាស្ត្របើកចំហ។ អាចហោះពីលើ ឬបើកបរនៅក្នុងនោះ លើកុំព្យូទ័រ និងទូរស័ព្ទ Android។ | La région d'Angkor et de Siem Reap en 3D à l'échelle réelle (37 × 45 km), à partir de données géographiques ouvertes. Sur ordinateur et téléphone Android. |
+| ⏳ à relire | `meta.angkorLibrary.title` | បណ្ណាល័យអង្គរ ប្រភពនៃប្រាសាទ 3D — Chantrea Systems | Bibliothèque d'Angkor, les sources des temples en 3D — Chantrea Systems |
+| ⏳ à relire | `meta.angkorLibrary.description` | ឯកសារដែលបានប្រើសម្រាប់ម៉ូដែល 3D នៃប្រាសាទអង្គរ៖ គំនូរវាស់វែងរបស់ EFEO ចំនួន 2 622 រូបថត និងផែនទីចាស់ៗ សៀវភៅកំណត់ហេតុកំណាយ និងរបាយការណ៍នៃការិយាល័យថែរក្សាអង្គរ ភ្ជាប់ទៅឯកសារដើមនៅលើ NAKALA។ | Les documents qui ont servi aux modèles 3D des temples d'Angkor : 2 622 dessins de l'EFEO, photographies et cartes anciennes, journaux de fouilles et rapports de la Conservation d'Angkor, reliés à leurs originaux sur NAKALA. |
 | ⏳ à relire | `meta.acpc.title` | Acpc កម្មវិធីត្រាប់តាម Amstrad CPC សម្រាប់ Android — Chantrea Systems | Acpc, émulateur Amstrad CPC pour Android — Chantrea Systems |
 | ⏳ à relire | `meta.acpc.description` | Amstrad CPC 464, 664, 6128, 6128 Plus និង GX4000 នៅលើ Android៖ ឌីស ខ្សែអាត់ កាតទ្រីត និងការបើកហ្គេមដោយស្វ័យប្រវត្តិ។ បានសាកល្បងប្រហែល 700 ចំណងជើង។ | Les Amstrad CPC 464, 664, 6128, 6128 Plus et GX4000 sur Android : disquettes, cassettes, cartouches, lancement automatique des jeux. Environ 700 titres testés. |
 | ⏳ à relire | `meta.asokoban.title` | ASokoban ហ្គេមល្បែងប្រាជ្ញាសម្រាប់ Android — Chantrea Systems | ASokoban, jeu de réflexion pour Android — Chantrea Systems |
@@ -58,6 +60,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `nav.linux` | Linux | Linux |
 | ⏳ à relire | `nav.rally` | Cambodia Rally | Cambodia Rally |
 | ⏳ à relire | `nav.angkor` | អង្គរ 3D | Angkor 3D |
+| ⏳ à relire | `nav.library` | បណ្ណាល័យ | Bibliothèque |
 | ⏳ à relire | `nav.work` | ស្នាដៃ | Réalisations |
 | ⏳ à relire | `nav.whatsNew` | Commit ចុងក្រោយ | Derniers commits |
 | ⏳ à relire | `nav.about` | អំពីខ្ញុំ | À propos |
@@ -1153,6 +1156,52 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.shows.items.3` | ប្រភពនៃទិន្នន័យនីមួយៗត្រូវបានបញ្ជាក់ ហើយអ្វីដែលប៉ាន់ស្មានត្រូវបានសម្គាល់ | La source de chaque donnée indiquée, et ce qui est estimé signalé |
 | ⏳ à relire | `angkor.shows.cta` | មើលស្នាដៃទាំងអស់ | Voir toutes les réalisations |
 | ⏳ à relire | `angkor.credits` | ទិន្នន័យ៖ © OpenStreetMap contributors (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) | Données : © contributeurs OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) |
+| ⏳ à relire | `angkor.libraryLink` | គំនូរដែលប្រាសាទទាំងនេះសាងសង់តាម មាននៅក្នុងបណ្ណាល័យអង្គរ | Les dessins sur lesquels s'appuient les temples sont dans la Bibliothèque d'Angkor |
+| ⏳ à relire | `angkorLibrary.eyebrow` | មាននៅលើអ៊ីនធឺណិត · ឯកសារបណ្ណសារ | En ligne · Documents d'archives |
+| ⏳ à relire | `angkorLibrary.title` | បណ្ណាល័យអង្គរ | Bibliothèque d'Angkor |
+| ⏳ à relire | `angkorLibrary.lead` | ឯកសារដែលបានប្រើសម្រាប់ម៉ូដែល 3D នៃប្រាសាទអង្គរ អាចមើលដោយសេរី៖ គំនូរវាស់វែងស្ថាបត្យកម្ម រូបថត និងផែនទីចាស់ៗ កំណត់ហេតុកំណាយ និងរបាយការណ៍នៃការិយាល័យថែរក្សាអង្គរ។ ច្បាប់ចម្លងនីមួយៗភ្ជាប់ទៅឯកសារដើមរបស់វានៅលើ NAKALA។ | Les documents qui ont servi aux modèles 3D des temples d'Angkor, à feuilleter librement : relevés d'architecture, photographies et cartes anciennes, journaux de fouilles et rapports de la Conservation d'Angkor. Chaque copie est reliée à son original sur NAKALA. |
+| ⏳ à relire | `angkorLibrary.status` | មាននៅលើអ៊ីនធឺណិត ចូលមើលដោយសេរី | En ligne, en accès libre |
+| ⏳ à relire | `angkorLibrary.open` | បើកបណ្ណាល័យ | Ouvrir la bibliothèque |
+| ⏳ à relire | `angkorLibrary.openShort` | បើក | Ouvrir |
+| ⏳ à relire | `angkorLibrary.englishOnly` | បណ្ណាល័យទាំងនេះជាភាសាអង់គ្លេស។ | Les bibliothèques sont en anglais. |
+| ⏳ à relire | `angkorLibrary.statsLabel` | បណ្ណាល័យជាតួលេខ | La bibliothèque en chiffres |
+| ⏳ à relire | `angkorLibrary.stats.0.value` | 2 622 | 2 622 |
+| ⏳ à relire | `angkorLibrary.stats.0.label` | គំនូរវាស់វែងរបស់ EFEO | dessins des relevés de l'EFEO |
+| ⏳ à relire | `angkorLibrary.stats.1.value` | 47 | 47 |
+| ⏳ à relire | `angkorLibrary.stats.1.label` | ប្រាសាទ ជាមួយគំនូរនៃម៉ូដែល 3D របស់វា | temples, avec les dessins de leur modèle 3D |
+| ⏳ à relire | `angkorLibrary.stats.2.value` | 7 246 | 7 246 |
+| ⏳ à relire | `angkorLibrary.stats.2.label` | ទំព័រកំណត់ហេតុកំណាយ ពីឆ្នាំ 1909 ដល់ 1954 | pages de journaux de fouilles, de 1909 à 1954 |
+| ⏳ à relire | `angkorLibrary.stats.3.value` | 4 620 | 4 620 |
+| ⏳ à relire | `angkorLibrary.stats.3.label` | ទំព័ររបាយការណ៍នៃការិយាល័យថែរក្សា ពីឆ្នាំ 1908 ដល់ 1973 | pages de rapports de la Conservation, de 1908 à 1973 |
+| ⏳ à relire | `angkorLibrary.stats.4.value` | CC BY 4.0 | CC BY 4.0 |
+| ⏳ à relire | `angkorLibrary.stats.4.label` | អាជ្ញាប័ណ្ណនៃឯកសារភាគច្រើន | licence de la plupart des documents |
+| ⏳ à relire | `angkorLibrary.librariesTitle` | បណ្ណាល័យបី | Trois bibliothèques |
+| ⏳ à relire | `angkorLibrary.librariesIntro` | កំណត់ហេតុ និងរបាយការណ៍មានរាប់ពាន់ទំព័រ ដូច្នេះនីមួយៗមានបណ្ណាល័យផ្ទាល់ខ្លួន។ បណ្ណាល័យទាំងបីអាចមើលម្តងមួយទំព័រ ហើយឯកសារនីមួយៗភ្ជាប់ទៅកំណត់ត្រារបស់វានៅលើ NAKALA ដែលមានឯកសារដើម។ | Les journaux et les rapports comptent des milliers de pages : chacun a sa propre bibliothèque. Les trois se feuillettent page par page, et chaque document renvoie à sa notice sur NAKALA, où se trouve le document original. |
+| ⏳ à relire | `angkorLibrary.libraries.drawings.kind` | គំនូរ រូបថត និងផែនទី | Dessins, photographies et cartes |
+| ⏳ à relire | `angkorLibrary.libraries.drawings.title` | គំនូរវាស់វែង និងសម្រាំង | Relevés et collections |
+| ⏳ à relire | `angkorLibrary.libraries.drawings.text` | គំនូរវាស់វែងរបស់ EFEO ទាំង 2 622 (ប្លង់ មុខកាត់ និងមុខទិដ្ឋភាព) តាមវិមាននីមួយៗ និងសម្រាប់ប្រាសាទ 47 គំនូរដែលម៉ូដែល 3D របស់វាយោង។ ព្រមទាំងរូបថត និងផែនទីចាស់ៗនៃប្រទេសកម្ពុជា។ | Les 2 622 dessins des relevés de l'EFEO (plans, coupes et élévations), classés par monument, et pour 47 temples les dessins que cite leur modèle 3D. Avec des photographies et des cartes anciennes du Cambodge. |
+| ⏳ à relire | `angkorLibrary.libraries.journals.kind` | កំណត់ហេតុកំណាយ | Journaux de fouilles |
+| ⏳ à relire | `angkorLibrary.libraries.journals.title` | កំណត់ហេតុនៃការិយាល័យថែរក្សា | Les journaux de la Conservation |
+| ⏳ à relire | `angkorLibrary.libraries.journals.text` | កំណត់ហេតុកំណាយនៃការិយាល័យថែរក្សាអង្គរ ពីឆ្នាំ 1909 ដល់ 1954៖ 7 246 ទំព័រ អានម្តងមួយទំព័រ។ | Les journaux de fouilles de la Conservation d'Angkor, de 1909 à 1954 : 7 246 pages, à lire page par page. |
+| ⏳ à relire | `angkorLibrary.libraries.reports.kind` | របាយការណ៍ | Rapports |
+| ⏳ à relire | `angkorLibrary.libraries.reports.title` | របាយការណ៍នៃការិយាល័យថែរក្សា | Les rapports de la Conservation |
+| ⏳ à relire | `angkorLibrary.libraries.reports.text` | របាយការណ៍នៃការិយាល័យថែរក្សាអង្គរ ពីឆ្នាំ 1908 ដល់ 1973៖ 4 620 ទំព័រ អានម្តងមួយទំព័រ។ | Les rapports de la Conservation d'Angkor, de 1908 à 1973 : 4 620 pages, à lire page par page. |
+| ⏳ à relire | `angkorLibrary.gallery.title` | គំនូរមួយចំនួន | Quelques dessins |
+| ⏳ à relire | `angkorLibrary.gallery.note` | គំនូរវាស់វែងនៃការិយាល័យថែរក្សាអង្គរ © École française d’Extrême-Orient, CC BY 4.0។ ច្បាប់ចម្លងបង្រួម៖ ឯកសារដើមនៅលើ NAKALA។ | Relevés de la Conservation d'Angkor, © École française d'Extrême-Orient, CC BY 4.0. Copies réduites : les originaux sont sur NAKALA. |
+| ⏳ à relire | `angkorLibrary.gallery.enlarge` | ពង្រីករូបភាព | agrandir l'image |
+| ⏳ à relire | `angkorLibrary.gallery.captions.westPart` | អង្គរវត្ត របងទីពីរ ផ្នែកខាងលិចមើលពីទីធ្លា៖ មុខទិដ្ឋភាព មាត្រដ្ឋាន 1/50។ | Angkor Vat, deuxième enceinte, partie ouest vue de la cour : élévation au 1/50. |
+| ⏳ à relire | `angkorLibrary.gallery.captions.bakong` | បាគង ប្លង់ពីរ៉ាមីត និងមុខកាត់ខាងកើត-ខាងលិច មាត្រដ្ឋាន 1/100 របាយការណ៍ខែវិច្ឆិកា ឆ្នាំ 1940។ | Bakong, plan de la pyramide et coupe est-ouest au 1/100, rapport de novembre 1940. |
+| ⏳ à relire | `angkorLibrary.gallery.captions.levelling` | អង្គរវត្ត ប្លង់កម្ពស់នៃប្រាសាទ មាត្រដ្ឋាន 1/200។ | Angkor Vat, plan de nivellement du temple au 1/200. |
+| ⏳ à relire | `angkorLibrary.sources.title` | ប្រភពនៃ Angkor World Engine | Les sources d'Angkor World Engine |
+| ⏳ à relire | `angkorLibrary.sources.text` | ប្រាសាទនៃ Angkor World Engine សាងសង់តាមគំនូរវាស់វែងទាំងនេះ៖ រាបស្មើ ជណ្តើរ និងប្រាង្គ ធ្វើតាមប្លង់ និងទំហំដែលបានបោះពុម្ព។ សម្រាប់ប្រាសាទនីមួយៗ បណ្ណាល័យបង្ហាញគំនូរដែលបានប្រើ។ | Les temples d'Angkor World Engine sont construits d'après ces relevés : terrasses, escaliers et tours suivent les plans et les dimensions publiés. La bibliothèque montre, pour chaque temple, les dessins utilisés. |
+| ⏳ à relire | `angkorLibrary.sources.items.0` | សម្រាប់ប្រាសាទនីមួយៗ គំនូរដែលម៉ូដែល 3D របស់វាយោង | Pour chaque temple, les dessins que cite son modèle 3D |
+| ⏳ à relire | `angkorLibrary.sources.items.1` | ឯកសារនីមួយៗភ្ជាប់ទៅកំណត់ត្រារបស់វានៅលើ NAKALA ជាមួយឯកសារដើម | Chaque document relié à sa notice sur NAKALA, avec son original |
+| ⏳ à relire | `angkorLibrary.sources.items.2` | អាជ្ញាប័ណ្ណនៃឯកសារនីមួយៗត្រូវបានបញ្ជាក់ | La licence de chaque document indiquée |
+| ⏳ à relire | `angkorLibrary.sources.items.3` | ចូលមើលដោយសេរី មិនចាំបាច់ចុះឈ្មោះ | En accès libre, sans inscription |
+| ⏳ à relire | `angkorLibrary.sources.cta` | ស្វែងយល់អំពី Angkor World Engine | Découvrir Angkor World Engine |
+| ⏳ à relire | `angkorLibrary.licence.title` | អាជ្ញាប័ណ្ណ | Licences |
+| ⏳ à relire | `angkorLibrary.licence.text` | ឯកសារនីមួយៗរក្សាអាជ្ញាប័ណ្ណនៃកំណត់ត្រារបស់វានៅលើ NAKALA។ គំនូរ កំណត់ហេតុ និងរបាយការណ៍៖ © École française d’Extrême-Orient បណ្ណសារនៃការិយាល័យថែរក្សាអង្គរ CC BY 4.0 (កំណត់ហេតុមួយចំនួនក្រោម Licence Ouverte etalab 2.0)។ សម្រាំងរូបថត និងផែនទីមួយចំនួនស្ថិតក្រោម CC BY-NC-SA៖ មិនអនុញ្ញាតឱ្យប្រើក្នុងគោលបំណងពាណិជ្ជកម្ម ហើយត្រូវចែករំលែកក្រោមលក្ខខណ្ឌដូចគ្នា។ រូបភាពត្រូវបានបង្រួម ដោយគ្មានការកែប្រែផ្សេងទៀត។ | Chaque document garde la licence de sa notice sur NAKALA. Dessins, journaux et rapports : © École française d'Extrême-Orient, fonds de la Conservation d'Angkor, CC BY 4.0 (quelques journaux sous Licence Ouverte etalab 2.0). Certaines collections de photographies et de cartes sont sous CC BY-NC-SA : pas d'usage commercial, et partage dans les mêmes conditions. Les images sont réduites, sans autre modification. |
+| ⏳ à relire | `angkorLibrary.credits` | គំនូរនៅលើទំព័រនេះ៖ © École française d’Extrême-Orient (EFEO) បណ្ណសារនៃការិយាល័យថែរក្សាអង្គរ CC BY 4.0 បោះពុម្ពនៅលើ NAKALA (doi:10.34847/nkl.9ec3jz9y, nkl.a67a1ub9, nkl.5d732c16)។ ច្បាប់ចម្លងបង្រួម។ | Dessins de cette page : © École française d'Extrême-Orient (EFEO), fonds de la Conservation d'Angkor, CC BY 4.0, publiés sur NAKALA (doi:10.34847/nkl.9ec3jz9y, nkl.a67a1ub9, nkl.5d732c16). Copies réduites. |
 | ⏳ à relire | `apps.acpc.eyebrow` | កម្មវិធី Android · កម្មវិធីត្រាប់តាម | Application Android · Émulateur |
 | ⏳ à relire | `apps.acpc.title` | Acpc | Acpc |
 | ⏳ à relire | `apps.acpc.lead` | កុំព្យូទ័រ Amstrad CPC 464, 664 និង 6128, 6128 Plus និងម៉ាស៊ីនហ្គេម GX4000 នៅលើទូរស័ព្ទ ឬថេប្លេត Android។ Acpc ចាប់ផ្ដើមប្រព័ន្ធពិតរបស់ម៉ាស៊ីន ដំណើរការហ្គេមពីឌីស ខ្សែអាត់ និងកាតទ្រីត ហើយបើកហ្គេមទាំងនោះដោយខ្លួនឯង។ | Les Amstrad CPC 464, 664 et 6128, le 6128 Plus et la console GX4000, sur un téléphone ou une tablette Android. Acpc démarre le vrai système de la machine, fait tourner les jeux depuis disquettes, cassettes et cartouches, et les lance tout seul. |
@@ -1372,6 +1421,12 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `work.items.learnkh.status` | មាននៅលើអ៊ីនធឺណិតហើយ | En ligne |
 | ⏳ à relire | `work.items.learnkh.text` | មេរៀនមួយក្នុងមួយថ្ងៃ តិចជាងដប់នាទី ដោយពាក្យ និងឃ្លានីមួយៗមានជាប្រាំពីរភាសា៖ បារាំង អង់គ្លេស ខ្មែរ អេស្ប៉ាញ អ៊ីតាលី រុស្ស៊ី និងចិន។ អក្សរក្រមជាមួយសំឡេង វាក្យសព្ទដែលអាចស្វែងរកជាគ្រប់ភាសា និងកាតសម្រាប់រំលឹកមេរៀន។ | Une leçon de moins de dix minutes par jour, avec chaque mot et chaque expression en sept langues : français, anglais, khmer, espagnol, italien, russe et chinois. Les alphabets avec le son, un lexique où l'on cherche dans toutes les langues, et des cartes de révision. |
 | ⏳ à relire | `work.items.learnkh.link` | បើកគេហទំព័រ | Ouvrir le site |
+| ⏳ à relire | `work.items.angkorlib.title` | បណ្ណាល័យអង្គរ | Bibliothèque d'Angkor |
+| ⏳ à relire | `work.items.angkorlib.kind` | ឯកសារបណ្ណសារ | Documents d'archives |
+| ⏳ à relire | `work.items.angkorlib.status` | មាននៅលើអ៊ីនធឺណិត | En ligne |
+| ⏳ à relire | `work.items.angkorlib.text` | ឯកសារដែលបានប្រើសម្រាប់ម៉ូដែល 3D នៃប្រាសាទអង្គរ៖ គំនូររបស់ EFEO ចំនួន 2 622 រូបថត និងផែនទីចាស់ៗ និងកំណត់ហេតុកំណាយ និងរបាយការណ៍ជាង 11 000 ទំព័រ។ ច្បាប់ចម្លងនីមួយៗភ្ជាប់ទៅឯកសារដើមរបស់វានៅលើ NAKALA។ | Les documents qui ont servi aux modèles 3D des temples d'Angkor : 2 622 dessins de l'EFEO, des photographies et des cartes anciennes, plus de 11 000 pages de journaux de fouilles et de rapports. Chaque copie renvoie à son original sur NAKALA. |
+| ⏳ à relire | `work.items.angkorlib.shows` | បង្ហាញ៖ ការរៀបចំបណ្ណសារចំនួនច្រើន គេហទំព័រលឿន និងស្រាល ការបញ្ជាក់ប្រភព។ | Montre : traitement d'archives en grand nombre, sites rapides et légers, sources citées. |
+| ⏳ à relire | `work.items.angkorlib.link` | ស្វែងយល់អំពីបណ្ណាល័យ | Découvrir la bibliothèque |
 | ⏳ à relire | `work.items.acpc.title` | Acpc | Acpc |
 | ⏳ à relire | `work.items.acpc.kind` | កម្មវិធីត្រាប់តាម (emulator) Amstrad CPC សម្រាប់ Android | Émulateur Amstrad CPC pour Android |
 | ⏳ à relire | `work.items.acpc.status` | កំណែអាចប្រើបាន មិនទាន់ចេញផ្សាយ | Version utilisable, pas publiée |
@@ -1517,7 +1572,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Russe (ru) : relecture conseillée
 
-0 / 1502 textes relus.
+0 / 1557 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -1533,6 +1588,8 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `meta.rally.description` | Гоночная 3D-игра для Android по настоящим дорогам вокруг храмов Ангкора. От 2 до 8 игроков в одной сети Wi-Fi, без интернета. 8 машин, 2 трассы, 7 языков. | Jeu de course en 3D pour Android, sur les vraies routes autour d'Angkor. De 2 à 8 joueurs sur le même Wi-Fi, sans internet. 8 véhicules, 2 circuits. |
 | ⏳ à relire | `meta.angkor.title` | Angkor World Engine, район Ангкора в 3D — Chantrea Systems | Angkor World Engine, Angkor en 3D — Chantrea Systems |
 | ⏳ à relire | `meta.angkor.description` | Район Ангкора и Сиемреапа в 3D в реальном масштабе (37 × 45 км) по открытым географическим данным. Полёт или поездка, на компьютере и на Android. | La région d'Angkor et de Siem Reap en 3D à l'échelle réelle (37 × 45 km), à partir de données géographiques ouvertes. Sur ordinateur et téléphone Android. |
+| ⏳ à relire | `meta.angkorLibrary.title` | Библиотека Ангкора, источники 3D-храмов — Chantrea Systems | Bibliothèque d'Angkor, les sources des temples en 3D — Chantrea Systems |
+| ⏳ à relire | `meta.angkorLibrary.description` | Документы, по которым построены 3D-модели храмов Ангкора: 2 622 обмерных чертежа EFEO, старые фотографии и карты, раскопочные журналы и отчёты Консервации Ангкора со ссылками на оригиналы в NAKALA. | Les documents qui ont servi aux modèles 3D des temples d'Angkor : 2 622 dessins de l'EFEO, photographies et cartes anciennes, journaux de fouilles et rapports de la Conservation d'Angkor, reliés à leurs originaux sur NAKALA. |
 | ⏳ à relire | `meta.acpc.title` | Acpc, эмулятор Amstrad CPC для Android — Chantrea Systems | Acpc, émulateur Amstrad CPC pour Android — Chantrea Systems |
 | ⏳ à relire | `meta.acpc.description` | Amstrad CPC 464, 664, 6128, 6128 Plus и GX4000 на Android: дискеты, кассеты, картриджи, автоматический запуск игр. Проверено около 700 программ. | Les Amstrad CPC 464, 664, 6128, 6128 Plus et GX4000 sur Android : disquettes, cassettes, cartouches, lancement automatique des jeux. Environ 700 titres testés. |
 | ⏳ à relire | `meta.asokoban.title` | ASokoban, головоломка для Android — Chantrea Systems | ASokoban, jeu de réflexion pour Android — Chantrea Systems |
@@ -1567,6 +1624,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `nav.linux` | Linux | Linux |
 | ⏳ à relire | `nav.rally` | Cambodia Rally | Cambodia Rally |
 | ⏳ à relire | `nav.angkor` | Ангкор 3D | Angkor 3D |
+| ⏳ à relire | `nav.library` | Библиотека | Bibliothèque |
 | ⏳ à relire | `nav.work` | Проекты | Réalisations |
 | ⏳ à relire | `nav.whatsNew` | Последние коммиты | Derniers commits |
 | ⏳ à relire | `nav.about` | Обо мне | À propos |
@@ -2662,6 +2720,52 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.shows.items.3` | Источник каждого элемента данных указан, оценки отмечены | La source de chaque donnée indiquée, et ce qui est estimé signalé |
 | ⏳ à relire | `angkor.shows.cta` | Все проекты | Voir toutes les réalisations |
 | ⏳ à relire | `angkor.credits` | Данные: © участники OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) | Données : © contributeurs OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) |
+| ⏳ à relire | `angkor.libraryLink` | Чертежи, по которым построены храмы, собраны в Библиотеке Ангкора | Les dessins sur lesquels s'appuient les temples sont dans la Bibliothèque d'Angkor |
+| ⏳ à relire | `angkorLibrary.eyebrow` | Онлайн · Архивные документы | En ligne · Documents d'archives |
+| ⏳ à relire | `angkorLibrary.title` | Библиотека Ангкора | Bibliothèque d'Angkor |
+| ⏳ à relire | `angkorLibrary.lead` | Документы, по которым построены 3D-модели храмов Ангкора, в свободном доступе: архитектурные обмерные чертежи, старые фотографии и карты, раскопочные журналы и отчёты Консервации Ангкора. Каждая копия ведёт к своему оригиналу в NAKALA. | Les documents qui ont servi aux modèles 3D des temples d'Angkor, à feuilleter librement : relevés d'architecture, photographies et cartes anciennes, journaux de fouilles et rapports de la Conservation d'Angkor. Chaque copie est reliée à son original sur NAKALA. |
+| ⏳ à relire | `angkorLibrary.status` | Онлайн, свободный доступ | En ligne, en accès libre |
+| ⏳ à relire | `angkorLibrary.open` | Открыть библиотеку | Ouvrir la bibliothèque |
+| ⏳ à relire | `angkorLibrary.openShort` | Открыть | Ouvrir |
+| ⏳ à relire | `angkorLibrary.englishOnly` | Библиотеки на английском языке. | Les bibliothèques sont en anglais. |
+| ⏳ à relire | `angkorLibrary.statsLabel` | Библиотека в цифрах | La bibliothèque en chiffres |
+| ⏳ à relire | `angkorLibrary.stats.0.value` | 2 622 | 2 622 |
+| ⏳ à relire | `angkorLibrary.stats.0.label` | обмерных чертежа EFEO | dessins des relevés de l'EFEO |
+| ⏳ à relire | `angkorLibrary.stats.1.value` | 47 | 47 |
+| ⏳ à relire | `angkorLibrary.stats.1.label` | храмов с чертежами их 3D-модели | temples, avec les dessins de leur modèle 3D |
+| ⏳ à relire | `angkorLibrary.stats.2.value` | 7 246 | 7 246 |
+| ⏳ à relire | `angkorLibrary.stats.2.label` | страниц раскопочных журналов, 1909–1954 | pages de journaux de fouilles, de 1909 à 1954 |
+| ⏳ à relire | `angkorLibrary.stats.3.value` | 4 620 | 4 620 |
+| ⏳ à relire | `angkorLibrary.stats.3.label` | страниц отчётов Консервации, 1908–1973 | pages de rapports de la Conservation, de 1908 à 1973 |
+| ⏳ à relire | `angkorLibrary.stats.4.value` | CC BY 4.0 | CC BY 4.0 |
+| ⏳ à relire | `angkorLibrary.stats.4.label` | лицензия большинства документов | licence de la plupart des documents |
+| ⏳ à relire | `angkorLibrary.librariesTitle` | Три библиотеки | Trois bibliothèques |
+| ⏳ à relire | `angkorLibrary.librariesIntro` | Журналы и отчёты насчитывают тысячи страниц, поэтому у каждого собрания своя библиотека. Все три можно листать постранично, а каждый документ ведёт к своей записи в NAKALA, где хранится оригинал. | Les journaux et les rapports comptent des milliers de pages : chacun a sa propre bibliothèque. Les trois se feuillettent page par page, et chaque document renvoie à sa notice sur NAKALA, où se trouve le document original. |
+| ⏳ à relire | `angkorLibrary.libraries.drawings.kind` | Чертежи, фотографии и карты | Dessins, photographies et cartes |
+| ⏳ à relire | `angkorLibrary.libraries.drawings.title` | Обмеры и коллекции | Relevés et collections |
+| ⏳ à relire | `angkorLibrary.libraries.drawings.text` | 2 622 обмерных чертежа EFEO (планы, разрезы и фасады) по памятникам, а для 47 храмов — чертежи, на которые ссылается их 3D-модель. А также старые фотографии и карты Камбоджи. | Les 2 622 dessins des relevés de l'EFEO (plans, coupes et élévations), classés par monument, et pour 47 temples les dessins que cite leur modèle 3D. Avec des photographies et des cartes anciennes du Cambodge. |
+| ⏳ à relire | `angkorLibrary.libraries.journals.kind` | Раскопочные журналы | Journaux de fouilles |
+| ⏳ à relire | `angkorLibrary.libraries.journals.title` | Журналы Консервации | Les journaux de la Conservation |
+| ⏳ à relire | `angkorLibrary.libraries.journals.text` | Раскопочные журналы Консервации Ангкора, 1909–1954: 7 246 страниц, постранично. | Les journaux de fouilles de la Conservation d'Angkor, de 1909 à 1954 : 7 246 pages, à lire page par page. |
+| ⏳ à relire | `angkorLibrary.libraries.reports.kind` | Отчёты | Rapports |
+| ⏳ à relire | `angkorLibrary.libraries.reports.title` | Отчёты Консервации | Les rapports de la Conservation |
+| ⏳ à relire | `angkorLibrary.libraries.reports.text` | Отчёты Консервации Ангкора, 1908–1973: 4 620 страниц, постранично. | Les rapports de la Conservation d'Angkor, de 1908 à 1973 : 4 620 pages, à lire page par page. |
+| ⏳ à relire | `angkorLibrary.gallery.title` | Несколько чертежей | Quelques dessins |
+| ⏳ à relire | `angkorLibrary.gallery.note` | Обмеры Консервации Ангкора, © École française d’Extrême-Orient, CC BY 4.0. Уменьшенные копии: оригиналы — в NAKALA. | Relevés de la Conservation d'Angkor, © École française d'Extrême-Orient, CC BY 4.0. Copies réduites : les originaux sont sur NAKALA. |
+| ⏳ à relire | `angkorLibrary.gallery.enlarge` | увеличить изображение | agrandir l'image |
+| ⏳ à relire | `angkorLibrary.gallery.captions.westPart` | Ангкор-Ват, вторая ограда, западная часть со стороны двора: фасад, масштаб 1:50. | Angkor Vat, deuxième enceinte, partie ouest vue de la cour : élévation au 1/50. |
+| ⏳ à relire | `angkorLibrary.gallery.captions.bakong` | Баконг, план пирамиды и разрез с востока на запад, 1:100, отчёт за ноябрь 1940 года. | Bakong, plan de la pyramide et coupe est-ouest au 1/100, rapport de novembre 1940. |
+| ⏳ à relire | `angkorLibrary.gallery.captions.levelling` | Ангкор-Ват, нивелировочный план храма, 1:200. | Angkor Vat, plan de nivellement du temple au 1/200. |
+| ⏳ à relire | `angkorLibrary.sources.title` | Источники Angkor World Engine | Les sources d'Angkor World Engine |
+| ⏳ à relire | `angkorLibrary.sources.text` | Храмы Angkor World Engine построены по этим обмерам: террасы, лестницы и башни следуют опубликованным планам и размерам. Для каждого храма библиотека показывает использованные чертежи. | Les temples d'Angkor World Engine sont construits d'après ces relevés : terrasses, escaliers et tours suivent les plans et les dimensions publiés. La bibliothèque montre, pour chaque temple, les dessins utilisés. |
+| ⏳ à relire | `angkorLibrary.sources.items.0` | Для каждого храма — чертежи, на которые ссылается его 3D-модель | Pour chaque temple, les dessins que cite son modèle 3D |
+| ⏳ à relire | `angkorLibrary.sources.items.1` | Каждый документ связан со своей записью в NAKALA и с оригиналом | Chaque document relié à sa notice sur NAKALA, avec son original |
+| ⏳ à relire | `angkorLibrary.sources.items.2` | Указана лицензия каждого документа | La licence de chaque document indiquée |
+| ⏳ à relire | `angkorLibrary.sources.items.3` | Свободный доступ, без регистрации | En accès libre, sans inscription |
+| ⏳ à relire | `angkorLibrary.sources.cta` | Подробнее об Angkor World Engine | Découvrir Angkor World Engine |
+| ⏳ à relire | `angkorLibrary.licence.title` | Лицензии | Licences |
+| ⏳ à relire | `angkorLibrary.licence.text` | Каждый документ сохраняет лицензию своей записи в NAKALA. Чертежи, журналы и отчёты: © École française d’Extrême-Orient, фонд Консервации Ангкора, CC BY 4.0 (несколько журналов — под Licence Ouverte etalab 2.0). Некоторые коллекции фотографий и карт распространяются под CC BY-NC-SA: без коммерческого использования и на тех же условиях. Изображения уменьшены, без других изменений. | Chaque document garde la licence de sa notice sur NAKALA. Dessins, journaux et rapports : © École française d'Extrême-Orient, fonds de la Conservation d'Angkor, CC BY 4.0 (quelques journaux sous Licence Ouverte etalab 2.0). Certaines collections de photographies et de cartes sont sous CC BY-NC-SA : pas d'usage commercial, et partage dans les mêmes conditions. Les images sont réduites, sans autre modification. |
+| ⏳ à relire | `angkorLibrary.credits` | Чертежи на этой странице: © École française d’Extrême-Orient (EFEO), фонд Консервации Ангкора, CC BY 4.0, опубликованы в NAKALA (doi:10.34847/nkl.9ec3jz9y, nkl.a67a1ub9, nkl.5d732c16). Уменьшенные копии. | Dessins de cette page : © École française d'Extrême-Orient (EFEO), fonds de la Conservation d'Angkor, CC BY 4.0, publiés sur NAKALA (doi:10.34847/nkl.9ec3jz9y, nkl.a67a1ub9, nkl.5d732c16). Copies réduites. |
 | ⏳ à relire | `apps.acpc.eyebrow` | Приложение для Android · Эмулятор | Application Android · Émulateur |
 | ⏳ à relire | `apps.acpc.title` | Acpc | Acpc |
 | ⏳ à relire | `apps.acpc.lead` | Amstrad CPC 464, 664 и 6128, 6128 Plus и приставка GX4000 на телефоне или планшете Android. Acpc загружает настоящую систему машины, запускает игры с дискет, кассет и картриджей — и делает это сам. | Les Amstrad CPC 464, 664 et 6128, le 6128 Plus et la console GX4000, sur un téléphone ou une tablette Android. Acpc démarre le vrai système de la machine, fait tourner les jeux depuis disquettes, cassettes et cartouches, et les lance tout seul. |
@@ -2881,6 +2985,12 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `work.items.learnkh.status` | Доступен онлайн | En ligne |
 | ⏳ à relire | `work.items.learnkh.text` | Один урок в день, меньше десяти минут, и каждое слово и выражение на семи языках: французском, английском, кхмерском, испанском, итальянском, русском и китайском. Алфавиты с озвучкой, словарь с поиском на любом языке и карточки для повторения. | Une leçon de moins de dix minutes par jour, avec chaque mot et chaque expression en sept langues : français, anglais, khmer, espagnol, italien, russe et chinois. Les alphabets avec le son, un lexique où l'on cherche dans toutes les langues, et des cartes de révision. |
 | ⏳ à relire | `work.items.learnkh.link` | Открыть сайт | Ouvrir le site |
+| ⏳ à relire | `work.items.angkorlib.title` | Библиотека Ангкора | Bibliothèque d'Angkor |
+| ⏳ à relire | `work.items.angkorlib.kind` | Архивные документы | Documents d'archives |
+| ⏳ à relire | `work.items.angkorlib.status` | Онлайн | En ligne |
+| ⏳ à relire | `work.items.angkorlib.text` | Документы, по которым построены 3D-модели храмов Ангкора: 2 622 чертежа EFEO, старые фотографии и карты, более 11 000 страниц раскопочных журналов и отчётов. Каждая копия ведёт к оригиналу в NAKALA. | Les documents qui ont servi aux modèles 3D des temples d'Angkor : 2 622 dessins de l'EFEO, des photographies et des cartes anciennes, plus de 11 000 pages de journaux de fouilles et de rapports. Chaque copie renvoie à son original sur NAKALA. |
+| ⏳ à relire | `work.items.angkorlib.shows` | Показывает: обработку больших архивов, быстрые и лёгкие сайты, указание источников. | Montre : traitement d'archives en grand nombre, sites rapides et légers, sources citées. |
+| ⏳ à relire | `work.items.angkorlib.link` | Открыть описание библиотеки | Découvrir la bibliothèque |
 | ⏳ à relire | `work.items.acpc.title` | Acpc | Acpc |
 | ⏳ à relire | `work.items.acpc.kind` | Эмулятор Amstrad CPC для Android | Émulateur Amstrad CPC pour Android |
 | ⏳ à relire | `work.items.acpc.status` | Рабочая версия, не опубликована | Version utilisable, pas publiée |
@@ -3026,7 +3136,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Chinois simplifié (zh) : relecture conseillée
 
-0 / 1501 textes relus.
+0 / 1556 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -3042,6 +3152,8 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `meta.rally.description` | 一款 Android 3D 赛车游戏，赛道是吴哥寺庙周边的真实道路。2 到 8 名玩家连接同一个 Wi-Fi，无需互联网。8 款车辆，2 条赛道，7 种语言。 | Jeu de course en 3D pour Android, sur les vraies routes autour d'Angkor. De 2 à 8 joueurs sur le même Wi-Fi, sans internet. 8 véhicules, 2 circuits. |
 | ⏳ à relire | `meta.angkor.title` | Angkor World Engine，3D 吴哥地区 — Chantrea Systems | Angkor World Engine, Angkor en 3D — Chantrea Systems |
 | ⏳ à relire | `meta.angkor.description` | 基于开放地理数据，按真实比例用 3D 重建吴哥和暹粒地区，面积 37 × 45 公里。可以在上空飞行，也可以开车行驶，支持电脑和 Android 手机。 | La région d'Angkor et de Siem Reap en 3D à l'échelle réelle (37 × 45 km), à partir de données géographiques ouvertes. Sur ordinateur et téléphone Android. |
+| ⏳ à relire | `meta.angkorLibrary.title` | 吴哥文献库：3D 寺庙的资料来源 — Chantrea Systems | Bibliothèque d'Angkor, les sources des temples en 3D — Chantrea Systems |
+| ⏳ à relire | `meta.angkorLibrary.description` | 吴哥寺庙 3D 模型所依据的文献：法国远东学院（EFEO）2 622 幅测绘图、老照片与旧地图、吴哥保护处的发掘日志和报告，均链接到 NAKALA 上的原件。 | Les documents qui ont servi aux modèles 3D des temples d'Angkor : 2 622 dessins de l'EFEO, photographies et cartes anciennes, journaux de fouilles et rapports de la Conservation d'Angkor, reliés à leurs originaux sur NAKALA. |
 | ⏳ à relire | `meta.acpc.title` | Acpc，Android 版 Amstrad CPC 模拟器 — Chantrea Systems | Acpc, émulateur Amstrad CPC pour Android — Chantrea Systems |
 | ⏳ à relire | `meta.acpc.description` | 在 Android 上运行 Amstrad CPC 464、664、6128、6128 Plus 和 GX4000：磁盘、磁带、卡带，自动启动游戏。约 700 款软件经过测试。 | Les Amstrad CPC 464, 664, 6128, 6128 Plus et GX4000 sur Android : disquettes, cassettes, cartouches, lancement automatique des jeux. Environ 700 titres testés. |
 | ⏳ à relire | `meta.asokoban.title` | ASokoban，Android 益智游戏 — Chantrea Systems | ASokoban, jeu de réflexion pour Android — Chantrea Systems |
@@ -3076,6 +3188,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `nav.linux` | Linux | Linux |
 | ⏳ à relire | `nav.rally` | Cambodia Rally | Cambodia Rally |
 | ⏳ à relire | `nav.angkor` | 吴哥 3D | Angkor 3D |
+| ⏳ à relire | `nav.library` | 文献库 | Bibliothèque |
 | ⏳ à relire | `nav.work` | 项目案例 | Réalisations |
 | ⏳ à relire | `nav.whatsNew` | 最新提交 | Derniers commits |
 | ⏳ à relire | `nav.about` | 关于 | À propos |
@@ -4170,6 +4283,52 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.shows.items.3` | 每项数据都注明来源，估算的部分都有标注 | La source de chaque donnée indiquée, et ce qui est estimé signalé |
 | ⏳ à relire | `angkor.shows.cta` | 查看全部项目 | Voir toutes les réalisations |
 | ⏳ à relire | `angkor.credits` | 数据：© OpenStreetMap 贡献者 (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) | Données : © contributeurs OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) |
+| ⏳ à relire | `angkor.libraryLink` | 寺庙建模所依据的图纸收录在吴哥文献库中 | Les dessins sur lesquels s'appuient les temples sont dans la Bibliothèque d'Angkor |
+| ⏳ à relire | `angkorLibrary.eyebrow` | 已上线 · 档案文献 | En ligne · Documents d'archives |
+| ⏳ à relire | `angkorLibrary.title` | 吴哥文献库 | Bibliothèque d'Angkor |
+| ⏳ à relire | `angkorLibrary.lead` | 吴哥寺庙 3D 模型所依据的文献，可自由浏览：建筑测绘图、老照片与旧地图、吴哥保护处的发掘日志和报告。每份副本都链接到 NAKALA 上的原件。 | Les documents qui ont servi aux modèles 3D des temples d'Angkor, à feuilleter librement : relevés d'architecture, photographies et cartes anciennes, journaux de fouilles et rapports de la Conservation d'Angkor. Chaque copie est reliée à son original sur NAKALA. |
+| ⏳ à relire | `angkorLibrary.status` | 已上线，免费访问 | En ligne, en accès libre |
+| ⏳ à relire | `angkorLibrary.open` | 打开文献库 | Ouvrir la bibliothèque |
+| ⏳ à relire | `angkorLibrary.openShort` | 打开 | Ouvrir |
+| ⏳ à relire | `angkorLibrary.englishOnly` | 文献库为英文。 | Les bibliothèques sont en anglais. |
+| ⏳ à relire | `angkorLibrary.statsLabel` | 文献库数据 | La bibliothèque en chiffres |
+| ⏳ à relire | `angkorLibrary.stats.0.value` | 2 622 | 2 622 |
+| ⏳ à relire | `angkorLibrary.stats.0.label` | 幅 EFEO 测绘图 | dessins des relevés de l'EFEO |
+| ⏳ à relire | `angkorLibrary.stats.1.value` | 47 | 47 |
+| ⏳ à relire | `angkorLibrary.stats.1.label` | 座寺庙，附其 3D 模型所用图纸 | temples, avec les dessins de leur modèle 3D |
+| ⏳ à relire | `angkorLibrary.stats.2.value` | 7 246 | 7 246 |
+| ⏳ à relire | `angkorLibrary.stats.2.label` | 页发掘日志，1909 至 1954 年 | pages de journaux de fouilles, de 1909 à 1954 |
+| ⏳ à relire | `angkorLibrary.stats.3.value` | 4 620 | 4 620 |
+| ⏳ à relire | `angkorLibrary.stats.3.label` | 页保护处报告，1908 至 1973 年 | pages de rapports de la Conservation, de 1908 à 1973 |
+| ⏳ à relire | `angkorLibrary.stats.4.value` | CC BY 4.0 | CC BY 4.0 |
+| ⏳ à relire | `angkorLibrary.stats.4.label` | 大部分文献的许可 | licence de la plupart des documents |
+| ⏳ à relire | `angkorLibrary.librariesTitle` | 三个文献库 | Trois bibliothèques |
+| ⏳ à relire | `angkorLibrary.librariesIntro` | 日志和报告都有数千页，因此各自独立成库。三个文献库都可逐页浏览，每份文献都链接到它在 NAKALA 上的记录，原件就在那里。 | Les journaux et les rapports comptent des milliers de pages : chacun a sa propre bibliothèque. Les trois se feuillettent page par page, et chaque document renvoie à sa notice sur NAKALA, où se trouve le document original. |
+| ⏳ à relire | `angkorLibrary.libraries.drawings.kind` | 图纸、照片与地图 | Dessins, photographies et cartes |
+| ⏳ à relire | `angkorLibrary.libraries.drawings.title` | 测绘图与收藏 | Relevés et collections |
+| ⏳ à relire | `angkorLibrary.libraries.drawings.text` | EFEO 的 2 622 幅测绘图（平面图、剖面图和立面图），按古迹分类；另有 47 座寺庙的 3D 模型所引用的图纸。还有柬埔寨的老照片和旧地图。 | Les 2 622 dessins des relevés de l'EFEO (plans, coupes et élévations), classés par monument, et pour 47 temples les dessins que cite leur modèle 3D. Avec des photographies et des cartes anciennes du Cambodge. |
+| ⏳ à relire | `angkorLibrary.libraries.journals.kind` | 发掘日志 | Journaux de fouilles |
+| ⏳ à relire | `angkorLibrary.libraries.journals.title` | 保护处的日志 | Les journaux de la Conservation |
+| ⏳ à relire | `angkorLibrary.libraries.journals.text` | 吴哥保护处 1909 至 1954 年的发掘日志：7 246 页，逐页阅读。 | Les journaux de fouilles de la Conservation d'Angkor, de 1909 à 1954 : 7 246 pages, à lire page par page. |
+| ⏳ à relire | `angkorLibrary.libraries.reports.kind` | 报告 | Rapports |
+| ⏳ à relire | `angkorLibrary.libraries.reports.title` | 保护处的报告 | Les rapports de la Conservation |
+| ⏳ à relire | `angkorLibrary.libraries.reports.text` | 吴哥保护处 1908 至 1973 年的报告：4 620 页，逐页阅读。 | Les rapports de la Conservation d'Angkor, de 1908 à 1973 : 4 620 pages, à lire page par page. |
+| ⏳ à relire | `angkorLibrary.gallery.title` | 图纸选录 | Quelques dessins |
+| ⏳ à relire | `angkorLibrary.gallery.note` | 吴哥保护处测绘图，© École française d’Extrême-Orient，CC BY 4.0。缩小副本：原件在 NAKALA 上。 | Relevés de la Conservation d'Angkor, © École française d'Extrême-Orient, CC BY 4.0. Copies réduites : les originaux sont sur NAKALA. |
+| ⏳ à relire | `angkorLibrary.gallery.enlarge` | 放大图片 | agrandir l'image |
+| ⏳ à relire | `angkorLibrary.gallery.captions.westPart` | 吴哥窟第二重围墙西段，从庭院望去：立面图，比例 1:50。 | Angkor Vat, deuxième enceinte, partie ouest vue de la cour : élévation au 1/50. |
+| ⏳ à relire | `angkorLibrary.gallery.captions.bakong` | 巴孔寺金字塔平面图及东西剖面图，比例 1:100，1940 年 11 月报告。 | Bakong, plan de la pyramide et coupe est-ouest au 1/100, rapport de novembre 1940. |
+| ⏳ à relire | `angkorLibrary.gallery.captions.levelling` | 吴哥窟寺庙水准测量平面图，比例 1:200。 | Angkor Vat, plan de nivellement du temple au 1/200. |
+| ⏳ à relire | `angkorLibrary.sources.title` | Angkor World Engine 的资料来源 | Les sources d'Angkor World Engine |
+| ⏳ à relire | `angkorLibrary.sources.text` | Angkor World Engine 中的寺庙依据这些测绘图建造：平台、台阶和塔楼都按照已发表的平面图和尺寸。文献库为每座寺庙列出所用的图纸。 | Les temples d'Angkor World Engine sont construits d'après ces relevés : terrasses, escaliers et tours suivent les plans et les dimensions publiés. La bibliothèque montre, pour chaque temple, les dessins utilisés. |
+| ⏳ à relire | `angkorLibrary.sources.items.0` | 每座寺庙 3D 模型所引用的图纸 | Pour chaque temple, les dessins que cite son modèle 3D |
+| ⏳ à relire | `angkorLibrary.sources.items.1` | 每份文献都链接到 NAKALA 上的记录和原件 | Chaque document relié à sa notice sur NAKALA, avec son original |
+| ⏳ à relire | `angkorLibrary.sources.items.2` | 注明每份文献的许可 | La licence de chaque document indiquée |
+| ⏳ à relire | `angkorLibrary.sources.items.3` | 免费访问，无需注册 | En accès libre, sans inscription |
+| ⏳ à relire | `angkorLibrary.sources.cta` | 了解 Angkor World Engine | Découvrir Angkor World Engine |
+| ⏳ à relire | `angkorLibrary.licence.title` | 许可 | Licences |
+| ⏳ à relire | `angkorLibrary.licence.text` | 每份文献保留其 NAKALA 记录的许可。图纸、日志和报告：© École française d’Extrême-Orient，吴哥保护处档案，CC BY 4.0（少数日志采用 etalab 2.0 开放许可）。部分照片和地图收藏采用 CC BY-NC-SA：不得用于商业用途，并须以相同方式共享。图片仅缩小尺寸，未作其他修改。 | Chaque document garde la licence de sa notice sur NAKALA. Dessins, journaux et rapports : © École française d'Extrême-Orient, fonds de la Conservation d'Angkor, CC BY 4.0 (quelques journaux sous Licence Ouverte etalab 2.0). Certaines collections de photographies et de cartes sont sous CC BY-NC-SA : pas d'usage commercial, et partage dans les mêmes conditions. Les images sont réduites, sans autre modification. |
+| ⏳ à relire | `angkorLibrary.credits` | 本页图纸：© École française d’Extrême-Orient（EFEO），吴哥保护处档案，CC BY 4.0，发布于 NAKALA（doi:10.34847/nkl.9ec3jz9y, nkl.a67a1ub9, nkl.5d732c16）。缩小副本。 | Dessins de cette page : © École française d'Extrême-Orient (EFEO), fonds de la Conservation d'Angkor, CC BY 4.0, publiés sur NAKALA (doi:10.34847/nkl.9ec3jz9y, nkl.a67a1ub9, nkl.5d732c16). Copies réduites. |
 | ⏳ à relire | `apps.acpc.eyebrow` | Android 应用 · 模拟器 | Application Android · Émulateur |
 | ⏳ à relire | `apps.acpc.title` | Acpc | Acpc |
 | ⏳ à relire | `apps.acpc.lead` | 在 Android 手机或平板上运行 Amstrad CPC 464、664 和 6128、6128 Plus 以及 GX4000 游戏机。Acpc 启动机器的真实系统，从磁盘、磁带和卡带运行游戏，并且会自动启动它们。 | Les Amstrad CPC 464, 664 et 6128, le 6128 Plus et la console GX4000, sur un téléphone ou une tablette Android. Acpc démarre le vrai système de la machine, fait tourner les jeux depuis disquettes, cassettes et cartouches, et les lance tout seul. |
@@ -4389,6 +4548,12 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `work.items.learnkh.status` | 已上线 | En ligne |
 | ⏳ à relire | `work.items.learnkh.text` | 每天一节课，不到十分钟，每个词和短语都有七种语言：法语、英语、高棉语、西班牙语、意大利语、俄语和中文。带发音的字母表，可用任何语言搜索的词汇表，以及复习卡片。 | Une leçon de moins de dix minutes par jour, avec chaque mot et chaque expression en sept langues : français, anglais, khmer, espagnol, italien, russe et chinois. Les alphabets avec le son, un lexique où l'on cherche dans toutes les langues, et des cartes de révision. |
 | ⏳ à relire | `work.items.learnkh.link` | 打开网站 | Ouvrir le site |
+| ⏳ à relire | `work.items.angkorlib.title` | 吴哥文献库 | Bibliothèque d'Angkor |
+| ⏳ à relire | `work.items.angkorlib.kind` | 档案文献 | Documents d'archives |
+| ⏳ à relire | `work.items.angkorlib.status` | 已上线 | En ligne |
+| ⏳ à relire | `work.items.angkorlib.text` | 吴哥寺庙 3D 模型所依据的文献：EFEO 的 2 622 幅图纸、老照片与旧地图，以及超过 11 000 页的发掘日志和报告。每份副本都链接到 NAKALA 上的原件。 | Les documents qui ont servi aux modèles 3D des temples d'Angkor : 2 622 dessins de l'EFEO, des photographies et des cartes anciennes, plus de 11 000 pages de journaux de fouilles et de rapports. Chaque copie renvoie à son original sur NAKALA. |
+| ⏳ à relire | `work.items.angkorlib.shows` | 展示：大批量档案处理、快速轻量的网站、注明出处。 | Montre : traitement d'archives en grand nombre, sites rapides et légers, sources citées. |
+| ⏳ à relire | `work.items.angkorlib.link` | 了解文献库 | Découvrir la bibliothèque |
 | ⏳ à relire | `work.items.acpc.title` | Acpc | Acpc |
 | ⏳ à relire | `work.items.acpc.kind` | Android 版 Amstrad CPC 模拟器 | Émulateur Amstrad CPC pour Android |
 | ⏳ à relire | `work.items.acpc.status` | 可以使用，未发布 | Version utilisable, pas publiée |

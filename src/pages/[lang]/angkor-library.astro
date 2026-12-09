@@ -1,0 +1,88 @@
+---
+// Bibliothèque d'Angkor : bandeau avec un dessin de l'EFEO, chiffres, les trois bibliothèques (liens vers la
+// version dans la langue de la page quand elle existe), galerie de dessins, lien avec Angkor World Engine, licences.
+// Textes : angkorLibrary.* de chaque fichier de langue ; adresses et dessins : src/data/angkor-library.js.
+import Page from '../../layouts/Page.astro';
+import ScreenGallery from '../../components/ScreenGallery.astro';
+import { Picture } from 'astro:assets';
+import drawings, { homeDrawing, libraries, libraryUrl, inLanguage } from '../../data/angkor-library.js';
+import { langPaths, t, href } from '../../i18n/index.js';
+
+export const getStaticPaths = langPaths;
+
+const { lang } = Astro.params;
+const tr = t(lang);
+const l = tr.angkorLibrary;
+const translated = inLanguage(lang);
+const items = libraries.map((x) => ({ ...x, ...l.libraries[x.id], href: libraryUrl(x.url, lang) }));
+---
+<Page lang={lang} page="angkor-library" title={tr.meta.angkorLibrary.title} description={tr.meta.angkorLibrary.description}>
+  <section class="page-hero night library-hero">
+    <div class="container split split--center">
+      <div>
+        <p class="eyebrow">{l.eyebrow}</p>
+        <h1>{l.title}</h1>
+        <p class="lead">{l.lead}</p>
+        <p class="status"><span class="sr-only">{tr.work.status} : </span>{l.status}</p>
+        <div class="actions">
+          <a class="btn btn--primary" href={items[0].href} target="_blank" rel="noopener" hreflang={translated ? undefined : 'en'}>
+            {l.open} ↗<span class="sr-only"> {tr.a11y.newWindow}</span>
+          </a>
+        </div>
+        {!translated && <p class="library-note">{l.englishOnly}</p>}
+      </div>
+      <figure class="library-sheet">
+        <Picture src={homeDrawing.src} alt={l.gallery.captions[homeDrawing.caption]} formats={['avif', 'webp']}
+                 widths={[480, 720, 960]} sizes="(min-width: 1120px) 536px, (min-width: 860px) 45vw, 100vw"
+                 quality={78} loading="eager" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="angkor-stats" aria-label={l.statsLabel}>
+    <ul class="container angkor-stats__list">
+      {l.stats.map((s) => <li><b>{s.value}</b><span>{s.label}</span></li>)}
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="libraries-title">
+    <div class="container">
+      <h2 id="libraries-title">{l.librariesTitle}</h2>
+      <p class="section__intro">{l.librariesIntro}</p>
+      <ul class="cards cards--3 library-cards">
+        {items.map((x) => (
+          <li class="card">
+            <p class="eyebrow">{x.kind}</p>
+            <h3>{x.title}</h3>
+            <p>{x.text}</p>
+            <a class="btn btn--ghost library-cards__cta" href={x.href} target="_blank" rel="noopener" hreflang={translated ? undefined : 'en'}>
+              {l.openShort}<span class="sr-only"> : {x.title}</span> ↗<span class="sr-only"> {tr.a11y.newWindow}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      {!translated && <p class="library-note library-note--light">{l.englishOnly}</p>}
+    </div>
+  </section>
+
+  <ScreenGallery screens={drawings} texts={l.gallery} alt />
+
+  <section class="section" aria-labelledby="sources-title">
+    <div class="container split split--center">
+      <div>
+        <h2 id="sources-title">{l.sources.title}</h2>
+        <p class="lead-sm">{l.sources.text}</p>
+        <a class="btn btn--ghost" href={href(lang, 'angkor')}>{l.sources.cta} →</a>
+      </div>
+      <ul class="checklist single-panel">{l.sources.items.map((i) => <li>{i}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="section section--alt" aria-labelledby="licence-title">
+    <div class="container">
+      <h2 id="licence-title">{l.licence.title}</h2>
+      <p class="section__intro">{l.licence.text}</p>
+      <p class="credits">{l.credits}</p>
+    </div>
+  </section>
+</Page>

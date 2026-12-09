@@ -189,22 +189,24 @@ mark.todo { background: var(--todo-bg); color: var(--todo-text); padding: 0 .3em
   :root:not([data-theme="light"]) .theme-toggle .icon-moon { display: none; }
 }
 .mobile-nav nav { position: absolute; left: 0; right: 0; top: 100%; background: var(--night-bg); border-bottom: 1px solid var(--night-line); padding: .5rem 1rem 1rem; }
-/* Huit liens (avec « Derniers commits ») : le menu complet s'affiche à partir de 1100 px ;
-   en dessous, c'est le menu du téléphone. Le français, le plus long, sert de mesure : il lui
-   reste environ 20 px (30 px en russe). */
-@media (min-width: 1100px) {
+/* Neuf liens (avec « Derniers commits » et « Bibliothèque ») : le menu complet s'affiche à partir de 1200 px,
+   avec des liens resserrés et le code court de la langue (FR) ; en dessous, c'est le menu du téléphone.
+   Le français, le plus long, sert de mesure : il lui reste environ 30 px (45 px en russe). */
+@media (min-width: 1200px) {
   .main-nav { display: block; }
+  .main-nav ul { gap: 0; }
   .site-header__tools { margin-left: .5rem; }
   .mobile-nav { display: none; }
-  .main-nav a { padding-inline: .4rem; }
+  .main-nav a { padding-inline: .3rem; font-size: 1rem; }
+  .site-header .lang-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .site-header .lang-short { display: inline; }
 }
-/* Avec le lien « Espace client », le menu complet demande plus de place. */
-@media (min-width: 1100px) and (max-width: 1199.98px) {
+/* Avec le lien « Espace client », le menu complet ne tient plus en français ni en russe :
+   menu du téléphone à toutes les largeurs (à revoir quand portalUrl sera activé). */
+@media (min-width: 1200px) {
   .has-portal .main-nav { display: none; }
   .has-portal .site-header__tools { margin-left: auto; }
   .has-portal .mobile-nav { display: block; }
-  /* Texte un peu plus petit pour tenir à 1100 px. */
-  .main-nav a { font-size: .95rem; }
 }
 
 /* ─── Accueil ──────────────────────────────────────────────── */
@@ -650,6 +652,25 @@ h2.group-title { margin-top: 0; }
 .odoo-band .lead-sm { color: var(--night-muted); }
 .odoo-band .checklist { margin: 1.2rem 0 1.6rem; color: var(--night-text); --accent: var(--moon); --surface: var(--night-bg); }
 .odoo-band .invoice-mock { background: transparent; border: 0; padding: 0; }
+
+/* Bibliothèque d'Angkor : dessin de l'EFEO posé comme une feuille (fiche et bandeau de l'accueil) */
+.library-sheet { display: block; margin: 0; padding: clamp(.5rem, 1.5vw, .9rem); background: #efe9dc; border-radius: 6px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .35); transform: rotate(-1deg); }
+.library-sheet img { display: block; width: 100%; height: auto; border-radius: 2px; }
+@media (prefers-reduced-motion: no-preference) {
+  a.library-sheet { transition: transform .25s ease; }
+  a.library-sheet:hover { transform: rotate(0deg) scale(1.01); }
+}
+.library-hero .actions { margin-top: 1.4rem; }
+.library-note { margin-top: .8rem; font-size: .9rem; color: var(--night-muted); }
+.library-note--light { margin-top: 1.2rem; color: var(--muted); }
+.library-cards .card { display: flex; flex-direction: column; }
+.library-cards__cta { margin-top: auto; align-self: flex-start; }
+.library-cards .card p:last-of-type { margin-bottom: 1.2rem; }
+.library-band { position: relative; overflow: hidden; background: radial-gradient(circle at 80% 40%, #2a2a3d 0, var(--night-bg) 62%); }
+.library-band .lead-sm { color: var(--night-muted); }
+.library-band__stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem 1.2rem; margin: 1.2rem 0 1.6rem; color: var(--night-muted); font-size: .95rem; }
+.library-band__stats b { display: block; font-size: 1.35rem; color: var(--moon); line-height: 1.2; }
 
 /* Cartes numérotées (numbered) et échelle de priorité P1 → P4 (scale) */
 .section-cards--numbered .section-card { position: relative; }
