@@ -16,10 +16,10 @@ const tr = t(lang);
 const a = tr.angkor;
 const shot = (c) => screens.find((s) => s.caption === c);
 
-// groups : 0 données réelles, 1 toute la région, 2 temples, 3 véhicules, 4 météo et nuit, 5 éditeur.
+// groups : 0 données réelles, 1 toute la région, 2 temples, 3 véhicules, 4 à pied, 5 météo et nuit, 6 éditeur.
 const [data, region, temples, ...rest] = a.groups;
 const cards = [region, ...rest];
-const cardIcons = ['globe', 'car', 'cloud', 'wrench'];
+const cardIcons = ['globe', 'car', 'walker', 'cloud', 'wrench'];
 // « Angkor Wat et huit temples-montagnes : Bakong, … » → phrase d'en-tête + noms des temples.
 const first = temples.items[0];
 const at = first.search(/[:：៖]/);
@@ -121,7 +121,7 @@ const causeway = shot('causeway');
   <section class="section section--alt" aria-labelledby="features-title">
     <div class="container">
       <h2 id="features-title">{a.featuresTitle}</h2>
-      <ul class="cards cards--4 rally-features">
+      <ul class="cards cards--3 rally-features">
         {cards.map((g, i) => (
           <li class="card">
             <span class="rally-features__icon"><HmsIcon name={cardIcons[i]} size={26} /></span>

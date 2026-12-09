@@ -2057,7 +2057,7 @@
   "angkor": {
     "eyebrow": "En cours · Monde en 3D",
     "title": "Angkor World Engine",
-    "lead": "La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, à partir de données géographiques ouvertes. Un mètre à l'écran est un vrai mètre : un trajet dure autant qu'en vrai. On la survole ou on y conduit.",
+    "lead": "La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, à partir de données géographiques ouvertes. Un mètre à l'écran est un vrai mètre : un trajet dure autant qu'en vrai. On la survole ou on y conduit ; on pourra aussi s'y promener à pied.",
     "status": "Prototype en cours de développement",
     "stats": [
       {
@@ -2132,6 +2132,15 @@
           "Chacun a sa propre physique, réglée sur les chiffres d'un vrai modèle",
           "Clavier, manette, écran tactile ou inclinaison du téléphone",
           "Vue de poursuite, rapprochée, du conducteur ou cinéma"
+        ]
+      },
+      {
+        "title": "Un personnage à pied",
+        "items": [
+          "Il marche, court, saute, enjambe un muret, grimpe sur une terrasse et nage",
+          "Il monte dans un véhicule et en redescend",
+          "Il ramasse un petit objet, le pose ou le lance ; se servir d'objets viendra ensuite",
+          "Mis au point à part, il sera ensuite ajouté à la région d'Angkor"
         ]
       },
       {
@@ -2671,7 +2680,7 @@
         "title": "Angkor World Engine",
         "kind": "Monde en 3D",
         "status": "Prototype",
-        "text": "La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, environ 37 × 45 km, à partir de cartes ouvertes. On peut la survoler ou y conduire.",
+        "text": "La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, environ 37 × 45 km, à partir de cartes ouvertes. On peut la survoler ou y conduire ; on pourra aussi s'y promener à pied.",
         "shows": "Montre : traitement de cartes, 3D, performance sur téléphone.",
         "link": "Découvrir Angkor World Engine"
       },

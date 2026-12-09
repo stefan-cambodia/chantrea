@@ -8,7 +8,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Khmer (km) : relecture obligatoire
 
-0 / 1527 textes relus.
+0 / 1532 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -1066,7 +1066,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `rally.shows.cta` | មើលស្នាដៃទាំងអស់ | Voir toutes les réalisations |
 | ⏳ à relire | `angkor.eyebrow` | កំពុងធ្វើ · ពិភព 3D | En cours · Monde en 3D |
 | ⏳ à relire | `angkor.title` | Angkor World Engine | Angkor World Engine |
-| ⏳ à relire | `angkor.lead` | តំបន់អង្គរ និងសៀមរាប ដែលបានបង្កើតឡើងវិញជា 3D តាមទំហំពិត ពីទិន្នន័យភូមិសាស្ត្របើកចំហ។ មួយម៉ែត្រលើអេក្រង់ គឺមួយម៉ែត្រពិត៖ ការធ្វើដំណើរចំណាយពេលដូចពេលពិត។ អាចហោះពីលើ ឬបើកបរនៅក្នុងនោះ។ | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, à partir de données géographiques ouvertes. Un mètre à l'écran est un vrai mètre : un trajet dure autant qu'en vrai. On la survole ou on y conduit. |
+| ⏳ à relire | `angkor.lead` | តំបន់អង្គរ និងសៀមរាប ដែលបានបង្កើតឡើងវិញជា 3D តាមទំហំពិត ពីទិន្នន័យភូមិសាស្ត្របើកចំហ។ មួយម៉ែត្រលើអេក្រង់ គឺមួយម៉ែត្រពិត៖ ការធ្វើដំណើរចំណាយពេលដូចពេលពិត។ អាចហោះពីលើ ឬបើកបរនៅក្នុងនោះ ហើយនៅពេលក្រោយ អាចដើរលេងដោយថ្មើរជើងផងដែរ។ | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, à partir de données géographiques ouvertes. Un mètre à l'écran est un vrai mètre : un trajet dure autant qu'en vrai. On la survole ou on y conduit ; on pourra aussi s'y promener à pied. |
 | ⏳ à relire | `angkor.status` | គំរូសាកល្បង (prototype) កំពុងអភិវឌ្ឍ | Prototype en cours de développement |
 | ⏳ à relire | `angkor.stats.0.value` | 1:1 | 1:1 |
 | ⏳ à relire | `angkor.stats.0.label` | ខ្នាតពិត | échelle réelle |
@@ -1110,14 +1110,19 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.groups.3.items.1` | នីមួយៗមានរូបវិទ្យាផ្ទាល់ខ្លួន កំណត់តាមតួលេខនៃម៉ូដែលពិត | Chacun a sa propre physique, réglée sur les chiffres d'un vrai modèle |
 | ⏳ à relire | `angkor.groups.3.items.2` | ក្ដារចុច ដៃបញ្ជា អេក្រង់ប៉ះ ឬការផ្អៀងទូរស័ព្ទ | Clavier, manette, écran tactile ou inclinaison du téléphone |
 | ⏳ à relire | `angkor.groups.3.items.3` | មើលពីក្រោយ មើលជិត មើលពីកន្លែងអ្នកបើកបរ ឬមើលបែបភាពយន្ត | Vue de poursuite, rapprochée, du conducteur ou cinéma |
-| ⏳ à relire | `angkor.groups.4.title` | អាកាសធាតុ និងពេលយប់ | Météo et nuit |
-| ⏳ à relire | `angkor.groups.4.items.0` | មេឃស្រឡះ មេឃស្រទំ ឬភ្លៀង ហើយផ្លូវសើមរអិលជាងមុន | Ciel clair, couvert ou pluie, avec une route mouillée qui accroche moins |
-| ⏳ à relire | `angkor.groups.4.items.1` | ពពក និងស្រមោលរបស់វា | Des nuages et leurs ombres |
-| ⏳ à relire | `angkor.groups.4.items.2` | ពេលយប់៖ ភ្លើងមុខ ភ្លើងក្រោយ និងភ្លើងបំភ្លឺផ្លូវ | La nuit : phares, feux arrière et éclairage public |
-| ⏳ à relire | `angkor.groups.5.title` | កម្មវិធីកែសម្រួល | Un éditeur |
-| ⏳ à relire | `angkor.groups.5.items.0` | ដើម្បីពិនិត្យផ្លូវ អគារ និងទីតាំងនីមួយៗ | Pour inspecter chaque route, bâtiment et site |
-| ⏳ à relire | `angkor.groups.5.items.1` | ដើម្បីកែតម្រូវទិន្នន័យ៖ ទទឹង ឬផ្ទៃផ្លូវ កម្ពស់អគារ ទីតាំងនៃកន្លែងមួយ | Pour corriger les données : largeur ou revêtement d'une route, hauteur d'un bâtiment, position d'un site |
-| ⏳ à relire | `angkor.groups.5.items.2` | ការកែតម្រូវ ត្រូវបានបញ្ចូលទៅក្នុងពិភពក្នុងរយៈពេលប៉ុន្មានវិនាទី | Les corrections sont intégrées au monde en quelques secondes |
+| ⏳ à relire | `angkor.groups.4.title` | តួអង្គដើរថ្មើរជើង | Un personnage à pied |
+| ⏳ à relire | `angkor.groups.4.items.0` | ដើរ រត់ លោត ឡើងរំលងជញ្ជាំងទាប ឡើងលើទីលានខ្ពស់ និងហែលទឹក | Il marche, court, saute, enjambe un muret, grimpe sur une terrasse et nage |
+| ⏳ à relire | `angkor.groups.4.items.1` | ឡើងជិះយានយន្ត ហើយចុះពីយានយន្តវិញ | Il monte dans un véhicule et en redescend |
+| ⏳ à relire | `angkor.groups.4.items.2` | រើសវត្ថុតូចមួយ ដាក់វាចុះ ឬបោះវា ការប្រើប្រាស់វត្ថុនឹងមាននៅពេលក្រោយ | Il ramasse un petit objet, le pose ou le lance ; se servir d'objets viendra ensuite |
+| ⏳ à relire | `angkor.groups.4.items.3` | បច្ចុប្បន្នកំពុងអភិវឌ្ឍដោយឡែក ហើយនឹងត្រូវបន្ថែមទៅក្នុងតំបន់អង្គរនៅពេលក្រោយ | Mis au point à part, il sera ensuite ajouté à la région d'Angkor |
+| ⏳ à relire | `angkor.groups.5.title` | អាកាសធាតុ និងពេលយប់ | Météo et nuit |
+| ⏳ à relire | `angkor.groups.5.items.0` | មេឃស្រឡះ មេឃស្រទំ ឬភ្លៀង ហើយផ្លូវសើមរអិលជាងមុន | Ciel clair, couvert ou pluie, avec une route mouillée qui accroche moins |
+| ⏳ à relire | `angkor.groups.5.items.1` | ពពក និងស្រមោលរបស់វា | Des nuages et leurs ombres |
+| ⏳ à relire | `angkor.groups.5.items.2` | ពេលយប់៖ ភ្លើងមុខ ភ្លើងក្រោយ និងភ្លើងបំភ្លឺផ្លូវ | La nuit : phares, feux arrière et éclairage public |
+| ⏳ à relire | `angkor.groups.6.title` | កម្មវិធីកែសម្រួល | Un éditeur |
+| ⏳ à relire | `angkor.groups.6.items.0` | ដើម្បីពិនិត្យផ្លូវ អគារ និងទីតាំងនីមួយៗ | Pour inspecter chaque route, bâtiment et site |
+| ⏳ à relire | `angkor.groups.6.items.1` | ដើម្បីកែតម្រូវទិន្នន័យ៖ ទទឹង ឬផ្ទៃផ្លូវ កម្ពស់អគារ ទីតាំងនៃកន្លែងមួយ | Pour corriger les données : largeur ou revêtement d'une route, hauteur d'un bâtiment, position d'un site |
+| ⏳ à relire | `angkor.groups.6.items.2` | ការកែតម្រូវ ត្រូវបានបញ្ចូលទៅក្នុងពិភពក្នុងរយៈពេលប៉ុន្មានវិនាទី | Les corrections sont intégrées au monde en quelques secondes |
 | ⏳ à relire | `angkor.shows.title` | អ្វីដែលគម្រោងនេះបង្ហាញ | Ce que ce projet montre |
 | ⏳ à relire | `angkor.shows.text` | គំរូសាកល្បងនេះជាភស្តុតាងនៃជំនាញ។ ជំនាញដដែលនេះ ប្រើសម្រាប់ផែនទីអន្តរកម្ម ដំណើរទស្សនកិច្ចនិម្មិត ឬកម្មវិធីដែលធ្វើតាមតម្រូវការផងដែរ។ | Ce prototype est une preuve de compétence. Les mêmes savoir-faire servent pour une carte interactive, une visite virtuelle ou une application sur mesure. |
 | ⏳ à relire | `angkor.shows.items.0` | ទិន្នន័យភូមិសាស្ត្របើកចំហ ប្រែក្លាយជាពិភព 3D | Des données géographiques ouvertes transformées en monde en 3D |
@@ -1426,7 +1431,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `work.items.angkor.title` | Angkor World Engine | Angkor World Engine |
 | ⏳ à relire | `work.items.angkor.kind` | ពិភព 3D | Monde en 3D |
 | ⏳ à relire | `work.items.angkor.status` | គំរូសាកល្បង (prototype) | Prototype |
-| ⏳ à relire | `work.items.angkor.text` | តំបន់អង្គរ និងសៀមរាប ដែលបានបង្កើតឡើងវិញជា 3D តាមទំហំពិត ប្រហែល 37 × 45 គីឡូម៉ែត្រ ពីផែនទីបើកចំហ។ អាចហោះពីលើ ឬបើកបរនៅក្នុងនោះបាន។ | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, environ 37 × 45 km, à partir de cartes ouvertes. On peut la survoler ou y conduire. |
+| ⏳ à relire | `work.items.angkor.text` | តំបន់អង្គរ និងសៀមរាប ដែលបានបង្កើតឡើងវិញជា 3D តាមទំហំពិត ប្រហែល 37 × 45 គីឡូម៉ែត្រ ពីផែនទីបើកចំហ។ អាចហោះពីលើ ឬបើកបរនៅក្នុងនោះបាន ហើយនៅពេលក្រោយ អាចដើរលេងដោយថ្មើរជើងផងដែរ។ | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, environ 37 × 45 km, à partir de cartes ouvertes. On peut la survoler ou y conduire ; on pourra aussi s'y promener à pied. |
 | ⏳ à relire | `work.items.angkor.shows` | បង្ហាញ៖ ការដំណើរការទិន្នន័យផែនទី 3D និងប្រសិទ្ធភាពលើទូរស័ព្ទ។ | Montre : traitement de cartes, 3D, performance sur téléphone. |
 | ⏳ à relire | `work.items.angkor.link` | ស្វែងយល់ពី Angkor World Engine | Découvrir Angkor World Engine |
 | ⏳ à relire | `work.items.synth.title` | Synth Rack | Synth Rack |
@@ -1542,7 +1547,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Russe (ru) : relecture conseillée
 
-0 / 1527 textes relus.
+0 / 1532 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -2600,7 +2605,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `rally.shows.cta` | Все проекты | Voir toutes les réalisations |
 | ⏳ à relire | `angkor.eyebrow` | В работе · 3D-мир | En cours · Monde en 3D |
 | ⏳ à relire | `angkor.title` | Angkor World Engine | Angkor World Engine |
-| ⏳ à relire | `angkor.lead` | Район Ангкора и Сиемреапа, воссозданный в 3D в реальном масштабе по открытым географическим данным. Метр на экране — это настоящий метр: поездка длится столько же, сколько в жизни. Над ним можно летать или ездить по нему. | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, à partir de données géographiques ouvertes. Un mètre à l'écran est un vrai mètre : un trajet dure autant qu'en vrai. On la survole ou on y conduit. |
+| ⏳ à relire | `angkor.lead` | Район Ангкора и Сиемреапа, воссозданный в 3D в реальном масштабе по открытым географическим данным. Метр на экране — это настоящий метр: поездка длится столько же, сколько в жизни. Над ним можно летать или ездить по нему; можно будет и гулять пешком. | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, à partir de données géographiques ouvertes. Un mètre à l'écran est un vrai mètre : un trajet dure autant qu'en vrai. On la survole ou on y conduit ; on pourra aussi s'y promener à pied. |
 | ⏳ à relire | `angkor.status` | Прототип в разработке | Prototype en cours de développement |
 | ⏳ à relire | `angkor.stats.0.value` | 1:1 | 1:1 |
 | ⏳ à relire | `angkor.stats.0.label` | реальный масштаб | échelle réelle |
@@ -2644,14 +2649,19 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.groups.3.items.1` | У каждого своя физика, настроенная по данным реальной модели | Chacun a sa propre physique, réglée sur les chiffres d'un vrai modèle |
 | ⏳ à relire | `angkor.groups.3.items.2` | Клавиатура, геймпад, сенсорный экран или наклон телефона | Clavier, manette, écran tactile ou inclinaison du téléphone |
 | ⏳ à relire | `angkor.groups.3.items.3` | Вид сзади, вблизи, с места водителя или кинематографический | Vue de poursuite, rapprochée, du conducteur ou cinéma |
-| ⏳ à relire | `angkor.groups.4.title` | Погода и ночь | Météo et nuit |
-| ⏳ à relire | `angkor.groups.4.items.0` | Ясно, облачно или дождь, а мокрая дорога держит хуже | Ciel clair, couvert ou pluie, avec une route mouillée qui accroche moins |
-| ⏳ à relire | `angkor.groups.4.items.1` | Облака и их тени | Des nuages et leurs ombres |
-| ⏳ à relire | `angkor.groups.4.items.2` | Ночью: фары, задние огни и уличное освещение | La nuit : phares, feux arrière et éclairage public |
-| ⏳ à relire | `angkor.groups.5.title` | Редактор | Un éditeur |
-| ⏳ à relire | `angkor.groups.5.items.0` | Чтобы осмотреть каждую дорогу, здание и объект | Pour inspecter chaque route, bâtiment et site |
-| ⏳ à relire | `angkor.groups.5.items.1` | Чтобы исправить данные: ширину или покрытие дороги, высоту здания, положение объекта | Pour corriger les données : largeur ou revêtement d'une route, hauteur d'un bâtiment, position d'un site |
-| ⏳ à relire | `angkor.groups.5.items.2` | Исправления встраиваются в мир за несколько секунд | Les corrections sont intégrées au monde en quelques secondes |
+| ⏳ à relire | `angkor.groups.4.title` | Пешеход | Un personnage à pied |
+| ⏳ à relire | `angkor.groups.4.items.0` | Ходит, бегает, прыгает, перелезает через невысокие стены, забирается на террасы и плавает | Il marche, court, saute, enjambe un muret, grimpe sur une terrasse et nage |
+| ⏳ à relire | `angkor.groups.4.items.1` | Садится в транспорт и выходит из него | Il monte dans un véhicule et en redescend |
+| ⏳ à relire | `angkor.groups.4.items.2` | Поднимает небольшой предмет, ставит или бросает его; использование предметов появится позже | Il ramasse un petit objet, le pose ou le lance ; se servir d'objets viendra ensuite |
+| ⏳ à relire | `angkor.groups.4.items.3` | Пока разрабатывается отдельно, затем будет добавлен в район Ангкора | Mis au point à part, il sera ensuite ajouté à la région d'Angkor |
+| ⏳ à relire | `angkor.groups.5.title` | Погода и ночь | Météo et nuit |
+| ⏳ à relire | `angkor.groups.5.items.0` | Ясно, облачно или дождь, а мокрая дорога держит хуже | Ciel clair, couvert ou pluie, avec une route mouillée qui accroche moins |
+| ⏳ à relire | `angkor.groups.5.items.1` | Облака и их тени | Des nuages et leurs ombres |
+| ⏳ à relire | `angkor.groups.5.items.2` | Ночью: фары, задние огни и уличное освещение | La nuit : phares, feux arrière et éclairage public |
+| ⏳ à relire | `angkor.groups.6.title` | Редактор | Un éditeur |
+| ⏳ à relire | `angkor.groups.6.items.0` | Чтобы осмотреть каждую дорогу, здание и объект | Pour inspecter chaque route, bâtiment et site |
+| ⏳ à relire | `angkor.groups.6.items.1` | Чтобы исправить данные: ширину или покрытие дороги, высоту здания, положение объекта | Pour corriger les données : largeur ou revêtement d'une route, hauteur d'un bâtiment, position d'un site |
+| ⏳ à relire | `angkor.groups.6.items.2` | Исправления встраиваются в мир за несколько секунд | Les corrections sont intégrées au monde en quelques secondes |
 | ⏳ à relire | `angkor.shows.title` | Что показывает этот проект | Ce que ce projet montre |
 | ⏳ à relire | `angkor.shows.text` | Этот прототип подтверждает навыки. Те же умения идут в интерактивную карту, виртуальный тур или приложение на заказ. | Ce prototype est une preuve de compétence. Les mêmes savoir-faire servent pour une carte interactive, une visite virtuelle ou une application sur mesure. |
 | ⏳ à relire | `angkor.shows.items.0` | Открытые географические данные, превращённые в 3D-мир | Des données géographiques ouvertes transformées en monde en 3D |
@@ -2960,7 +2970,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `work.items.angkor.title` | Angkor World Engine | Angkor World Engine |
 | ⏳ à relire | `work.items.angkor.kind` | 3D-мир | Monde en 3D |
 | ⏳ à relire | `work.items.angkor.status` | Прототип | Prototype |
-| ⏳ à relire | `work.items.angkor.text` | Район Ангкора и Сиемреапа, воссозданный в 3D в реальном масштабе, примерно 37 × 45 км, по открытым картам. Над ним можно летать или ездить по нему. | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, environ 37 × 45 km, à partir de cartes ouvertes. On peut la survoler ou y conduire. |
+| ⏳ à relire | `work.items.angkor.text` | Район Ангкора и Сиемреапа, воссозданный в 3D в реальном масштабе, примерно 37 × 45 км, по открытым картам. Над ним можно летать или ездить по нему; можно будет и гулять пешком. | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, environ 37 × 45 km, à partir de cartes ouvertes. On peut la survoler ou y conduire ; on pourra aussi s'y promener à pied. |
 | ⏳ à relire | `work.items.angkor.shows` | Показывает: обработка карт, 3D, производительность на телефоне. | Montre : traitement de cartes, 3D, performance sur téléphone. |
 | ⏳ à relire | `work.items.angkor.link` | Подробнее об Angkor World Engine | Découvrir Angkor World Engine |
 | ⏳ à relire | `work.items.synth.title` | Synth Rack | Synth Rack |
@@ -3076,7 +3086,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Chinois simplifié (zh) : relecture conseillée
 
-0 / 1526 textes relus.
+0 / 1531 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -4133,7 +4143,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `rally.shows.cta` | 查看全部项目 | Voir toutes les réalisations |
 | ⏳ à relire | `angkor.eyebrow` | 进行中 · 3D 世界 | En cours · Monde en 3D |
 | ⏳ à relire | `angkor.title` | Angkor World Engine | Angkor World Engine |
-| ⏳ à relire | `angkor.lead` | 基于开放地理数据，按真实比例用 3D 重建的吴哥和暹粒地区。屏幕上的一米就是真实的一米：路程花的时间和现实中一样。可以在上空飞行，也可以开车行驶。 | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, à partir de données géographiques ouvertes. Un mètre à l'écran est un vrai mètre : un trajet dure autant qu'en vrai. On la survole ou on y conduit. |
+| ⏳ à relire | `angkor.lead` | 基于开放地理数据，按真实比例用 3D 重建的吴哥和暹粒地区。屏幕上的一米就是真实的一米：路程花的时间和现实中一样。可以在上空飞行，也可以开车行驶；之后还可以步行游览。 | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, à partir de données géographiques ouvertes. Un mètre à l'écran est un vrai mètre : un trajet dure autant qu'en vrai. On la survole ou on y conduit ; on pourra aussi s'y promener à pied. |
 | ⏳ à relire | `angkor.status` | 原型，开发中 | Prototype en cours de développement |
 | ⏳ à relire | `angkor.stats.0.value` | 1:1 | 1:1 |
 | ⏳ à relire | `angkor.stats.0.label` | 真实比例 | échelle réelle |
@@ -4177,14 +4187,19 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.groups.3.items.1` | 每种车都有自己的物理模型，按真实车型的数据设定 | Chacun a sa propre physique, réglée sur les chiffres d'un vrai modèle |
 | ⏳ à relire | `angkor.groups.3.items.2` | 键盘、手柄、触屏或倾斜手机操控 | Clavier, manette, écran tactile ou inclinaison du téléphone |
 | ⏳ à relire | `angkor.groups.3.items.3` | 追尾视角、近景视角、驾驶员视角或电影视角 | Vue de poursuite, rapprochée, du conducteur ou cinéma |
-| ⏳ à relire | `angkor.groups.4.title` | 天气和夜晚 | Météo et nuit |
-| ⏳ à relire | `angkor.groups.4.items.0` | 晴天、阴天或下雨，湿滑路面抓地力更低 | Ciel clair, couvert ou pluie, avec une route mouillée qui accroche moins |
-| ⏳ à relire | `angkor.groups.4.items.1` | 云层和云影 | Des nuages et leurs ombres |
-| ⏳ à relire | `angkor.groups.4.items.2` | 夜晚：车头灯、尾灯和路灯 | La nuit : phares, feux arrière et éclairage public |
-| ⏳ à relire | `angkor.groups.5.title` | 编辑器 | Un éditeur |
-| ⏳ à relire | `angkor.groups.5.items.0` | 检查每条道路、每栋建筑和每个地点 | Pour inspecter chaque route, bâtiment et site |
-| ⏳ à relire | `angkor.groups.5.items.1` | 修正数据：道路宽度或路面、建筑高度、地点位置 | Pour corriger les données : largeur ou revêtement d'une route, hauteur d'un bâtiment, position d'un site |
-| ⏳ à relire | `angkor.groups.5.items.2` | 修正几秒钟内就会融入世界 | Les corrections sont intégrées au monde en quelques secondes |
+| ⏳ à relire | `angkor.groups.4.title` | 步行角色 | Un personnage à pied |
+| ⏳ à relire | `angkor.groups.4.items.0` | 能走、跑、跳，翻越矮墙，攀上平台，还能游泳 | Il marche, court, saute, enjambe un muret, grimpe sur une terrasse et nage |
+| ⏳ à relire | `angkor.groups.4.items.1` | 能上车，也能下车 | Il monte dans un véhicule et en redescend |
+| ⏳ à relire | `angkor.groups.4.items.2` | 能捡起小物件，放下或扔出；使用物品的功能随后推出 | Il ramasse un petit objet, le pose ou le lance ; se servir d'objets viendra ensuite |
+| ⏳ à relire | `angkor.groups.4.items.3` | 目前单独开发，之后将加入吴哥地区 | Mis au point à part, il sera ensuite ajouté à la région d'Angkor |
+| ⏳ à relire | `angkor.groups.5.title` | 天气和夜晚 | Météo et nuit |
+| ⏳ à relire | `angkor.groups.5.items.0` | 晴天、阴天或下雨，湿滑路面抓地力更低 | Ciel clair, couvert ou pluie, avec une route mouillée qui accroche moins |
+| ⏳ à relire | `angkor.groups.5.items.1` | 云层和云影 | Des nuages et leurs ombres |
+| ⏳ à relire | `angkor.groups.5.items.2` | 夜晚：车头灯、尾灯和路灯 | La nuit : phares, feux arrière et éclairage public |
+| ⏳ à relire | `angkor.groups.6.title` | 编辑器 | Un éditeur |
+| ⏳ à relire | `angkor.groups.6.items.0` | 检查每条道路、每栋建筑和每个地点 | Pour inspecter chaque route, bâtiment et site |
+| ⏳ à relire | `angkor.groups.6.items.1` | 修正数据：道路宽度或路面、建筑高度、地点位置 | Pour corriger les données : largeur ou revêtement d'une route, hauteur d'un bâtiment, position d'un site |
+| ⏳ à relire | `angkor.groups.6.items.2` | 修正几秒钟内就会融入世界 | Les corrections sont intégrées au monde en quelques secondes |
 | ⏳ à relire | `angkor.shows.title` | 这个项目展示了什么 | Ce que ce projet montre |
 | ⏳ à relire | `angkor.shows.text` | 这个原型是一项能力证明。同样的技术也用于交互地图、虚拟导览或定制应用。 | Ce prototype est une preuve de compétence. Les mêmes savoir-faire servent pour une carte interactive, une visite virtuelle ou une application sur mesure. |
 | ⏳ à relire | `angkor.shows.items.0` | 把开放地理数据变成 3D 世界 | Des données géographiques ouvertes transformées en monde en 3D |
@@ -4493,7 +4508,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `work.items.angkor.title` | Angkor World Engine | Angkor World Engine |
 | ⏳ à relire | `work.items.angkor.kind` | 3D 世界 | Monde en 3D |
 | ⏳ à relire | `work.items.angkor.status` | 原型 | Prototype |
-| ⏳ à relire | `work.items.angkor.text` | 按真实比例用 3D 重建吴哥和暹粒地区，约 37 × 45 公里，基于开放地图数据。可以在上空飞行，也可以开车行驶。 | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, environ 37 × 45 km, à partir de cartes ouvertes. On peut la survoler ou y conduire. |
+| ⏳ à relire | `work.items.angkor.text` | 按真实比例用 3D 重建吴哥和暹粒地区，约 37 × 45 公里，基于开放地图数据。可以在上空飞行，也可以开车行驶；之后还可以步行游览。 | La région d'Angkor et de Siem Reap reconstruite en 3D à l'échelle réelle, environ 37 × 45 km, à partir de cartes ouvertes. On peut la survoler ou y conduire ; on pourra aussi s'y promener à pied. |
 | ⏳ à relire | `work.items.angkor.shows` | 展示：地图数据处理、3D、手机端性能。 | Montre : traitement de cartes, 3D, performance sur téléphone. |
 | ⏳ à relire | `work.items.angkor.link` | 了解 Angkor World Engine | Découvrir Angkor World Engine |
 | ⏳ à relire | `work.items.synth.title` | Synth Rack | Synth Rack |

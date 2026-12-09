@@ -2057,7 +2057,7 @@
   "angkor": {
     "eyebrow": "In progress · 3D world",
     "title": "Angkor World Engine",
-    "lead": "The Angkor and Siem Reap region rebuilt in 3D at real scale, from open geographic data. One metre on screen is a real metre: a journey takes as long as it really would. Fly over it or drive through it.",
+    "lead": "The Angkor and Siem Reap region rebuilt in 3D at real scale, from open geographic data. One metre on screen is a real metre: a journey takes as long as it really would. Fly over it or drive through it; you will also be able to walk around it.",
     "status": "Prototype in development",
     "stats": [
       {
@@ -2132,6 +2132,15 @@
           "Each has its own physics, set from a real model's figures",
           "Keyboard, gamepad, touch screen or tilting the phone",
           "Chase, close, driver's-eye or cinematic view"
+        ]
+      },
+      {
+        "title": "A person on foot",
+        "items": [
+          "Walks, runs, jumps, vaults low walls, climbs onto terraces and swims",
+          "Gets into a vehicle and out again",
+          "Picks up a small object, puts it down or throws it; using objects comes next",
+          "Built separately for now, the character will then be added to the Angkor region"
         ]
       },
       {
@@ -2671,7 +2680,7 @@
         "title": "Angkor World Engine",
         "kind": "3D world",
         "status": "Prototype",
-        "text": "The Angkor and Siem Reap area rebuilt in 3D at real scale, about 37 × 45 km, from open map data. You can fly over it or drive through it.",
+        "text": "The Angkor and Siem Reap area rebuilt in 3D at real scale, about 37 × 45 km, from open map data. You can fly over it or drive through it, and you will also be able to walk around it.",
         "shows": "Shows: map data processing, 3D, performance on phones.",
         "link": "Discover Angkor World Engine"
       },
