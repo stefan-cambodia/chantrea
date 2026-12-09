@@ -45,7 +45,7 @@ const audienceIcons = ['hotel', 'tag', 'globe', 'cloud'];
 // Bandeau « Développement de modules Odoo » : textes de l'offre (services.items), rien de nouveau.
 const odooDev = tr.services.items.find((i) => i.id === 'odoo-development');
 const odooDomain = tr.services.items.find((i) => i.id === odooDev.parent);
-const odooKh = tr.services.items.find((i) => i.id === 'odoo-cambodia');
+const odooPage = tr.services.items.find((i) => i.id === 'odoo');
 // Bandeau « Bibliothèque d'Angkor » : textes de sa fiche (angkorLibrary) et de sa carte (work.items.angkorlib).
 const lib = tr.angkorLibrary;
 const libUrl = libraryUrl(libraries[0].url, lang);
@@ -157,7 +157,7 @@ const workGroups = [
         <ul class="checklist">{odooDev.sections[0].list.slice(0, 4).map((p) => <li>{p}</li>)}</ul>
         <div class="actions">
           <a class="btn btn--primary" href={href(lang, 'services/odoo-development')}>{tr.services.more}<span class="sr-only"> : {odooDev.title}</span> →</a>
-          <a class="btn btn--ghost" href={href(lang, 'services/odoo-cambodia')}>{odooKh.title}</a>
+          <a class="btn btn--ghost" href={href(lang, 'services/odoo')}>{odooPage.title}</a>
         </div>
       </div>
       <InvoiceMock />

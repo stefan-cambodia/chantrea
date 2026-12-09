@@ -8,10 +8,10 @@ interface Props { lang: string; page?: string }
 const { lang, page = '' } = Astro.props;
 const tr = t(lang);
 // Cambodia Rally, Angkor 3D et les fiches Android sont rangés sous « Réalisations » (la Bibliothèque d'Angkor a son lien) ;
-// la page « Odoo en khmer » est rangée sous le lien « Odoo » (développement de modules Odoo).
+// la page Odoo (avec Odoo en khmer, fusionnée le 2026-12-09) est rangée sous le lien « Odoo » (développement de modules Odoo).
 const sectionOf: Record<string, string> = {
   rally: 'work', angkor: 'work', acpc: 'work', asokoban: 'work', '3d-snake': 'work', velocity: 'work',
-  'services/odoo-cambodia': 'services/odoo-development',
+  'services/odoo': 'services/odoo-development',
 };
 // key : texte dans nav ; slug : adresse de la page.
 const links = [

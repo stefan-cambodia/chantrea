@@ -152,8 +152,8 @@
               "label": "Découvrir Odoo"
             },
             {
-              "page": "services/odoo-cambodia",
-              "label": "Odoo en khmer, pour le Cambodge"
+              "page": "services/odoo-development",
+              "label": "Développement de modules Odoo"
             }
           ]
         },
@@ -934,89 +934,24 @@
         "trademarks": "Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur."
       },
       {
-        "id": "odoo-cambodia",
-        "parent": "odoo-development",
-        "icon": "lang",
-        "title": "Odoo en khmer, pour le Cambodge",
-        "summary": "Une branche dédiée aux entreprises du Cambodge : Odoo en khmer, documents en khmer ou bilingues, dollar et riel, règles locales.",
-        "lead": "Je pars d'Odoo 19 Community, la version libre et gratuite d'Odoo, et je l'adapte au Cambodge : la langue de votre équipe, les deux monnaies, les documents que vos clients attendent.",
-        "badges": [
-          "ខ្មែរ",
-          "English",
-          "USD $",
-          "KHR ៛"
-        ],
-        "metaTitle": "Odoo en khmer pour le Cambodge, dollar et riel — Chantrea Systems",
-        "metaDescription": "Odoo pour les entreprises cambodgiennes : écrans en khmer, factures en khmer ou bilingues, dollar et riel, règles fiscales validées avec votre comptable.",
-        "sections": [
-          {
-            "icon": "lang",
-            "title": "Odoo dans la langue de votre équipe",
-            "text": "Odoo propose le khmer dans sa liste de langues, mais la traduction de l'éditeur est presque vide : dans Odoo 19, moins d'un texte sur dix est traduit en khmer dans les applications Ventes, Comptabilité, Stock et Point de vente. Je complète la traduction des écrans que votre équipe utilise vraiment, et vos modules sur mesure sont traduits eux aussi. Chaque utilisateur choisit sa langue : khmer, anglais ou une autre."
-          },
-          {
-            "icon": "receipt",
-            "title": "Des documents en khmer",
-            "list": [
-              "Devis, factures, reçus et bons de livraison en khmer, ou bilingues : le khmer et la langue de chaque client (anglais, français, russe ou chinois).",
-              "Des polices khmères qui s'affichent et s'impriment correctement, y compris dans les PDF.",
-              "Les dates et les chiffres en khmer sur les documents.",
-              "Un QR code KHQR sur les factures à payer."
-            ]
-          },
-          {
-            "figure": "invoice"
-          },
-          {
-            "icon": "coins",
-            "title": "Dollar et riel",
-            "text": "Au Cambodge, on vend souvent en dollars et on encaisse aussi en riels. Odoo gère plusieurs monnaies ; je l'adapte à votre façon de faire : prix en dollars, total en riels sur la facture, taux de change que vous choisissez. La caisse (point de vente Odoo) accepte les dollars et les riels, et rend la monnaie dans les deux."
-          },
-          {
-            "icon": "scale",
-            "title": "Les règles locales",
-            "text": "TVA, numérotation des factures, mentions obligatoires, rapports pour votre comptable : je mets en place dans Odoo les règles que votre comptable a validées. Je développe le logiciel ; c'est votre comptable qui dit ce que la loi demande."
-          },
-          {
-            "icon": "receipt",
-            "title": "Déjà réalisé : notre propre Odoo",
-            "text": "Pour Chantrea Systems, nous avons développé nos propres modules Odoo 19 Community : devis et factures en khmer et dans la langue du client (anglais, français, russe ou chinois), avec les totaux en dollars et en riels, un espace client en cinq langues, environ 700 textes traduits en khmer, et des interventions signées sur place.",
-            "link": {
-              "page": "services/odoo",
-              "label": "Voir nos modifications d'Odoo"
-            }
-          },
-          {
-            "callout": true,
-            "title": "Vers une traduction khmère certifiée",
-            "text": "Nos textes khmers ont été traduits avec l'aide de l'IA et ne sont pas encore relus. Nous cherchons à faire certifier l'ensemble de ces traductions par les autorités cambodgiennes. Elles ne sont pas certifiées aujourd'hui."
-          },
-          {
-            "icon": "info",
-            "title": "Ce qu'il faut savoir",
-            "list": [
-              "La traduction khmère est préparée avec l'IA, puis relue par une personne de votre équipe qui parle khmer, avant la mise en service.",
-              "Les liens avec les services en ligne de l'administration ou des banques s'étudient au cas par cas.",
-              "Je ne délivre aucune certification ni agrément fiscal.",
-              "On teste sur vos vrais documents avant de décider."
-            ]
-          }
-        ],
-        "trademarks": "Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur."
-      },
-      {
         "id": "odoo",
         "parent": "infrastructure",
         "icon": "receipt",
         "title": "Odoo : la gestion de votre entreprise",
         "summary": "Ventes, factures, achats, stocks, caisse, projets : Odoo 19 Community, la version libre et gratuite d'Odoo, installée et adaptée au marché cambodgien.",
         "lead": "Odoo réunit dans un seul logiciel les applications de gestion d'une entreprise. Je pars d'Odoo 19 Community, la version libre et gratuite, et je l'adapte à votre entreprise et au Cambodge : la langue khmère, le dollar et le riel, vos documents.",
-        "metaTitle": "Odoo 19 Community au Cambodge, en khmer — Chantrea Systems",
-        "metaDescription": "Odoo 19 Community, gestion d'entreprise libre et gratuite : ventes, factures, achats, stock, caisse, CRM. Adapté au Cambodge : khmer, dollar et riel.",
+        "badges": [
+          "Odoo 19 Community",
+          "ខ្មែរ",
+          "USD $",
+          "KHR ៛"
+        ],
+        "metaTitle": "Odoo 19 Community en khmer au Cambodge, dollar et riel — Chantrea Systems",
+        "metaDescription": "Odoo 19 Community, gestion d'entreprise libre et gratuite, adaptée au Cambodge : écrans et documents en khmer, dollar et riel, caisse, KHQR, espace client en cinq langues.",
         "sections": [
           {
             "title": "Ce que fait Odoo",
-            "text": "Odoo est un logiciel de gestion d'entreprise (ERP). Chaque besoin a son application, et toutes partagent les mêmes données : un devis accepté devient une commande, la commande fait sortir le stock, puis devient une facture. Vous commencez par une ou deux applications, et vous ajoutez les autres plus tard.",
+            "text": "Un logiciel de gestion (ERP) : une application par besoin, toutes sur les mêmes données. Un devis accepté devient une commande, fait sortir le stock, puis devient une facture. On commence par une ou deux applications.",
             "flow": [
               "Devis",
               "Commande",
@@ -1041,30 +976,24 @@
               "C'est la version libre d'Odoo (licence LGPL v3) : pas d'abonnement par utilisateur à payer à l'éditeur.",
               "Son code est ouvert : on l'adapte avec des modules sur mesure, installés sur votre serveur.",
               "Vos données sont dans une base que vous contrôlez.",
-              "La version 20 d'Odoo est déjà sortie, mais les modules libres de la communauté OCA, qui complètent la version gratuite, sont surtout disponibles pour la 19 : en novembre 2026, très peu ont été adaptés à la 20. Quand ils le seront, je vous dis s'il vaut la peine de changer."
+              "La version 20 d'Odoo est déjà sortie, mais les modules libres de la communauté OCA, qui complètent la version gratuite, sont surtout disponibles pour la 19 : en novembre 2026, très peu ont été adaptés à la 20. Quand ils le seront, je vous dis s'il vaut la peine de changer.",
+              "Réservés à la version payante, Odoo Enterprise : la comptabilité complète (des modules OCA en ajoutent une partie) et Odoo Studio. On peut changer de version plus tard."
             ]
           },
           {
-            "title": "Ce que la version gratuite n'a pas",
-            "text": "Certaines applications sont réservées à la version payante, Odoo Enterprise. Par exemple la comptabilité complète : Community a la facturation (factures et paiements), et des modules libres de la communauté OCA (Odoo Community Association) ajoutent des fonctions comptables, selon leur disponibilité pour la version 19. Odoo Studio, l'outil pour modifier Odoo sans programmer, est aussi réservé à Enterprise : avec Community, ces changements se font par des modules sur mesure. Si un jour vous avez besoin d'Enterprise, on peut changer de version."
-          },
-          {
-            "title": "Adapté au marché cambodgien",
-            "text": "Odoo propose le khmer dans sa liste de langues, mais la traduction de l'éditeur est presque vide : dans Odoo 19, moins d'un texte sur dix est traduit en khmer dans les applications Ventes, Comptabilité, Stock et Point de vente. Je complète la traduction des écrans que votre équipe utilise, et j'adapte les documents, le dollar et le riel, et les règles locales.",
-            "link": {
-              "page": "services/odoo-cambodia",
-              "label": "Odoo en khmer, pour le Cambodge"
-            }
+            "title": "Odoo dans la langue de votre équipe",
+            "text": "Le khmer figure parmi les langues d'Odoo, mais moins d'un texte sur dix est traduit dans les applications Ventes, Comptabilité, Stock et Point de vente d'Odoo 19. Je complète la traduction des écrans que votre équipe utilise, modules sur mesure compris. Chaque utilisateur choisit sa langue."
           },
           {
             "title": "Nos modifications d'Odoo",
-            "text": "Pour Chantrea Systems, nous avons construit notre propre Odoo 19 Community, adapté au Cambodge. Tout est fait dans des modules à part : le code d'Odoo et celui des modules OCA ne sont jamais modifiés, et des tests automatiques vérifient chaque changement.",
+            "text": "Notre propre Odoo 19 Community, déjà adapté au Cambodge, que nous réglons pour votre entreprise. Tout est dans des modules à part : le code d'Odoo et des modules OCA n'est jamais modifié, et des tests automatiques vérifient chaque changement.",
             "cards": [
               {
                 "icon": "receipt",
                 "title": "Devis et factures cambodgiens",
                 "list": [
                   "Imprimés en khmer, avec la langue du client juste en dessous : anglais, français, russe ou chinois.",
+                  "Des polices khmères qui s'affichent et s'impriment correctement, y compris dans les PDF.",
                   "Dates et chiffres en khmer.",
                   "Total en dollars et en riels.",
                   "Taux officiel USD/KHR récupéré chaque jour auprès de la Direction générale des impôts (GDT) ou de la Banque nationale du Cambodge, puis figé sur la facture à sa validation.",
@@ -1129,10 +1058,10 @@
               "Choisir avec vous les applications utiles, et celles qui peuvent attendre.",
               "Installer Odoo 19 Community et le configurer : votre société, vos produits, vos taxes, vos documents.",
               "Reprendre vos données depuis des fichiers Excel ou votre ancien logiciel.",
-              "Compléter la traduction khmère des écrans que votre équipe utilise.",
               "Développer des modules quand il manque quelque chose.",
               "Montrer à votre équipe comment s'en servir, puis l'aider au quotidien.",
-              "Entretenir : sauvegarde chaque nuit, mises à jour de sécurité, passage aux nouvelles versions."
+              "Entretenir : sauvegarde chaque nuit, mises à jour de sécurité, passage aux nouvelles versions.",
+              "On teste sur vos vrais documents avant de décider."
             ],
             "link": {
               "page": "services/odoo-development",
@@ -1144,6 +1073,9 @@
             "list": [
               "Odoo sort une nouvelle version chaque année : il faut prévoir une mise à niveau tous les deux ou trois ans, et adapter les modules sur mesure à ce moment-là.",
               "Avec la version Community, l'assistance vient de votre prestataire : l'assistance de l'éditeur fait partie de l'abonnement Enterprise.",
+              "TVA, numérotation, mentions obligatoires : je mets en place les règles validées par votre comptable. Je ne délivre aucune certification ni agrément fiscal.",
+              "Les liens avec les services en ligne de l'administration ou des banques s'étudient au cas par cas.",
+              "La traduction khmère est préparée avec l'IA, puis relue par une personne de votre équipe qui parle khmer, avant la mise en service.",
               "Odoo est développé par son éditeur, Odoo SA. Je ne suis pas partenaire officiel de l'éditeur.",
               "Vos données restent à vous. Si vous changez de prestataire, vous récupérez une copie complète et les accès.",
               "Formules et tarifs : [À COMPLÉTER PAR STEFAN]"
@@ -1165,7 +1097,7 @@
             "rapport": "Un rapport d'intervention, signé par le client sur place."
           }
         },
-        "galleryAfter": 6,
+        "galleryAfter": 4,
         "trademarks": "Odoo est une marque de son propriétaire. Sa mention n'implique aucun partenariat avec son éditeur."
       },
       {
