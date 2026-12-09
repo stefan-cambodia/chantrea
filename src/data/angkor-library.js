@@ -4,12 +4,12 @@
 //
 // L'anglais est à la racine de chaque bibliothèque, les autres langues à /fr/, /km/, /ru/, /zh/.
 // online : langues dont les adresses existent. Les autres pointent vers l'anglais, avec la mention
-// angkorLibrary.englishOnly. Quand une langue est en ligne, l'ajouter ici (ex. ['en', 'fr']).
+// angkorLibrary.englishOnly. Les cinq langues sont en ligne depuis le 9 décembre 2026.
 import westPart from '../assets/angkor-library/angkor-wat-2e-enceinte-ouest-9ec3jz9y.jpg';
 import levelling from '../assets/angkor-library/angkor-wat-nivellement-5d732c16.jpg';
 import bakong from '../assets/angkor-library/bakong-pyramide-a67a1ub9.jpg';
 
-export const online = ['en'];
+export const online = ['en', 'fr', 'km', 'ru', 'zh'];
 
 // id : clé des textes dans angkorLibrary.libraries.
 export const libraries = [
