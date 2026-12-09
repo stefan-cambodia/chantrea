@@ -8,7 +8,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Khmer (km) : relecture obligatoire
 
-0 / 1532 textes relus.
+0 / 1535 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -1079,7 +1079,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.stats.4.value` | 287 | 287 |
 | ⏳ à relire | `angkor.stats.4.label` | ទីតាំងបុរាណវិទ្យា | sites archéologiques |
 | ⏳ à relire | `angkor.gallery.title` | រូបភាពអេក្រង់ | En images |
-| ⏳ à relire | `angkor.gallery.note` | រូបភាពពីគំរូសាកល្បង។ ដើមឈើ អគារ យានយន្ត និងប្រាសាទ នៅជាម៉ូដែលបណ្ដោះអាសន្ននៅឡើយ។ | Captures du prototype. Les arbres, les bâtiments, les véhicules et les temples sont encore des modèles provisoires. |
+| ⏳ à relire | `angkor.gallery.note` | រូបភាពពីគំរូសាកល្បង។ ដើមឈើ អគារ យានយន្ត មនុស្ស និងប្រាសាទ នៅជាម៉ូដែលបណ្ដោះអាសន្ននៅឡើយ។ | Captures du prototype. Les arbres, les bâtiments, les véhicules, les personnages et les temples sont encore des modèles provisoires. |
 | ⏳ à relire | `angkor.gallery.enlarge` | ពង្រីករូបភាព | agrandir l'image |
 | ⏳ à relire | `angkor.gallery.captions.aerial` | អង្គរវត្ត គូទឹក និងផ្លូវថ្មរបស់វា មើលពីលើអាកាស។ | Angkor Wat, ses douves et ses chaussées, vus du ciel. |
 | ⏳ à relire | `angkor.gallery.captions.forest` | អង្គរវត្តក្នុងព្រៃ៖ ដើមឈើមួយ សម្រាប់ចុងឈើនីមួយៗដែលផ្កាយរណបមើលឃើញ។ | Angkor Wat dans sa forêt : un arbre pour chaque cime repérée par satellite. |
@@ -1089,6 +1089,8 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.gallery.captions.siemReap` | ផ្លូវក្នុងក្រុងសៀមរាប អគារនីមួយៗនៅទីតាំងរបស់វាលើផែនទី។ | Les rues de Siem Reap, chaque bâtiment à sa place sur la carte. |
 | ⏳ à relire | `angkor.gallery.captions.motorcycle` | ជិះម៉ូតូ នៅក្រោមដើមឈើធំៗ។ | Au guidon d'une moto, sous les grands arbres. |
 | ⏳ à relire | `angkor.gallery.captions.rain` | ពេលភ្លៀង បើកភ្លើងមុខ៖ ផ្លូវសើមរអិលជាងមុន។ | Sous la pluie, phares allumés : la route mouillée accroche moins. |
+| ⏳ à relire | `angkor.gallery.captions.onFoot` | ដើរនៅលើផ្លូវមួយក្នុងក្រុងកំពត ក្នុងចំណោមអ្នកថ្មើរជើង៖ តួអង្គនេះកំពុងត្រូវបានអភិវឌ្ឍនៅទីនោះ មុននឹងមកដល់អង្គរ។ | À pied dans une rue de Kampot, parmi les passants : le personnage y est mis au point avant d'arriver à Angkor. |
+| ⏳ à relire | `angkor.gallery.captions.swim` | ហែលទឹកក្នុងចំណោមផ្កាឈូក នៅក្នុងទន្លេកំពត។ | À la nage parmi les nénuphars, dans la rivière de Kampot. |
 | ⏳ à relire | `angkor.gallery.captions.editor` | កម្មវិធីកែសម្រួលភូមិសាស្ត្រ៖ ពិនិត្យធាតុនីមួយៗ និងកែតម្រូវទិន្នន័យ។ | L'éditeur géographique : on inspecte chaque élément et on corrige les données. |
 | ⏳ à relire | `angkor.featuresTitle` | គម្រោង | Le projet |
 | ⏳ à relire | `angkor.groups.0.title` | ទិន្នន័យពិត | Des données réelles |
@@ -1114,7 +1116,8 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.groups.4.items.0` | ដើរ រត់ លោត ឡើងរំលងជញ្ជាំងទាប ឡើងលើទីលានខ្ពស់ និងហែលទឹក | Il marche, court, saute, enjambe un muret, grimpe sur une terrasse et nage |
 | ⏳ à relire | `angkor.groups.4.items.1` | ឡើងជិះយានយន្ត ហើយចុះពីយានយន្តវិញ | Il monte dans un véhicule et en redescend |
 | ⏳ à relire | `angkor.groups.4.items.2` | រើសវត្ថុតូចមួយ ដាក់វាចុះ ឬបោះវា ការប្រើប្រាស់វត្ថុនឹងមាននៅពេលក្រោយ | Il ramasse un petit objet, le pose ou le lance ; se servir d'objets viendra ensuite |
-| ⏳ à relire | `angkor.groups.4.items.3` | បច្ចុប្បន្នកំពុងអភិវឌ្ឍដោយឡែក ហើយនឹងត្រូវបន្ថែមទៅក្នុងតំបន់អង្គរនៅពេលក្រោយ | Mis au point à part, il sera ensuite ajouté à la région d'Angkor |
+| ⏳ à relire | `angkor.groups.4.items.3` | អ្នកថ្មើរជើងដើរតាមគែមផ្លូវ ឆ្លងផ្លូវ និងចៀសចេញនៅពេលឮសំឡេងស៊ីផ្លេ | Des passants marchent au bord des routes, traversent et s'écartent au coup de klaxon |
+| ⏳ à relire | `angkor.groups.4.items.4` | បច្ចុប្បន្នកំពុងអភិវឌ្ឍដោយឡែក ហើយនឹងត្រូវបន្ថែមទៅក្នុងតំបន់អង្គរនៅពេលក្រោយ | Mis au point à part, il sera ensuite ajouté à la région d'Angkor |
 | ⏳ à relire | `angkor.groups.5.title` | អាកាសធាតុ និងពេលយប់ | Météo et nuit |
 | ⏳ à relire | `angkor.groups.5.items.0` | មេឃស្រឡះ មេឃស្រទំ ឬភ្លៀង ហើយផ្លូវសើមរអិលជាងមុន | Ciel clair, couvert ou pluie, avec une route mouillée qui accroche moins |
 | ⏳ à relire | `angkor.groups.5.items.1` | ពពក និងស្រមោលរបស់វា | Des nuages et leurs ombres |
@@ -1130,7 +1133,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.shows.items.2` | ឧបករណ៍សម្រាប់ពិនិត្យ និងកែតម្រូវទិន្នន័យ | Un outil pour vérifier et corriger des données |
 | ⏳ à relire | `angkor.shows.items.3` | ប្រភពនៃទិន្នន័យនីមួយៗត្រូវបានបញ្ជាក់ ហើយអ្វីដែលប៉ាន់ស្មានត្រូវបានសម្គាល់ | La source de chaque donnée indiquée, et ce qui est estimé signalé |
 | ⏳ à relire | `angkor.shows.cta` | មើលស្នាដៃទាំងអស់ | Voir toutes les réalisations |
-| ⏳ à relire | `angkor.credits` | ទិន្នន័យ៖ © OpenStreetMap contributors (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) | Données : © contributeurs OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) |
+| ⏳ à relire | `angkor.credits` | ទិន្នន័យ៖ © OpenStreetMap contributors (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) · រូបភាពនៅកំពត បន្ថែម៖ Open-SEA-Rice-10, Ginting et al. 2025 (CC BY 4.0) · Copernicus WorldDEM-30 © DLR/Airbus · Overture Maps Foundation (ODbL, CDLA Permissive 2.0) · Google Open Buildings (CC BY 4.0) | Données : © contributeurs OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) · Captures à Kampot, en plus : Open-SEA-Rice-10, Ginting et al. 2025 (CC BY 4.0) · Copernicus WorldDEM-30 © DLR/Airbus · Overture Maps Foundation (ODbL, CDLA Permissive 2.0) · Google Open Buildings (CC BY 4.0) |
 | ⏳ à relire | `angkor.libraryLink` | គំនូរដែលប្រាសាទទាំងនេះសាងសង់តាម មាននៅក្នុងបណ្ណាល័យអង្គរ | Les dessins sur lesquels s'appuient les temples sont dans la Bibliothèque d'Angkor |
 | ⏳ à relire | `angkorLibrary.eyebrow` | មាននៅលើអ៊ីនធឺណិត · ឯកសារបណ្ណសារ | En ligne · Documents d'archives |
 | ⏳ à relire | `angkorLibrary.title` | បណ្ណាល័យអង្គរ | Bibliothèque d'Angkor |
@@ -1547,7 +1550,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Russe (ru) : relecture conseillée
 
-0 / 1532 textes relus.
+0 / 1535 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -2618,7 +2621,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.stats.4.value` | 287 | 287 |
 | ⏳ à relire | `angkor.stats.4.label` | археологических объектов | sites archéologiques |
 | ⏳ à relire | `angkor.gallery.title` | Скриншоты | En images |
-| ⏳ à relire | `angkor.gallery.note` | Кадры из прототипа. Деревья, здания, транспорт и храмы пока временные модели. | Captures du prototype. Les arbres, les bâtiments, les véhicules et les temples sont encore des modèles provisoires. |
+| ⏳ à relire | `angkor.gallery.note` | Кадры из прототипа. Деревья, здания, транспорт, люди и храмы пока временные модели. | Captures du prototype. Les arbres, les bâtiments, les véhicules, les personnages et les temples sont encore des modèles provisoires. |
 | ⏳ à relire | `angkor.gallery.enlarge` | увеличить изображение | agrandir l'image |
 | ⏳ à relire | `angkor.gallery.captions.aerial` | Ангкор-Ват, его рвы и дамбы с высоты. | Angkor Wat, ses douves et ses chaussées, vus du ciel. |
 | ⏳ à relire | `angkor.gallery.captions.forest` | Ангкор-Ват в лесу: по дереву на каждую крону, видимую со спутника. | Angkor Wat dans sa forêt : un arbre pour chaque cime repérée par satellite. |
@@ -2628,6 +2631,8 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.gallery.captions.siemReap` | Улицы Сиемреапа, каждое здание на своём месте по карте. | Les rues de Siem Reap, chaque bâtiment à sa place sur la carte. |
 | ⏳ à relire | `angkor.gallery.captions.motorcycle` | На мотоцикле под высокими деревьями. | Au guidon d'une moto, sous les grands arbres. |
 | ⏳ à relire | `angkor.gallery.captions.rain` | Под дождём, с включёнными фарами: мокрая дорога держит хуже. | Sous la pluie, phares allumés : la route mouillée accroche moins. |
+| ⏳ à relire | `angkor.gallery.captions.onFoot` | Пешком по улице Кампота среди прохожих: персонаж отрабатывается здесь, прежде чем появиться в Ангкоре. | À pied dans une rue de Kampot, parmi les passants : le personnage y est mis au point avant d'arriver à Angkor. |
+| ⏳ à relire | `angkor.gallery.captions.swim` | Вплавь среди кувшинок в реке Кампота. | À la nage parmi les nénuphars, dans la rivière de Kampot. |
 | ⏳ à relire | `angkor.gallery.captions.editor` | Географический редактор: можно осмотреть каждый объект и исправить данные. | L'éditeur géographique : on inspecte chaque élément et on corrige les données. |
 | ⏳ à relire | `angkor.featuresTitle` | О проекте | Le projet |
 | ⏳ à relire | `angkor.groups.0.title` | Реальные данные | Des données réelles |
@@ -2653,7 +2658,8 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.groups.4.items.0` | Ходит, бегает, прыгает, перелезает через невысокие стены, забирается на террасы и плавает | Il marche, court, saute, enjambe un muret, grimpe sur une terrasse et nage |
 | ⏳ à relire | `angkor.groups.4.items.1` | Садится в транспорт и выходит из него | Il monte dans un véhicule et en redescend |
 | ⏳ à relire | `angkor.groups.4.items.2` | Поднимает небольшой предмет, ставит или бросает его; использование предметов появится позже | Il ramasse un petit objet, le pose ou le lance ; se servir d'objets viendra ensuite |
-| ⏳ à relire | `angkor.groups.4.items.3` | Пока разрабатывается отдельно, затем будет добавлен в район Ангкора | Mis au point à part, il sera ensuite ajouté à la région d'Angkor |
+| ⏳ à relire | `angkor.groups.4.items.3` | Прохожие идут вдоль дорог, переходят их и отходят в сторону, услышав гудок | Des passants marchent au bord des routes, traversent et s'écartent au coup de klaxon |
+| ⏳ à relire | `angkor.groups.4.items.4` | Пока разрабатывается отдельно, затем будет добавлен в район Ангкора | Mis au point à part, il sera ensuite ajouté à la région d'Angkor |
 | ⏳ à relire | `angkor.groups.5.title` | Погода и ночь | Météo et nuit |
 | ⏳ à relire | `angkor.groups.5.items.0` | Ясно, облачно или дождь, а мокрая дорога держит хуже | Ciel clair, couvert ou pluie, avec une route mouillée qui accroche moins |
 | ⏳ à relire | `angkor.groups.5.items.1` | Облака и их тени | Des nuages et leurs ombres |
@@ -2669,7 +2675,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.shows.items.2` | Инструмент для проверки и исправления данных | Un outil pour vérifier et corriger des données |
 | ⏳ à relire | `angkor.shows.items.3` | Источник каждого элемента данных указан, оценки отмечены | La source de chaque donnée indiquée, et ce qui est estimé signalé |
 | ⏳ à relire | `angkor.shows.cta` | Все проекты | Voir toutes les réalisations |
-| ⏳ à relire | `angkor.credits` | Данные: © участники OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) | Données : © contributeurs OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) |
+| ⏳ à relire | `angkor.credits` | Данные: © участники OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) · Кадры в Кампоте, дополнительно: Open-SEA-Rice-10, Ginting et al. 2025 (CC BY 4.0) · Copernicus WorldDEM-30 © DLR/Airbus · Overture Maps Foundation (ODbL, CDLA Permissive 2.0) · Google Open Buildings (CC BY 4.0) | Données : © contributeurs OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) · Captures à Kampot, en plus : Open-SEA-Rice-10, Ginting et al. 2025 (CC BY 4.0) · Copernicus WorldDEM-30 © DLR/Airbus · Overture Maps Foundation (ODbL, CDLA Permissive 2.0) · Google Open Buildings (CC BY 4.0) |
 | ⏳ à relire | `angkor.libraryLink` | Чертежи, по которым построены храмы, собраны в Библиотеке Ангкора | Les dessins sur lesquels s'appuient les temples sont dans la Bibliothèque d'Angkor |
 | ⏳ à relire | `angkorLibrary.eyebrow` | Онлайн · Архивные документы | En ligne · Documents d'archives |
 | ⏳ à relire | `angkorLibrary.title` | Библиотека Ангкора | Bibliothèque d'Angkor |
@@ -3086,7 +3092,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 
 ## Chinois simplifié (zh) : relecture conseillée
 
-0 / 1531 textes relus.
+0 / 1534 textes relus.
 
 | Statut | Clé | Texte | Français d'origine |
 |---|---|---|---|
@@ -4156,7 +4162,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.stats.4.value` | 287 | 287 |
 | ⏳ à relire | `angkor.stats.4.label` | 处考古遗址 | sites archéologiques |
 | ⏳ à relire | `angkor.gallery.title` | 界面截图 | En images |
-| ⏳ à relire | `angkor.gallery.note` | 原型的画面。树木、建筑、车辆和寺庙目前仍是临时模型。 | Captures du prototype. Les arbres, les bâtiments, les véhicules et les temples sont encore des modèles provisoires. |
+| ⏳ à relire | `angkor.gallery.note` | 原型的画面。树木、建筑、车辆、人物和寺庙目前仍是临时模型。 | Captures du prototype. Les arbres, les bâtiments, les véhicules, les personnages et les temples sont encore des modèles provisoires. |
 | ⏳ à relire | `angkor.gallery.enlarge` | 放大图片 | agrandir l'image |
 | ⏳ à relire | `angkor.gallery.captions.aerial` | 从空中看吴哥窟、护城河和堤道。 | Angkor Wat, ses douves et ses chaussées, vus du ciel. |
 | ⏳ à relire | `angkor.gallery.captions.forest` | 森林中的吴哥窟：卫星看到的每个树冠，都对应一棵树。 | Angkor Wat dans sa forêt : un arbre pour chaque cime repérée par satellite. |
@@ -4166,6 +4172,8 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.gallery.captions.siemReap` | 暹粒的街道，每栋建筑都在地图上的位置。 | Les rues de Siem Reap, chaque bâtiment à sa place sur la carte. |
 | ⏳ à relire | `angkor.gallery.captions.motorcycle` | 骑摩托车穿行在高大的树下。 | Au guidon d'une moto, sous les grands arbres. |
 | ⏳ à relire | `angkor.gallery.captions.rain` | 雨中开着车灯：湿滑的路面抓地力更低。 | Sous la pluie, phares allumés : la route mouillée accroche moins. |
+| ⏳ à relire | `angkor.gallery.captions.onFoot` | 在贡布（Kampot）的街道上步行，周围有路人：这个角色先在这里开发，之后再加入吴哥。 | À pied dans une rue de Kampot, parmi les passants : le personnage y est mis au point avant d'arriver à Angkor. |
+| ⏳ à relire | `angkor.gallery.captions.swim` | 在贡布河的睡莲间游泳。 | À la nage parmi les nénuphars, dans la rivière de Kampot. |
 | ⏳ à relire | `angkor.gallery.captions.editor` | 地理编辑器：检查每个要素并修正数据。 | L'éditeur géographique : on inspecte chaque élément et on corrige les données. |
 | ⏳ à relire | `angkor.featuresTitle` | 项目内容 | Le projet |
 | ⏳ à relire | `angkor.groups.0.title` | 真实数据 | Des données réelles |
@@ -4191,7 +4199,8 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.groups.4.items.0` | 能走、跑、跳，翻越矮墙，攀上平台，还能游泳 | Il marche, court, saute, enjambe un muret, grimpe sur une terrasse et nage |
 | ⏳ à relire | `angkor.groups.4.items.1` | 能上车，也能下车 | Il monte dans un véhicule et en redescend |
 | ⏳ à relire | `angkor.groups.4.items.2` | 能捡起小物件，放下或扔出；使用物品的功能随后推出 | Il ramasse un petit objet, le pose ou le lance ; se servir d'objets viendra ensuite |
-| ⏳ à relire | `angkor.groups.4.items.3` | 目前单独开发，之后将加入吴哥地区 | Mis au point à part, il sera ensuite ajouté à la région d'Angkor |
+| ⏳ à relire | `angkor.groups.4.items.3` | 路人沿着路边行走、过马路，听到喇叭声会让开 | Des passants marchent au bord des routes, traversent et s'écartent au coup de klaxon |
+| ⏳ à relire | `angkor.groups.4.items.4` | 目前单独开发，之后将加入吴哥地区 | Mis au point à part, il sera ensuite ajouté à la région d'Angkor |
 | ⏳ à relire | `angkor.groups.5.title` | 天气和夜晚 | Météo et nuit |
 | ⏳ à relire | `angkor.groups.5.items.0` | 晴天、阴天或下雨，湿滑路面抓地力更低 | Ciel clair, couvert ou pluie, avec une route mouillée qui accroche moins |
 | ⏳ à relire | `angkor.groups.5.items.1` | 云层和云影 | Des nuages et leurs ombres |
@@ -4207,7 +4216,7 @@ Tous les textes ci-dessous ont été traduits par Claude depuis le français.
 | ⏳ à relire | `angkor.shows.items.2` | 一个检查和修正数据的工具 | Un outil pour vérifier et corriger des données |
 | ⏳ à relire | `angkor.shows.items.3` | 每项数据都注明来源，估算的部分都有标注 | La source de chaque donnée indiquée, et ce qui est estimé signalé |
 | ⏳ à relire | `angkor.shows.cta` | 查看全部项目 | Voir toutes les réalisations |
-| ⏳ à relire | `angkor.credits` | 数据：© OpenStreetMap 贡献者 (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) | Données : © contributeurs OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) |
+| ⏳ à relire | `angkor.credits` | 数据：© OpenStreetMap 贡献者 (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) · 贡布画面另用：Open-SEA-Rice-10, Ginting et al. 2025 (CC BY 4.0) · Copernicus WorldDEM-30 © DLR/Airbus · Overture Maps Foundation (ODbL, CDLA Permissive 2.0) · Google Open Buildings (CC BY 4.0) | Données : © contributeurs OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) · Captures à Kampot, en plus : Open-SEA-Rice-10, Ginting et al. 2025 (CC BY 4.0) · Copernicus WorldDEM-30 © DLR/Airbus · Overture Maps Foundation (ODbL, CDLA Permissive 2.0) · Google Open Buildings (CC BY 4.0) |
 | ⏳ à relire | `angkor.libraryLink` | 寺庙建模所依据的图纸收录在吴哥文献库中 | Les dessins sur lesquels s'appuient les temples sont dans la Bibliothèque d'Angkor |
 | ⏳ à relire | `angkorLibrary.eyebrow` | 已上线 · 档案文献 | En ligne · Documents d'archives |
 | ⏳ à relire | `angkorLibrary.title` | 吴哥文献库 | Bibliothèque d'Angkor |

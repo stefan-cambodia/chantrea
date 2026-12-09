@@ -2082,7 +2082,7 @@
     ],
     "gallery": {
       "title": "界面截图",
-      "note": "原型的画面。树木、建筑、车辆和寺庙目前仍是临时模型。",
+      "note": "原型的画面。树木、建筑、车辆、人物和寺庙目前仍是临时模型。",
       "enlarge": "放大图片",
       "captions": {
         "aerial": "从空中看吴哥窟、护城河和堤道。",
@@ -2093,6 +2093,8 @@
         "siemReap": "暹粒的街道，每栋建筑都在地图上的位置。",
         "motorcycle": "骑摩托车穿行在高大的树下。",
         "rain": "雨中开着车灯：湿滑的路面抓地力更低。",
+        "onFoot": "在贡布（Kampot）的街道上步行，周围有路人：这个角色先在这里开发，之后再加入吴哥。",
+        "swim": "在贡布河的睡莲间游泳。",
         "editor": "地理编辑器：检查每个要素并修正数据。"
       }
     },
@@ -2139,6 +2141,7 @@
           "能走、跑、跳，翻越矮墙，攀上平台，还能游泳",
           "能上车，也能下车",
           "能捡起小物件，放下或扔出；使用物品的功能随后推出",
+          "路人沿着路边行走、过马路，听到喇叭声会让开",
           "目前单独开发，之后将加入吴哥地区"
         ]
       },
@@ -2170,7 +2173,7 @@
       ],
       "cta": "查看全部项目"
     },
-    "credits": "数据：© OpenStreetMap 贡献者 (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0)",
+    "credits": "数据：© OpenStreetMap 贡献者 (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) · 贡布画面另用：Open-SEA-Rice-10, Ginting et al. 2025 (CC BY 4.0) · Copernicus WorldDEM-30 © DLR/Airbus · Overture Maps Foundation (ODbL, CDLA Permissive 2.0) · Google Open Buildings (CC BY 4.0)",
     "libraryLink": "寺庙建模所依据的图纸收录在吴哥文献库中"
   },
   "angkorLibrary": {

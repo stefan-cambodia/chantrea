@@ -2083,7 +2083,7 @@
     ],
     "gallery": {
       "title": "En images",
-      "note": "Captures du prototype. Les arbres, les bâtiments, les véhicules et les temples sont encore des modèles provisoires.",
+      "note": "Captures du prototype. Les arbres, les bâtiments, les véhicules, les personnages et les temples sont encore des modèles provisoires.",
       "enlarge": "agrandir l'image",
       "captions": {
         "aerial": "Angkor Wat, ses douves et ses chaussées, vus du ciel.",
@@ -2094,6 +2094,8 @@
         "siemReap": "Les rues de Siem Reap, chaque bâtiment à sa place sur la carte.",
         "motorcycle": "Au guidon d'une moto, sous les grands arbres.",
         "rain": "Sous la pluie, phares allumés : la route mouillée accroche moins.",
+        "onFoot": "À pied dans une rue de Kampot, parmi les passants : le personnage y est mis au point avant d'arriver à Angkor.",
+        "swim": "À la nage parmi les nénuphars, dans la rivière de Kampot.",
         "editor": "L'éditeur géographique : on inspecte chaque élément et on corrige les données."
       }
     },
@@ -2140,6 +2142,7 @@
           "Il marche, court, saute, enjambe un muret, grimpe sur une terrasse et nage",
           "Il monte dans un véhicule et en redescend",
           "Il ramasse un petit objet, le pose ou le lance ; se servir d'objets viendra ensuite",
+          "Des passants marchent au bord des routes, traversent et s'écartent au coup de klaxon",
           "Mis au point à part, il sera ensuite ajouté à la région d'Angkor"
         ]
       },
@@ -2171,7 +2174,7 @@
       ],
       "cta": "Voir toutes les réalisations"
     },
-    "credits": "Données : © contributeurs OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0)",
+    "credits": "Données : © contributeurs OpenStreetMap (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) · Captures à Kampot, en plus : Open-SEA-Rice-10, Ginting et al. 2025 (CC BY 4.0) · Copernicus WorldDEM-30 © DLR/Airbus · Overture Maps Foundation (ODbL, CDLA Permissive 2.0) · Google Open Buildings (CC BY 4.0)",
     "libraryLink": "Les dessins sur lesquels s'appuient les temples sont dans la Bibliothèque d'Angkor"
   },
   "angkorLibrary": {

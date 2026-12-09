@@ -2083,7 +2083,7 @@
     ],
     "gallery": {
       "title": "Screenshots",
-      "note": "Captures from the prototype. Trees, buildings, vehicles and temples are still placeholder models.",
+      "note": "Captures from the prototype. Trees, buildings, vehicles, people and temples are still placeholder models.",
       "enlarge": "enlarge image",
       "captions": {
         "aerial": "Angkor Wat, its moat and causeways, from the air.",
@@ -2094,6 +2094,8 @@
         "siemReap": "The streets of Siem Reap, each building where the map puts it.",
         "motorcycle": "Riding a motorcycle under the tall trees.",
         "rain": "In the rain with headlights on: the wet road grips less.",
+        "onFoot": "On foot in a street of Kampot, among passers-by: the character is being developed there before coming to Angkor.",
+        "swim": "Swimming among the water lilies in the Kampot river.",
         "editor": "The geographic editor: inspect every feature and correct the data."
       }
     },
@@ -2140,6 +2142,7 @@
           "Walks, runs, jumps, vaults low walls, climbs onto terraces and swims",
           "Gets into a vehicle and out again",
           "Picks up a small object, puts it down or throws it; using objects comes next",
+          "People walk along the roadsides, cross the road and step aside when a horn sounds",
           "Built separately for now, the character will then be added to the Angkor region"
         ]
       },
@@ -2171,7 +2174,7 @@
       ],
       "cta": "See all projects"
     },
-    "credits": "Data: © OpenStreetMap contributors (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0)",
+    "credits": "Data: © OpenStreetMap contributors (ODbL) · GEDTM30 © OpenGeoHub (CC BY 4.0) · ESA WorldCover 2021, Copernicus Sentinel (CC BY 4.0) · Canopy Height Maps © Meta, World Resources Institute (CC BY 4.0) · Kampot captures, also: Open-SEA-Rice-10, Ginting et al. 2025 (CC BY 4.0) · Copernicus WorldDEM-30 © DLR/Airbus · Overture Maps Foundation (ODbL, CDLA Permissive 2.0) · Google Open Buildings (CC BY 4.0)",
     "libraryLink": "The drawings the temples are built from are in the Angkor library"
   },
   "angkorLibrary": {
