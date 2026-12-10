@@ -20,7 +20,9 @@ import config from '../../site.config.mjs';
 
 // Tous les changements des DAYS derniers jours, sur toutes les branches de chaque dépôt (pas
 // seulement la principale : beaucoup de travail se fait sur des branches avant d'être fusionné).
-// Un commit présent sur plusieurs branches n'est compté qu'une fois.
+// Un commit présent sur plusieurs branches d'un dépôt n'est compté qu'une fois. Un commit présent
+// dans deux dépôts (un dépôt tiré d'un autre, comme angkor-sources d'angkor) compte dans chacun :
+// chaque projet montre tous ses commits (Stefan, 2026-12-10).
 export const DAYS = 7;
 const API = 'https://api.github.com';
 const PARALLEL = 6;
@@ -113,7 +115,7 @@ async function load(at) {
 
   const seen = new Set();
   return (await each(repos, (r) => commitsOf(r, since))).flat()
-    .filter((c) => c.date && c.date >= since && !seen.has(c.sha) && seen.add(c.sha))
+    .filter((c) => c.date && c.date >= since && !seen.has(`${c.repo} ${c.sha}`) && seen.add(`${c.repo} ${c.sha}`))
     .sort((a, b) => new Date(b.date) - new Date(a.date));
 }
 

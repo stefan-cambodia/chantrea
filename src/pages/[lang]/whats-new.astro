@@ -175,7 +175,7 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
       if (!root || !window.fetch) return;
       var d = root.dataset;
       var formats = JSON.parse(d.formats);
-      var DAYS = Number(d.days), TTL = 6e5, KEY = 'changes-v4';
+      var DAYS = Number(d.days), TTL = 6e5, KEY = 'changes-v5';
       var BOT = /^dependabot/i; // commits de Dependabot et fusions de ses propositions : jamais montrés
       var built = Date.parse(d.built);
       // La liste écrite à la construction, relue dans la page (une ligne = un commit).
@@ -583,10 +583,11 @@ const formats = JSON.stringify({ offset, day: model(dayLabel), time: model(clock
         }
 
         // Changements relus, à la place de ceux des mêmes dépôts écrits à la construction.
+        // Un commit compte une fois par dépôt (plusieurs branches), mais dans chaque dépôt qui l'a.
         if (kept.fresh) {
           var seen = {};
           show(kept.fresh.list.concat(builtList.filter(function (c) { return kept.fresh.repos.indexOf(c.repo) < 0; }))
-            .filter(function (c) { return c.date && !seen[c.sha] && (seen[c.sha] = true); })
+            .filter(function (c) { var k = c.repo + ' ' + c.sha; return c.date && !seen[k] && (seen[k] = true); })
             .sort(function (a, b) { return Date.parse(b.date) - Date.parse(a.date); }));
         }
         mark(kept.t);
